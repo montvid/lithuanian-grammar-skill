@@ -1,0 +1,6 @@
+# The grammar book and the text extracted from it are not redistributed here.
+# Fetch with tools/fetch-source.sh, rebuild with tools/extract.sh.
+source/
+build/
+__pycache__/
+*.pyc
