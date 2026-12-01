@@ -5,6 +5,7 @@ usage: check_forms.py <reference.md> [<reference.md> ...]
 Scan italic examples, table cells and words containing Lithuanian diacritics.
 Only complete source words confirm a form. Review missing forms against the PDF.
 """
+import argparse
 from pathlib import Path
 import re
 import sys
@@ -12,7 +13,8 @@ import unicodedata
 
 # -I omits the script directory; import the helper alongside this script.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from book_text import corpus_pages, italic_spans
+from book_source import book_directory
+from book_text import corpus_pages, italic_spans, reference_text
 
 
 LT = 'ąčęėįšųūžĄČĘĖĮŠŲŪŽ'
@@ -37,9 +39,12 @@ def candidates(md):
 
 
 def main():
-    words = {word for page in corpus_pages() for word in page}
-    for path in sys.argv[1:]:
-        md = unicodedata.normalize('NFC', Path(path).read_text(encoding='utf-8'))
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("references", nargs="+", type=Path)
+    args = parser.parse_args()
+    words = {word for page in corpus_pages(book_directory()) for word in page}
+    for path in args.references:
+        md = unicodedata.normalize('NFC', reference_text(path))
         marks = [c for c in unicodedata.normalize('NFD', md) if c in '̀́̃']
         missing = {}
         for n, word in candidates(md):
@@ -51,4 +56,7 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except (OSError, ValueError) as error:
+        sys.exit(f'{Path(__file__).name}: {error}')

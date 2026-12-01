@@ -1,6 +1,6 @@
 # Corrections from the grammar review
 
-This log covers the 166 findings from the review of *Praktinė bendrinės lietuvių kalbos gramatika* (2024). IDs follow the original review order. Page numbers refer to the printed book, with the cover at page 0.
+The first review of *Praktinė bendrinės lietuvių kalbos gramatika* (2024) covered 166 findings. IDs follow the original review order. Page numbers refer to the printed book, with the cover at page 0. The follow-up review is recorded below.
 
 ## Installer and source tools
 
@@ -287,10 +287,42 @@ The quick checks and detailed rules now use the same examples and qualifications
 | 165 | 629–630 | Replaced the claim that the book lacked clause-order guidance with a cross-reference to the discussion of subordinate-clause position on p. 629. |
 | 166 | 738 | Added modifier scope as a reason for placing a genitive before an agreeing modifier and retained the compound-name exception. |
 
-## Verification
+## Verification of the first review
 
 All 29 regression tests passed. Run them with `python3 -I -m unittest discover -s tests`. The suite uses temporary homes for installer checks and local PDFs for extraction, rendering and download failures. It also checks nested Markdown emphasis and phrase matching with and without the raw extract. In a separate local transfer, interrupting a refetch at 131,072 bytes preserved the SHA-256 digest of the 6,347,273-byte source PDF.
 
 The rebuilt extracts span all 758 physical pages. The word and phrase checkers ran on all 24 references. Every reference had zero stress marks. The word checker flagged all seven previously accepted fusions. On line 31272 of `plain.txt`, the finder confirmed *atskaitomybę sakė jis* and rejected *atskaitomybę sakė ji*.
 
 The final checker run listed 2,390 word entries and 1,151 excerpts for human review. English table labels, morphemes printed separately, shortened quotations and excerpts that span two pages can all produce flags. The page images preserve the original typography for these checks.
+
+## Follow-up review
+
+The item numbers below refer to the follow-up report.
+
+| Item | Fix |
+|---|---|
+| 1 | Gave Codex its own install in `$CODEX_HOME/skills` (default `~/.codex/skills`). An upgrade checks the former shared location. A pi-only operation moves a verified old Codex install while preserving its link or copied contents. If configured directories resolve to the same location, the installer identifies the conflict before making changes. [Installer](../install.sh) |
+| 2 | Updated the quick checks and case index. *Tikėti* takes an accusative for an object of faith (p. 535) and an instrumental for words or stories one believes (p. 537). *Trukdyti* takes an accusative for someone whose time one takes up and a dative for someone one hinders (p. 598). [Core skill](../lithuanian-grammar/SKILL.md) · [Case index](../lithuanian-grammar/references/case-usage.md) |
+| 3 | The phrase checker and finder compare raw words with their position in the layout. They give a page to inspect when a possible match crosses columns or extraction obscures a cell. On p. 204, *devynis* ends the masculine column before *vieną* and *dvi* start the feminine column. [Phrase checker](../tools/check_phrases.py) · [Finder](../tools/find_in_book.py) |
+| 4 | A failed installer operation attempts rollback at every changed target. It reports the initiating error, identifies backups that need recovery, and cleans temporary directories where recovery succeeded. [Installer tests](../tests/test_install.py) |
+| 5 | Cited *Aš pats moku* on p. 676, *Imsiu ir nueisiu* on p. 678, and the explanation of subject omission on p. 726. [Subject and predicate](../lithuanian-grammar/references/sentence-parts.md) |
+| 6 | Added `--previous-checkout DIR` to update or remove verified copies and links after a checkout moves. A skipped target gives a recovery instruction and a nonzero exit status. [Installation instructions](../README.md#install) |
+| 7 | Two-word examples with *be*, *to* or *a* now reach book lookup. A regression test pairs real expressions with deliberately absent ones. [Checker tests](../tests/test_book_checkers.py) |
+| 8 | Extraction publishes all five products together. The checkers pin one generation and verify SHA-256 digests for its files and the available source PDF. A legacy extract remains readable during migration, and a rebuild can repair a damaged product. [Extraction](../tools/extract.sh) · [Book provenance](../tools/book_source.py) |
+| 9 | Gave the PDF fixture letter spacing that distinguishes default and raw extraction. The renderer test pauses after a partial PNG write, checks the public path and compares every reader’s final bytes with a known complete render. [Source-tool tests](../tests/test_source_tools.py) |
+| 10–11 | Added concise installer errors for an unset or unusable home directory and loops encountered while resolving an installation path. [Installer](../install.sh) |
+| 12 | Both reference checkers report unreadable files and invalid UTF-8. The finder validates numeric line bounds and their order. [Checker tests](../tests/test_book_checkers.py) |
+| 13 | The Markdown parser opens a code span only when another backtick run of the same length closes it. Italic examples following an unmatched run remain visible to the checkers. [Markdown parser](../tools/book_text.py) |
+| 14 | Added the source ranges to the headings for competing adjective formations (pp. 428–437) and the quick case index (pp. 522–546). [Adjective formations](../lithuanian-grammar/references/word-formation-adjectives-adverbs.md) · [Case meanings](../lithuanian-grammar/references/case-usage.md) |
+
+### Printed-page checks
+
+All 36 distinct excerpts that the old checker accepted without an exact finder match were inspected on their 27 printed pages. Another 96 distinct excerpts flagged by the layout check were also compared with page images. These confirmed *Petrai, Kazlauskai* in one vocative cell (p. 180), *būdavau matytas* wrapped within one verb cell (p. 249), and lists of forms within individual participle cells (pp. 255, 261). The nouns reference now presents *mama* and *ponia* as separate examples from adjacent columns and explains the stress shift (pp. 181–182). [Nouns](../lithuanian-grammar/references/nouns.md)
+
+For means and vehicles, the skill gives the bare instrumental first. The book illustrates it on p. 537 and also gives *su pieštuku* and *su visuomeniniu transportu* on p. 580. The skill accepts both constructions when proofreading.
+
+### Follow-up verification
+
+All 61 offline regression tests passed. The five rebuilt extracts span 758 physical pages each and match their manifest. Both checkers ran on all 24 references. Every reference had zero stress marks. The phrase checker reported 1,161 excerpts without a contiguous match, including shortened quotations and groups of morphemes. It separately reported 142 occurrences of the 131 distinct excerpts checked against page images.
+
+With pi 1.6.0 and Codex 0.172.0, a Codex-only copy appeared solely in Codex. Installing all three copies gave pi one skill with zero collision warnings. A pi-only uninstall then removed the skill from pi while Codex still loaded its copy.

@@ -5,7 +5,7 @@ Source: book pp. 427–456 (chapters 10–13). Notation: *base → derivative*; 
 
 ## Contents
 1. Suffixed adjectives by meaning (10.1, p. 427–436)
-2. Competing suffixes: quick chooser
+2. Competing adjective formations (pp. 428–437)
 3. Prefixed adjectives (10.2, p. 436–439)
 4. Compound adjectives (10.3, p. 439–446)
 5. Mixed formation (10.4, p. 446–448)
@@ -83,7 +83,7 @@ From verbs with suffixes (-klus, -lus, -slus, -las, -nas, -dus, -rus, -tas) or e
 *pinklus* (: pinti), *duslus*, *seklus*, *vešlus*, *tikslus*, *aklas*, *silpnas*, *baltas*, *riestas*, *saldus*, *mišrus*, *tamprus*, *girtas*; *įskilas*, *padrikas*, *šlapias*, *raibas*, *atskiras*, *gaižus*, *atviras*, *praviras*, *stačias*. Frequent root vowel/consonant alternation.
 - Prefix of the base can differ: *atdaras* (cf. *atidaro*).
 
-## 2. Competing suffixes: what distinguishes them
+## 2. Competing adjective formations (pp. 428–437)
 | Pair | Rule from the book |
 |---|---|
 | -inis vs -iškas | -iškas: similarity/characteristic ("like X", "typical of X"); -inis: relational, general distinguishing. In the characteristic/essential sense they can be synonyms: *senoviškos* ≈ *senovinės dainos*, *stichiškas* ≈ *stichinis judėjimas*. Many pairs differ in meaning: *ekologinis* ("related to ecology": *ekologinis ūkininkavimas*, *ekologinis turizmas*) vs *ekologiškas* ("not harming nature; natural": *ekologiškas automobilis*, *ekologiškas maistas*) (p. 432 fn 329). |

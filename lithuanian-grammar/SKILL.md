@@ -16,7 +16,7 @@ Run these on your draft one by one. They catch most mistakes, and each takes sec
 1. **Use the vocative in direct address** and set it off with commas, as in *Laba diena, Mindaugai,* or *Gerbiama Rasa,*. Choose the form by declension. Compare *Algis → Algi*, *brolis → broli* and *žvėris → žvėrie*. For titles, compare *daktare* and *mokytojau* (pp. 175, 179–182).
 2. **Every number fits its noun.** Gender: *du vyrai* but *dvi ataskaitos* (acc *du vyrus, dvi ataskaitas*). Noun form: after 1, 21, 31… singular (*21 darbuotojas*, acc *21 darbuotoją*); after 2–9, 22–29… plural in the same case (*3 sąskaitos*, acc *3 sąskaitas*); after 10–20, 30, 40… 100, 1000 genitive plural (*12 svečių, 30 dienų, 100 eurų*).
 3. **Check the case governed by each preposition.** Use *su* + instrumental, *į, per, pas, apie, prieš, pagal* + accusative, and *iš, be, nuo, iki, prie, ant, dėl, tarp* + genitive. In quantity expressions, *apie* and *per* can act as particles and leave the case to the rest of the sentence (pp. 549, 568, 594).
-4. **Check each verb’s government.** Direct negation turns an accusative object into a genitive (*neturiu laiko*). Verbs such as *pritarti* keep their dative under negation (*tokiam sprendimui nepritarė*). Use *laukti, ieškoti, norėti, reikėti* + genitive, *padėti, dėkoti* + dative, and *domėtis, džiaugtis, tikėti* + instrumental.
+4. **Check each verb’s government.** Direct negation turns an accusative object into a genitive (*neturiu laiko*). Verbs such as *pritarti* keep their dative under negation (*tokiam sprendimui nepritarė*). Use *laukti, ieškoti, norėti, reikėti* + genitive, *padėti, dėkoti* + dative, and *domėtis, džiaugtis* + instrumental. With *tikėti* and *trukdyti*, choose the case by meaning (see Cases below).
 5. **Check agreement with the noun.** An adjective, attributive participle or agreeing pronoun follows the noun’s gender, number and case (*gera knyga, gerą knygą*). Possessives *mano, tavo, savo* keep their form. A relative takes its case from its own clause (*knyga, kurią skaitau*).
 6. **Every word is a real Lithuanian word**, spelled with its diacritics (ą č ę ė į š ų ū ž). If you are not sure a word or form exists, replace it with a plain common one; never let a Russian, Polish or English word stand in for a Lithuanian one. Usual closings of a letter: *Pagarbiai* or *Su pagarba*; *Geros dienos*; *Iki pasimatymo*.
 
@@ -67,8 +67,10 @@ Check in this order; it follows how often each thing goes wrong.
 - **Absence**: genitive — *laiko nėra, mamos nėra namie*.
 - **Indefinite amount, and after quantity words and measures**: genitive — *nusipirkau duonos, atėjo svečių; daug žmonių, keletas dienų, litras pieno, dalis lėšų*.
 - **Verbs that take the genitive**: *laukti, ieškoti, norėti, reikėti, trūkti, bijoti, siekti, tikėtis, pasiilgti, atsisakyti, vengti, laikytis; klausti ko, prašyti ko, linkėti ko*.
-- **Verbs that take the dative**: *duoti, sakyti, padėti, patikti, pritarti, prieštarauti, vadovauti, atstovauti, kenkti, trukdyti, priklausyti, dėkoti kam (už ką)*.
-- **Verbs that take the instrumental**: *domėtis, džiaugtis, didžiuotis, žavėtis, stebėtis, rūpintis, tikėti, pasitikėti, abejoti, naudotis, remtis, vadovautis, skųstis, sirgti, prekiauti*; what one becomes or works as: *tapo mokytoju, dirba vadybininku*.
+- **Verbs that take the dative** include *duoti, sakyti, padėti, patikti, pritarti, prieštarauti, vadovauti, atstovauti, kenkti, priklausyti, dėkoti kam (už ką)*.
+- **Verbs that take the instrumental** include *domėtis, džiaugtis, didžiuotis, žavėtis, stebėtis, rūpintis, pasitikėti, abejoti, naudotis, remtis, vadovautis, skųstis, sirgti, prekiauti*. Use the instrumental also for what one becomes or works as (*tapo mokytoju, dirba vadybininku*).
+- **With *tikėti***, use the accusative for an object of faith (*Tikiu Dievą*, p. 535) and the instrumental for words or stories one believes (*Negalima tikėti jo žodžiais*, p. 537).
+- **With *trukdyti***, use the accusative for the person whose time one takes up (*trukdyti direktorių*) and the dative for the person one hinders (*Garsi muzika trukdo man knygą skaityti*, p. 598).
 - **Tool or vehicle.** Both the bare instrumental (*rašyti pieštuku, važiuoti autobusu*) and *su* + instrumental (*su pieštuku, su visuomeniniu transportu*) can express the means (p. 580).
 - **Time.** Use accusative for a point (*pirmadienį, trečią valandą, kitą savaitę, vasarą*) or duration (*visą dieną*). For recurrence, *kas* occurs with accusative (*kas rytą*) and nominative (*Kas metai atvažiuodavo*, p. 522). A part of the day or period can take locative (*ryte, vakare, jaunystėje, devynioliktame amžiuje*). For “during”, use *pamokos metu*.
 - **Place**: where — locative (*mieste, namuose*); where to — *į* + accusative (*į miestą*).
@@ -128,7 +130,7 @@ Special cases (quantity words, indeclinable nouns, titles of women): `references
 - Reflexive *-si*: at the end of an unprefixed form (*mokausi, mokaisi, mokosi, mokomės, mokotės; mokytis*); right after the prefix or *ne-* otherwise (*nesimoko, pasimokyti, neprisimenu*).
 - When an outside agent performs the action, use the passive, not the reflexive: *Parduotuvė uždaroma 19 val.*
 - Subjectless sentences take no dummy subject: *Lyja. Šalta. Man šalta. Reikia eiti. Galima pradėti.*
-- A subject pronoun can be omitted when the verb ending identifies the person (*Imsiu ir nueisiu*). An explicit pronoun can carry emphasis (*Aš pats moku*, pp. 678, 726).
+- A subject pronoun can be omitted when the verb ending identifies the person (p. 726), as in *Imsiu ir nueisiu* (p. 678). An explicit pronoun can carry emphasis, as in *Aš pats moku* (p. 676).
 
 Tables: `references/verbs.md`.
 

@@ -172,6 +172,106 @@ class BookCheckerTests(unittest.TestCase):
         self.assertNotIn("nauja forma", phrases)
         self.assertNotIn("vienas kitam", phrases)
 
+    def test_column_order_is_not_evidence_of_a_phrase(self):
+        # Both ordinary and raw extraction serialize down columns. A whole-page
+        # intersection would silently join the bottom of one to the top of the next.
+        rows = "vieną\ndu\ndevynis\nvieną\ndvi\ndevynias\n"
+        self.plain.write_text(f"{P1}\n{rows}", encoding="utf-8")
+        self.raw.write_text(f"{P1}\n{rows}", encoding="utf-8")
+        layout = self.book / "plain_layout.txt"
+        layout.write_text(f"{P1}\nvieną      vieną\ndu         dvi\ndevynis    devynias\n", encoding="utf-8")
+        self.reference.write_text("*devynis vieną dvi*\n", encoding="utf-8")
+        self.assertIn("devynis vieną dvi [check extraction on printed p. 1]",
+                      self.cli("check_phrases", self.reference))
+        hit = self.cli("find_in_book", "devynis vieną dvi")
+        self.assertIn("line 4 (check extraction on printed p. 1)", hit)
+        self.assertNotIn("line 4\n", hit)
+
+    def test_two_space_gutter_and_an_unrelated_solid_word_cannot_confirm_cells(self):
+        for flat in ("vieną dvi", "devynis vieną dvi"):
+            with self.subTest(flat=flat):
+                self.plain.write_text(f"{P1}\n{flat}\n", encoding="utf-8")
+                self.raw.write_text(f"{P1}\n{flat}\n", encoding="utf-8")
+                (self.book / "plain_layout.txt").write_text(
+                    f"{P1}\ndevynis  vieną  dvi\nkitadevynisvienądvipabaiga. Vienądvi.\n", encoding="utf-8")
+                self.reference.write_text(f"*{flat}*\n", encoding="utf-8")
+                self.assertIn("check extraction", self.cli("check_phrases", self.reference))
+                self.assertIn("check extraction", self.cli("find_in_book", flat))
+
+    def test_letter_spaced_cells_still_break_at_wide_gutters_or_tabs(self):
+        for gap in ("    ", "\t"):
+            with self.subTest(gap=gap):
+                line = f"D r a u g a s{gap}r a š o"
+                self.plain.write_text(f"{P1}\n{line}\n", encoding="utf-8")
+                self.raw.write_text(f"{P1}\nDraugas rašo\n", encoding="utf-8")
+                self.reference.write_text("*Draugas rašo*\n", encoding="utf-8")
+                self.assertIn("check extraction", self.cli("check_phrases", self.reference))
+                self.assertIn("check extraction", self.cli("find_in_book", "Draugas rašo"))
+
+    def test_a_real_phrase_elsewhere_on_the_page_cannot_confirm_a_table_line(self):
+        flat = f"{P1}\nŽalias medis.\nVienas.\nŽalias medis.\n"
+        self.plain.write_text(flat, encoding="utf-8")
+        self.raw.write_text(flat, encoding="utf-8")
+        (self.book / "plain_layout.txt").write_text(
+            f"{P1}\nŽalias medis.\nVienas.\nŽalias    medis.\n", encoding="utf-8")
+        self.reference.write_text("*žalias medis*\n", encoding="utf-8")
+        self.assertIn("0 need page-image review", self.cli("check_phrases", self.reference))
+        self.assertIn("line 4 (check extraction", self.cli("find_in_book", "žalias medis", 4, 4))
+
+    def test_raw_only_cell_matches_are_visible_without_inventing_plain_lines(self):
+        # Genuine cells like these on printed pp. 180 and 249 are interleaved
+        # with other columns in the default extract. The PDF settles their status.
+        self.raw.write_text(f"{P1}\nPetrai,\nKazlaus­\nkai\n{P2}\nbuvau / būda­\nvau matytas\n",
+                            encoding="utf-8")
+        self.plain.write_text(f"{P1}\nPetrai, kitas\nKazlaus­ kita\nkai\n"
+                              f"{P2}\nbuvau / būda­\nkiti žodžiai\nvau matytas\n", encoding="utf-8")
+        (self.book / "plain_layout.txt").write_text(
+            f"{P1}\nPetrai,    kitas\nKazlaus­   kita\nkai\n"
+            f"{P2}\nkiti    buvau / būda­\nžodžiai    vau matytas\n", encoding="utf-8")
+        self.reference.write_text("*Petrai, Kazlauskai*\n*būdavau matytas*\n", encoding="utf-8")
+        checked = self.cli("check_phrases", self.reference)
+        for phrase, page in (("Petrai, Kazlauskai", 1), ("būdavau matytas", 2)):
+            with self.subTest(phrase=phrase):
+                self.assertIn(f"{phrase} [check extraction on printed p. {page}]", checked)
+                self.assertIn(f"printed p. {page} (check extraction", self.cli("find_in_book", phrase))
+        self.assertIn("NOT FOUND", self.cli("find_in_book", "būdavau matytas", 6, 6))
+
+    def test_lithuanian_homographs_do_not_mark_two_word_phrases_as_english(self):
+        self.plain.write_text("be galo.\n", encoding="utf-8")
+        self.reference.write_text("*be galo*; *be slieko*; *iki to*; *raidė a*; *be to*; *the book*; *to read*; *a noun*; *be careful*.\n",
+                                  encoding="utf-8")
+        result = self.cli("check_phrases", self.reference)
+        for phrase in ("be slieko", "iki to", "raidė a", "be to"):
+            self.assertIn(phrase, result)
+        for phrase in ("be galo", "the book", "to read", "a noun", "be careful"):
+            self.assertNotIn(phrase, "\n".join(result.splitlines()[1:]))
+
+    def test_unmatched_backticks_are_literal(self):
+        self.plain.write_text("vienas kitam\n", encoding="utf-8")
+        self.reference.write_text(
+            "A literal ` before *flarplessmorph quarbledabble*.\n"
+            "Literal `` then `*hidden inside*` and *zarbledabble nesančiam*.\n",
+            encoding="utf-8")
+        for tool in ("check_forms", "check_phrases"):
+            result = self.cli(tool, self.reference)
+            self.assertIn("flarplessmorph", result)
+            self.assertIn("zarbledabble", result)
+            self.assertNotIn("hidden", result)
+
+    def test_cli_errors_do_not_traceback(self):
+        self.plain.write_text("vienas kitam\n", encoding="utf-8")
+        self.reference.write_bytes(b"\xff")
+        failed_calls = [("find_in_book", "word", "bad"), ("find_in_book", "word", "9", "2")]
+        for checker in ("check_forms", "check_phrases"):
+            failed_calls.extend(((checker, self.reference), (checker, self.root / "missing.md"), (checker,)))
+        for tool, *args in failed_calls:
+            with self.subTest(tool=tool, args=args):
+                result = subprocess.run([sys.executable, "-I", str(self.tools / f"{tool}.py"), *map(str, args)],
+                                        capture_output=True, text=True)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertTrue(result.stderr)
+                self.assertNotIn("Traceback", result.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()

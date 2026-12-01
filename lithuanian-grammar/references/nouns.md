@@ -291,7 +291,7 @@ Free styles accept both. Singular decl. + pl. i-stem is also proposed.
 | nouns in -jas (-tojas, -ėjas) | **-jau** | *vairuotojau* (p. 175), *vėjau*; likewise *mokytojau, pardavėjau, kūrėjau* [+] |
 | nouns in -ias | varies in usage (p. 180–181); the usual forms are in -y [+] | *svety, kely* [+] |
 | *velnias*, *elnias* | *velnias* → *velnie* (13 corpus cases) or *velniau* (2). For *elnias*, the corpus has *elni* twice and no instances of *elnie* or *elniau*. | *velnie prakeiktas* |
-| II declension | *-a, -ia* unchanged (*mama, ponia*). Nouns in *-ė* take *-e*. The vocative of *marti* is *marčia*. | *bitė → bite*, *marti → marčia* |
+| II declension | The written endings *-a* and *-ia* stay the same (*mama* and *ponia*, p. 181), though the stress can shift (p. 182). Nouns in *-ė* take *-e*. The vocative of *marti* is *marčia*. | *bitė → bite*, *marti → marčia* |
 | i-stem (-is, -ies) | **-ie** | *širdie, naktie, žvėrie* (*dantie* rare) |
 | u-stem -us | **-au** | *sūnau* |
 | (i)u-stem -ius | **-iau** | *karaliau* |

@@ -3,7 +3,7 @@
 Answers: which case does a governing word take, and which meaning of a case licenses a given use. Table 1 of the book (pp. 522–546) with the book's numbering kept, so cross-references ("plg. galininkas, 6.3") can be followed. Case-bearing word in **bold**.
 
 ## Contents
-- Quick index: meaning → case
+- Quick index of case meanings (pp. 522–546)
 - How to read the table (p. 589–590, 517–521)
 - Government: strong/weak, negation genitive, quantity genitive (p. 517–521)
 - Nominative (vardininkas) p. 522–524
@@ -15,7 +15,7 @@ Answers: which case does a governing word take, and which meaning of a case lice
 - Vocative (šauksmininkas) p. 546
 - Norm notes
 
-## Quick index: meaning → case
+## Quick index of case meanings (pp. 522–546)
 A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the book's meaning number). Prepositional alternatives are in `preposition-usage-1.md` / `-2.md`.
 
 | You want to express | Use | Entry |
@@ -35,7 +35,8 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 | intended use, "for X" | dat: *vaistai sužeistiesiems, medžiagos namui statyti* | dat 7.2, 7.3 |
 | planned duration, "for a week" | dat: *išvyko savaitei* | dat 7.1 |
 | tool, means, vehicle | ins, as in *skristi lėktuvu* and *važinėti dviračiais* (p. 537). Also *su* + ins (*su pieštuku*, p. 580) | ins 2 |
-| object of *domėtis, džiaugtis, abejoti, tikėti, skųstis, sekti, vadovautis* | ins: *domėtis naujovėmis* | ins 1 |
+| object of *domėtis*, *džiaugtis*, *abejoti*, *skųstis*, *sekti*, *vadovautis* | ins, as in *domėtis naujovėmis* | ins 1 |
+| object of *tikėti* | acc for an object of faith (*Tikiu Dievą*, p. 535), ins for words or stories one believes (*tikėti jo žodžiais*, p. 537) | acc 4, ins 1 |
 | what one becomes, turns into, works as | ins: *tapo medžiu, dirbo mokytoju* | ins 4, 6 |
 | manner | ins: *visomis jėgomis, anglų kalba, didžiąja raide* | ins 7 |
 | route, "along / across" | ins: *eiti gatve, važiuoti laukais* | ins 8 |
