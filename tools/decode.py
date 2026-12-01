@@ -61,6 +61,8 @@ def strip_stress(text):
 
 def with_markers(text):
     pages = text.split('\f')
+    if pages[-1] == '':
+        pages.pop()  # A final form feed ends the last physical page.
     out = []
     for n, p in enumerate(pages, 1):
         out.append('\n=====[ PDF p.%d | knygos p.%d ]=====\n' % (n, n-1))

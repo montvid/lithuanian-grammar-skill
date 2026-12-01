@@ -24,7 +24,7 @@ Derivation (vedyba, one base word + affixes) vs compounding (dūryba, two base w
 | suffixation (priesaginė daryba) | suffix, usually with an ending; all parts of speech, richest in nouns, adjectives, verbs | *nauj-ai* (: naujas), *ger-umas* (: geras), *maišt-ininkas* (: maištas), *medinis* (: medis), *suk-inėti* (: sukti), *juod-uoti* (: juodas) |
 | prefixation (priešdėlinė daryba) | verbs, adjectives, some nouns, a few adverbs; NOT numerals/pronouns | *ap-rašyti*, *ne-geras*, *nebe-švarus*, *į-brolis*, *už-poryt*; with ending change: *be-namis, -ė* (: namai), *pa-tėvis* (: tėvas), *apy-geris, -ė* (: geras), *po-sausis, -ė* (: sausas), *pro-retis, -ė* (: retas) |
 | ending-derivation (galūninė daryba) | only a new ending (+ often root vowel change); nouns, some adjectives, few numerals/pronouns; NOT verbs, adverbs | *bried-ė* (: briedis), *jaunis, -ė* (: jaunas), *trauk-a* (: traukti), *dar-us, -i* (: daryti), *uždar-as, -a*, *krūv-a* (: krauti), *skon-is* (: skanus) |
-| compounding (dūryba) | two base stems; nouns, adjectives, some numerals/pronouns; NOT verbs, adverbs | *bendr-a-keleivis* (: bendras, keleivis), *kat-pėdė*, *sen-daiktis*, *rug-ia-gėlė*, *vaist-a-žolė*, *žol-ia-vienpjovė*, *mėlyn-ak-is* |
+| compounding (dūryba) | two base stems; nouns, adjectives, some numerals/pronouns; NOT verbs, adverbs | *bendr-a-keleivis* (: bendras, keleivis), *kat-pėdė*, *sen-daiktis*, *rug-ia-gėlė*, *vaist-a-žolė*, *žol-ia-pjovė*, *vien-spalvis*, *mėlyn-ak-is* |
 | mixed (mišrioji daryba) | prefix + suffix, or compound + suffix | *į-pėd-inis* (: pėda), *prieš-švent-inis*, *pra-nakč-iui* (: naktis), *pel-ė-kau-t-ai*, *žmog-ėd-ra* |
 
 - Reflexive -si-/-s is NOT treated as a separate way, only an auxiliary device (p. 331).
@@ -37,7 +37,7 @@ Derivation (vedyba, one base word + affixes) vs compounding (dūryba, two base w
 ## 2. Base form and verb stem (darybos pamatas) (p. 337–342)
 ### 2.1 Nouns and adjectives (p. 337–338)
 - Derivatives normally use the STEM, not the full inflected word. Nouns/adjectives mostly have one stem.
-- 5th declension (*akmuo, dukterė, piemuo*): most derivatives use the LONG stem (all cases except nom sg): *akmen-auti*, *akmen-ėlis*, *akmen-iškas*, *dukter-ėčia*, *dukter-inis*, *piemen-aitis*, *piemen-ystė*, *piemen-iškas*, *piemen-auti*.
+- 5th declension (*akmuo, duktė, piemuo*): most derivatives use the LONG stem (all cases except nom sg): *akmen-auti*, *akmen-ėlis*, *akmen-iškas*, *dukter-ėčia*, *dukter-inis*, *piemen-aitis*, *piemen-ystė*, *piemen-iškas*, *piemen-auti*.
   Short stem (nom sg): diminutives *dukt-ytė, dukt-ulė, dukt-elė, dukt-ukė, dukt-užė*; unusual today: *akm-uva, akm-uotas*.
 - Sg vs pl base: *žmogus* → *žmog-elis, žmog-iena, žmog-iškas, žmog-ėti, žmog-inti*; pl *žmonės* → *žmon-ija, žmon-iškas, žmon-inti*.
 - Degree forms are not usually bases, but exist: *vyresn-ėlis, vyresn-ybė, vyresn-umas, vyresn-iauti* (: vyresnis).
@@ -98,7 +98,8 @@ Noun/adjective derivatives from prefixed verbs often use a different variant of 
 
 ## 6. Sound changes in derivation (p. 349–355)
 Apply to all ways of derivation; frequent but not predictable from the base; copy an existing model.
-### 6.1 Root vowel alternation (šaknies balsių kaita) (p. 349–351), by type (derivative : base)
+### 6.1 Root vowel alternation (šaknies balsių kaita) (p. 349–351)
+The vowel pairs run from base to derivative. Each word example gives the derivative first, with its base in parentheses.
 - i : y — *ryšulys, ryšys* (: rišti), *gymis* (: gimti), *skrydis* (: skristi), *gylė* (: gilus); y : i — *septintas* (: septyni)
 - i : ie — *lieptas* (: lipti), *sniegas* (: snigti); ie : i — *nemiga* (: nemiegoti)
 - i : ė / ė : i — *kėbė* (: kibti) / *surikti* (: rėkti)
@@ -113,14 +114,14 @@ Apply to all ways of derivation; frequent but not predictable from the base; cop
 - ei : ai — *pakaitalas* (: pakeisti), *laidas* (: leisti), *išlaidus* (: išleisti)
 - a : o — *grožis, grožybė* (: gražus), *įprotis* (: įprasti), *išmonė* (: išmanyti), *naktigonė* (: ganyti); o : a — *skabyti* (: skobti)
 - au : ū — *šūkis* (: šaukti), *pjūtis* (: pjauti), *spūstis* (: spaustis); au : u — *niekdžiugys* (: džiaugtis); u : au — *kiauras* (: kiurti)
-- o : ū — *smūgis* (: smogti), *krūva* (: krauti); ū : o — *džiova* (: džiūti)
+- o : ū — *smūgis* (: smogti), *krūva* (: krovė, krauti); ū : o — *džiova* (: džiūti)
 - o : uo — *kluonas* (: kloti); uo : o — *dosnus* (: duoti)
 - u : ū — *mūšis* (: mušti), *posūkis* (: pasisukti); u : uo — *guolis* (: gulėti); uo : u — *čiužinėti* (: čiuožti)
 - ū : ui — *buitis* (: būti); uo : ū — *pačiūža* (: pačiuožti)
 - Same derivation type may or may not show it: *raišis* keeps the root vowel, *ruišis* does not (p. 350 fn.). DLKŽ gives both *nuosmuk-is* / *nuosmūk-is*.
 
 ### 6.2 Root consonant alternation (šaknies priebalsių kaita) (p. 351)
-- t : č — *račiukas, račius* (: ratas), *balčius* (: baltas); č : t — *bažnytinis* (: bažnyčia), *pėstininkas* (: pėsčias); also *naktipiečiai* (: naktis)
+- t : č — *račiukas, račius* (: ratas), *balčius* (: baltas), *naktipiečiai* (: naktis, pietūs; *piet-* → *-pieč-*); č : t — *bažnytinis* (: bažnyčia), *pėstininkas* (: pėsčias)
 - d : dž — *puodžius* (: puodas), *juodžiukas*, *skurdžius*, *smirdžius*, *valdžia* (: valdyti), *didžiaakis* (: didelis); dž : d — *pažodinis* (: pažodžiui)
 - Overlap of morphemes (morfemų sankloda) with *-ininkas, -ė*: the base's own *-in-* is shared: *maš-in-inkas* (: mašina), *ord-in-inkas* (: ordinas), *išimt-in-inkas* (: išimtinė); no overlap in *mišk-ininkas*, *jūr-ininkas*, *moksl-ininkas*.
 - Overlap in *-sena*: *drį-s-ena* (: drįsti), *plė-š-ena* (: plėšti) (only one s), vs *ei-sena*, *mąsty-sena*.
@@ -138,17 +139,17 @@ Apply to all ways of derivation; frequent but not predictable from the base; cop
 - With vowel: -a-: *krauj-a-gyslė*, *sidabr-a-žolė*, *ilg-a-rankis*, *ginkl-a-neš-ys*, *gandr-a-lizd-is*; -ia-: *pil-ia-kalnis*, *daug-ia-amžis*, *daug-ia-but-is*, *tušč-ia-vidur-is*, *penk-ia-lapis*, *rug-ia-gėlė*; -i-: *av-i-kailis*, *nakt-i-piečiai*, *ak-i-mojis*; -o-: *viet-o-vardis*, *dien-o-raštis*, *vasar-o-šiltis*; -u-: *virš-u-kalnė*; -ė-: *saulė-tekis*, *pel-ė-kau-tai*; -y-: *darb-y-metis*, *ak-y-mojis*; -ū-: *koj-ū-galis*, *ak-iū-mojis*; -io-: *valdž-io-troška*.
 - Ending of the compound: nouns of adj + noun usually -is (-ys), -ė (p. 373); persons both genders (*bendraautoris, -ė*, *bendraamžis, -ė*, *bendraatsakovis, -ė*, *bendrakelionis, -ė*, *bendrapavardis, -ė*). Compare *apy-* nouns: mostly -is/-ė (*apyausis, apyaušris, apyburnis, apydienis, apyežerė, apynagė, apynosė*).
 - Hyphens in the examples are analysis marks only; the words are written solid.
-- Both variants (with/without vowel) are both fine in the standard language: see section 8.
+- Check the individual compound before changing its linking vowel. *Rudabarzdis* and *rudbarzdis* are interchangeable. *Dienoraštis* is a diary and *dienraštis* is a daily newspaper. The book cites *baltakelnis* from BLKŽ and *baltkelnis* from LKŽe (pp. 335–336, 373, 377).
 
 ## 8. Competing formations (darybiniai sinonimai ir variantai) (p. 371–379)
 Terms: synonyms = same root, DIFFERENT derivation types; variants = same type, differ only in an auxiliary feature (ending, linking vowel, prefix variant, root vowel). The standard language normally uses only some members of a series (those in DLKŽ/BLKŽ); others are only in LKŽe/dialects/old texts (periphery, "not typical of the standard language"). Where the book gives no judgement, none is implied.
 
-### 8.1 Both standard (equal)
+### 8.1 Standard variants and synonyms, with exceptions noted
 | Pair / series | Note |
 |---|---|
 | *rud-a-barzdis / rud-barzdis*; *rud-a-plaukis / rud-plaukis*; *juod-a-kasis / juod-kasis*; *stor-a-lūpis / stor-lūpis* | adjective+noun compounds with/without -a-: "both variants usual today and acceptable" (p. 373) |
 | *balt-a-kaktis / balt-kaktis*; *balt-a-kartis / balt-kartis*; *juod-a-kaklis / juod-kaklis*; *juod-a-snukis / juod-snukis*; *balt-plaukis / balt-a-plaukis*; *stor-a-pilvis / stor-pilvis*; *juodabarzdis / juodbarzdis*; *rudagalvis / rudgalvis* | same; BLKŽ lists variants as separate headwords, DLKŽ writes *juod(a)rankis, stor(a)odis, stor(a)lapis, stor(a)kojis* |
-| *brol-vaikis / brol-ia-vaikis*; *dalg-ia-kotis / dalg-i-kotis*; *riešutmedis* (variant also possible) | linking vowel variants |
+| *brol-vaikis / brol-ia-vaikis*; *dalg-ia-kotis / dalg-i-kotis* | linking vowel variants |
 | *čiuož-ėjas / čiuož-ikas*; *deg-ėjas / deg-ikas*; *delsėjas / delsikas* | agent nouns -ėjas vs -ikas (BLKŽ lists both) |
 | *dotnuv-iškis / dotnuv-ietis*; *jonav-iškis / jonav-ietis*; *jurbark-iškis / jurbark-ietis*; *zaras-iškis / zaras-ietis*; *lazdij-ietis / lazdij-iškis*; *kupišk-ėnas / kupišk-ietis* | place-origin: mostly -ietis, -iškis; other suffixes (-okas, -onas, -inis, -ionis) only in LKŽe |
 | *seg-ė / sag-ė* (: segti) | root-vowel variants |
@@ -160,7 +161,7 @@ Terms: synonyms = same root, DIFFERENT derivation types; variants = same type, d
 | *seil-ėti / seil-ioti*; *šūk-auti / šūk-aloti*; *peš-ioti / peš-inėti*; *akl-ioti / akl-inėti*; *kvark-sėti / kvark-čioti* | verb suffix pairs |
 | *bėg-imas / bėg-smas*; *žiūrėj-imas / žiūr-a*; *juod-umas / juod-ybė / juod-is*; *ram-umas / ram-ybė / ram-uma*; *vard-inės / vard-uvės*; *velėn-ija / velėn-ynė*; *aklumas / aklybė* | abstract/other nouns: synonym series |
 | *erškėt-ingas / erškėč-iuotas*; *fakt-inis / fakt-iškas*; *purvinas / purv-uotas*; *apgaul-ingas / apgaul-us*; *vakar-inis / vakar-is* | adjective suffix pairs |
-| *apy-pigis / pig-okas*; *apy-kreivis / po-kreivis / kreiv-okas*; *apy-trumpis / trump-okas / po-trumpis / prie-trumpis*; *apy-kvailis / po-kvailis / prie-kvailis / kvail-okas / pus-kvailis*; *apy-žilis / žil-okas / žil-svas / pus-žilis*; *apy-piktis / po-piktis / pikt-okas* | "somewhat X" adjectives: prefix apy-/po- (+ending -is, -ė) vs suffix -okas |
+| *apy-pigis / pig-okas*; *apy-kreivis / po-kreivis / kreiv-okas*; *apy-trumpis / trump-okas / po-trumpis / prie-trumpis*; *apy-kvailis / po-kvailis / prie-kvailis / kvail-okas* / *pus-kvailis* (LKŽe); *apy-žilis / žil-okas / žil-svas* / *pus-žilis* (LKŽe); *apy-piktis / po-piktis / pikt-okas* | "somewhat X" adjectives: prefix apy-/po- (+ending -is, -ė) vs suffix -okas |
 | *did-akis / didž-ia-akis* | |
 
 ### 8.2 One member standard, others not (periphery, LKŽe / dialect only)
@@ -183,7 +184,7 @@ Terms: synonyms = same root, DIFFERENT derivation types; variants = same type, d
 ## 9. Norm notes
 - p. 333 — Adjectives of "somewhat X" with *apy-*/*po-* take endings -is, -ė (*apyaukštis*, *pobjauris*); variants keeping the base ending (*pokarštas, pobrangus*) occur in dialects.
 - p. 336 fn. 56 — Of the derivative variants (*akimojis / akymojis / akiūmojis*, *basligalis / basliugalis*, *vasarošiltis / vasaršiltis*) not all are standard; the standard language normally uses only some.
-- p. 373 — Both with-vowel and without-vowel adjective+noun compounds (*rudabarzdis / rudbarzdis*) are standard and acceptable; endings of a derivation type are a tendency, not a rule.
+- p. 373 — The variants *rudabarzdis* and *rudbarzdis* are both standard. The usual ending for a derivation type is a tendency.
 - p. 373 + fn. 143 — *bendra-* person compounds: ending -is, -ė standard; forms in -ius / -ėjas / -orius (*bendraautorius, bendraįkurėjas, bendraorganizatorius*) are non-norm ("netaisyklingos darybos").
 - p. 373 fn. 142 — *pobrangus, pogeras, pojaunas, platokus, skalsokus, šviesokus, tankokus* are LKŽe-only (not typical of the standard language).
 - p. 375 fn. 148–150 — Of *uždaržė / uždaržis / užudaržė / užudaržis* only *uždaržė* is usual in the standard language; of *užraistė*... only *užraistė*; *užausis* usual (variants LKŽe); *palova* not usual.

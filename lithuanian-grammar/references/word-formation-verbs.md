@@ -13,7 +13,7 @@ Contents: 1 Overview · 2 Suffixed verbs (14.1) · 3 Prefixed verbs (14.2) · 4 
 - Suffix variants: the book lists ~11 suffixes (-dinti, -enti, -ėti, -(i)auti, -inėti, -inti, -(i)oti, -yti, -(i)uoti, -uriuoti, -telėti), with ~80 variants (-dėti, -lėti, -nėti, -sėti; -čioti, -l(i)oti, -n(i)oti, -snoti, -šnoti ...).
 - Parallel variants exist (*linktelėti / linktelti / linkterėti / linkterti*); the standard language mostly uses one or some of them; for the momentary suffix mostly **-telėti** (the variants -telti, -terėti, -terti are peripheral, found in LKŽe) (p. 458–459).
 - Base stem may change: root vowel/consonant alternation, e.g. *gras-inti* (: *grėsti*), *talp-inti* (: *tilpti*), *lak-ioti* (: *lėkti*), *klaidž-ioti* (: *klysti*), *ūg-telėti* (: *augti*).
-- Reflexive on the base is often dropped: *juok-inti* (: *juoktis*); sometimes kept: *boks-uotis*, *gimin-iuotis*, *mėg-autis*.
+- A derivative can lose the reflexive marker of its base (*juoktis → juokinti*). Other verbs acquire a reflexive marker along with a suffix: *boksas → boksuotis*, *giminė → giminiuotis*, *mėgti → mėgautis*.
 - Foreign verbs in **-izuoti**: treated differently in the literature; Jakaitienė takes -iz- as a more complex variant of -uoti (*autor-izuoti*, *detal-izuoti*, *ideal-izuoti*, *special-izuoti*; with a loan base: *aktual-izuoti* : *aktualus*, *normal-izuoti*, *aromat-izuoti*).
 
 ## 2. Suffixed verbs (priesagų vediniai) (p. 458–470)
@@ -39,7 +39,7 @@ Mostly from nouns and adjectives; far fewer from numerals, pronouns, adverbs (*d
 - -(i)auti can be built from almost any person noun when needed (*barmenauti*, *bedarbiauti*), but not all such verbs are needed in the standard language: *taksistauti* is not needed in BK (p. 463 fn 403).
 
 ### 2.2 From verbs (veiksmažodiniai, deverbatyvai) (p. 465–469)
-Verb-from-verb suffixation is rich. Some verbs keep the suffix in all principal forms (*klyk-auti, -auja, -avo*), others have a shorter suffix in past/present (*gul-dyti, gul-do, gul-dė*; *pil-styti, pil-sto, pil-stė*; *link-sėti, link-si, link-sėjo*), others only in the infinitive (*lauž-yti, lauž-o, lauž-ė*). Root vowel often changes (*alp-ėti* : *alpti*, *auš-inti* : *aušti*, *gul-dyti* : *gulti*).
+Verb-from-verb suffixation is rich. Some verbs keep the suffix in all principal forms (*klyk-auti, -auja, -avo*), others have a shorter suffix in past/present (*gul-dyti, gul-do, gul-dė*; *pil-styti, pil-sto, pil-stė*; *link-sėti, link-si, link-sėjo*), others only in the infinitive (*lauž-yti, lauž-o, lauž-ė*). Root vowel often changes (*lenkti → lankstyti*, *riekti → raikyti*, *kirpti → karpyti*, pp. 466–467).
 
 | Meaning | Gloss | Suffixes | Examples |
 |---|---|---|---|
@@ -135,7 +135,7 @@ These are the most productive; because they are regular they usually have no dic
 - Growing group of *į-* + *-inti* verbs: *įdabartinti*, *įdrauginti*, *įliteratūrinti*, *įpaminklinti*, *įvaldovinti*.
 - The reflexive particle is an auxiliary formant, not a separate derivation method; it is often added when prefixed verbs are formed: *atsi-tikti* (: *tikti*).
 - Reflexive can change a verb's individual meaning (*imtis, lauktis, stebėtis*).
-- Suffix + reflexive: *boks-uotis*, *gimin-iuotis*, *ož-iuotis*, *mėg-autis*; reflexive + prefix: *at-sikelti*, *su-sipešti*, *nusi-čiaudėti* (DLKG treats these as mixed; this book does not).
+- *Boksuotis, giminiuotis, ožiuotis, mėgautis* acquire a suffix and a reflexive marker together. *Atsikelti* and *susipešti* add a prefix to already reflexive *keltis* and *peštis*. DLKG counts the simultaneous addition of a suffix or prefix and a reflexive marker as mixed formation. Its prefixed examples include *nusičiaudėti* and *prisivalgyti* (pp. 475, 479–480 n. 446).
 
 ## Norm notes
 - *saviizoliuotis* ✗ (*savi-* duplicates the reflexive particle) → ✓ *izoliuotis* (p. 458 fn 391).
@@ -145,5 +145,5 @@ These are the most productive; because they are regular they usually have no dic
 - *taksistauti* is not needed in standard Lithuanian (p. 463 fn 403).
 - *primesti* means "add a lot by throwing"; it does not mean "to think up / suppose" (book: such prefixed verbs are not recommended in BK, see KB) (p. 477 fn 441).
 - -inėti / -dinėti verbs such as *pereidinėti, pralaiminėti, užsidarinėti* have non-standard use noted in KB (the book only points to the usage dictionary) (p. 468 fn 423).
-- "Non-standard use" of one verb of the group *atkurti, atsodinti, perdaryti, perdažyti, perrašyti, perpinti* is pointed to in KB without naming which (p. 478 fn 443).
+- *Perpinti* means “weave again” here. The book refers readers to KB for nonstandard usage of this verb (p. 478 n. 443).
 - Verbs like *išspausdinti* / *atspausdinti*, *atžymėti*, *išbalsuoti*, *nužmogėti*, *nužmoginti* are only in some dictionaries; differences are noted in KB (p. 474–476, 480).

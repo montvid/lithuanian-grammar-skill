@@ -19,9 +19,9 @@ Answers: which letter to write (a/ą, e/ę/ė, i/y/į, u/ū/ų, i as softness ma
 - Stressed a, e are short or long by rule, always written a/e (no spelling effect).
 
 ## i as softness mark (minkštumo ženklas) (pp. 42, 59, 60–61)
-- Before a back vowel (a, ą, o, u, ū, ų, uo) a soft consonant is written with **i** after it; i is then not a separate sound: *miuziklas, siurbė, šioks, šiaudas, griovė, žalius*.
-- Soft consonants (except j) before front vowels (e, ę, ė, i, y, į, ie) need no mark. Before back vowels and at word end, consonants are hard.
-- Loanwords: l/r may be soft before a back vowel; then e replaces a, and i marks softness: *populiarus, distiliatas, girlianda, apeliantas, melionas, flioksas, celiuliozė, tuberkuliozė, celiulitas, aliuzija, fliuktuacija; buriatai, variagai* (p. 60–61).
+- Before a back vowel (a, ą, o, u, ū, ų, uo) write **i** after a soft consonant except **j**, which is inherently soft. The **i** marks softness without adding a separate vowel in *miuziklas, siurbė, šioks, šiaudas, griovė, žalius*.
+- Before front vowels (e, ę, ė, i, y, į, ie), consonant softness needs no written mark. Before back vowels the distinction matters, as in *lapų* and *lapių*. At the end of a word before a pause, paired consonants are hard.
+- In some loans, written **i** marks soft l or r before a back vowel. The following vowel is fronted in speech. In written **ia**, the a can sound like e. Examples include *populiarus, distiliatas, girlianda, apeliantas, melionas, flioksas, celiuliozė, tuberkuliozė, celiulitas, aliuzija, fliuktuacija; buriatai, variagai* (p. 60–61).
 - *biblioteka, melioracija, jubiliatas, kioskas* (and derivatives): io/ia may be read as softness mark + vowel or as vowel i + j; spelling is the same (p. 48, 61).
 - Word-initially, soft p b t d before a back vowel occur only in loans: *piurė, biuras, tiubeteika, diukeris* (p. 63).
 - Soft affricates č, dž before back vowels are written with i: *pėsčias, delčia, sukčius, skrandžiai, vadžios, slidžių, vaikščioti, nejučiom, gardžiai, didžiūnas*; recent loans too: *čiapatis, džiulepas, kačiasa, čioperis, čimičiuris, gočiudžangas* (pronounced soft). (p. 63)
@@ -31,21 +31,21 @@ Answers: which letter to write (a/ą, e/ę/ė, i/y/į, u/ū/ų, i as softness ma
 - Exceptions (contracted standard forms): *pasilsėti, pasilsi, pasilsėjo* (< pasiilsėti...), *neina* (< ne eina) (p. 86).
 - A [j] pronounced (inserted) between i and another vowel in loans has no letter in the book's spellings: *dialogas, entuziazmas, sociumas, čempionas, biologas, dieta, klientas, naivus, eseistas, altruizmas, heroika*; at the stem-ending join of declinable words: *Maria, Matias* (pronounced with an inserted j; spelled without j between i and a).
 - Word-initial *ie-* (also after a prefix or reflexive particle) is pronounced with j but written without: *ietis, ieva, ieško, paieškos, suieškoti*. Only a few words keep written j: *jie, jiedu, jiedvi, jievaras, Jieznas, jiezniškis, Jiesia* (p. 94).
-- Shortened endings are written as pronounced: *rytoj, Vilniuj, erdvėj, medyj, sudiev, tuoj, kairėn, anądien, šiandie* (p. 74–75, 93–94; these are shortenings; the book does not rate them).
+- Keep the established spellings of shortened forms such as *rytoj, Vilniuj, erdvėj, medyj, sudiev, tuoj, kairėn, anądien, šiandie*. Before a pause, the final **j** in *rytoj, Vilniuj* and **v** in *sudiev* sound vowel-like (pp. 74–75, 94).
 
 ## Assimilation and devoicing: pronounced, NOT written (pp. 59–62, 94)
 - Standard rule (fonologinis-morfologinis principas): write the letter that the consonant has before a vowel or a sonorant (l m n r j v), or that the prefix/suffix has. Examples: *lipdavo* (pronounced b, write p), *augti* (pron. k, write g), *išdroš* (pron. ž, write š), *mokesčiai* (pron. š, write s; cf. *-estis*).
-- Voiceless/voiced agreement: *liepžiedis, gnybti, rąstgalys, vidpadis, piktžolė, atbulas, lakdavo, sprogsta, užkurti, išdrožė, trečdalis, didžponis, dangtis, pusgyvis*.
-- Word-final voiced consonants are pronounced voiceless but written voiced: *niekad, visad, daug, vislab, dievaž, daugmaž*. Soft final consonants are pronounced hard; spelling unchanged (*vėl*).
-- s/š, z/ž, c/č, dz/dž next to each other agree in pronunciation, but spelling keeps the letters: *rūpesčiai, išvaizdžiai, išcentrinė, uždzyravo, nes čepsi, iš citatos, už dzūko, valsčius, pavyzdžiui, išdavė, užtarė*. Free-style speech does not always assimilate.
+- Voiceless/voiced agreement: *liepžiedis, gnybti, rąstgalys, vidpadis, piktžolė, atbulas, lakdavo, sprogsta, užkurti, išdrožė, trečdalis, didžponis, dangtis, pusgyvis, išdavė, užtarė*.
+- Before a pause, paired voiced obstruents are pronounced voiceless. Keep their usual spelling in *niekad, visad, daug, vislab, dievaž, daugmaž*. Sonorants stay voiced, as with l in *vėl*. Across a word boundary pronunciation can depend on the next sound (pp. 91, 93–94).
+- s/š, z/ž, c/č, dz/dž next to each other agree in pronunciation, but spelling keeps the letters: *rūpesčiai, išvaizdžiai, išcentrinė, uždzyravo, nes čepsi, iš citatos, už dzūko, valsčius, pavyzdžiui*. Free-style speech does not always assimilate.
 - n before p/b is written n though pronounced m: *senbernis, vienpusė*.
-- p/b may be dropped in speech in -mps-, -mpt- groups but is written: *klimpsta, įtemptas, zvimbti, skambtelėti, pampsiukas, klumpdirbys* (p. 87).
+- After m and before s, t or d (including their soft counterparts), p or b may be omitted in speech. Keep it in writing: *klimpsta, įtemptas, zvimbti, skambtelėti, pampsiukas, klumpdirbys* (p. 87).
 - Contraction hidden in spelling: *lūšna* (cf. *lūžo*), *muš* (p. 84).
 
 ## Double consonants (geminatos) (pp. 86–87)
-- At a morpheme boundary (prefix+root, two roots of a compound, particle+word) BOTH letters are written, though only one is pronounced (morphological principle): *perrašymas, iššokti [+], užžymėjo [+], dešimttūkstantinė, keturratis, kontrrevoliucija*. The book shows other cases with a hyphen at the morpheme break (*puod-dangtis, dobil-laukis, šėm-margis, vanden-nešys, pus-septinto, kiek-kart*; also *taip pat* is two words), so a joined spelling is not confirmed.
+- Write both consonants where a prefix meets the root or two parts of a compound meet: *perrašymas, iššokti, užžymėjo, puoddangtis, dobillaukis, šėmmargis, vandennešys, pusseptinto, kiekkart, dešimttūkstantinė*. Across words the space remains, as in *taip pat*. The two consonants usually sound like one. In careful or emphatic speech either a longer consonant or both consonants may be heard, particularly **rr** in *keturratis, kontrrevoliucija*.
 - Where the two letters differ, they are NOT doubled: *užšokti, išžarsto, žygkelis, rytdiena* (žš, šž, gk, td written as is, even if pronounced alike).
-- Inside verb forms the geminate from root + ending is NOT written (phonetic spelling) — one consonant:
+- At the boundary between the root and a verb suffix, write a single consonant in the following forms:
   - infinitive: *šniokšti* (< šniokšt-ti, the underlying double t is not written), *švirkšti*
   - present in -sta: *vėsta* (cf. *vėso*), *pailstu*
   - future: *dus* (cf. *dusti*), *liesiu* (cf. *liesti*)
@@ -55,16 +55,16 @@ Answers: which letter to write (a/ą, e/ę/ė, i/y/į, u/ū/ų, i as softness ma
 
 ## Loan consonants (pp. 62–63)
 - f, h, ch (x), and affricates c, č, dz, dž are used in loans and interjections: *fantazija, feldmaršalas, šachta, chirurgas, haskiai, Helijas; cha, chi, aha, oho, tfiu, uf, uch*. Older loans adapted these to native p k g: *Prancūzija, Kristus*.
-- Affricates in native words only in onomatopoeia/interjections: *cit, čvankt, dzagnoti, džarkšt*; old loans: *cukrus, činšas, Kūčios, kindziukas*; new: *cokolis, kalcis, čadra, kapučinas, džaulis, džipas*.
-- Final clusters: no -ns, -nš in standard (nasal vowel instead): *kęs, gręš* (p. 66). Colloquial *norints, dešimts* occur in speech (footnote, p. 66).
+- In native words, affricates occur in interjections, sound-imitating words and their derivatives (*cit, čvankt, dzagnoti, džarkšt*). Soft č and dž also occur in ordinary inflection, as in *svečių* and *gaidžio* (p. 83). Loan examples include *cukrus, činšas, Kūčios, kindziukas* (older) and *cokolis, kalcis, čadra, kapučinas, džaulis, džipas* (newer).
+- The nasal vowel letters in *kęs* and *gręš* reflect an earlier n before s or š (p. 66). Consonant-stem genitives retain **ns**, as in *vandens* and *šuns* (pp. 177, 188). The colloquial forms *norints, dešimts* occur in speech (p. 66 n. 6).
 
 ## Not found in this part
-Syllable division/hyphenation at line ends (only syllable boundary dots in transcription), capitals, punctuation of words. Rules for the order of ą ę į ų are not given.
+Pages 95–96 show spoken syllable boundaries in ordinary spelling (*lais-tau, o-a-zė*) and in transcription. This part gives no rules for line-end hyphenation, capitals, punctuation of words or the order of ą ę į ų.
 
 ## Norm notes
 - p. 42: i, u (short) vs y, ū, į, ų (long) must not be interchanged; stressed i, u are not lengthened in speech.
-- p. 42: invariable loans end in -ė, not -e (*ateljė, esė*).
+- pp. 42–43, 167: A final long [eː] in an indeclinable loan is written **ė**, as in *ateljė, esė*. Other indeclinable loans have different final vowels, as in *tango, taksi*.
 - p. 59–60: spelling follows morphology, not assimilated pronunciation (*lipdavo*).
-- p. 86: geminate at morpheme boundary written (*perrašymas*); in verb forms and in loans single (*vėsta, klasė*).
+- pp. 86–87: Write both consonants where a prefix meets the root (*perrašymas*) or two compound parts meet (*puoddangtis*). Write one consonant in verb forms such as *vėsta* and in adapted loans such as *klasė*. Some transparent loans retain both, as in *siurrealizmas*.
 - p. 86: *pasilsėti, neina* are standard contracted exceptions.
 - p. 94: j before initial *ie-* not written (exceptions: *jie*, *jiedu*, *jiedvi*...).

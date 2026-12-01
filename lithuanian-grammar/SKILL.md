@@ -13,11 +13,11 @@ Fluent-sounding Lithuanian is easy to produce and easy to get subtly wrong: the 
 
 Run these on your draft one by one. They catch most mistakes, and each takes seconds.
 
-1. **Greeting and address are in the vocative**, set off by commas: *Laba diena, Mindaugai,* · *Gerbiama Rasa,* · *Sveiki, kolegos,*. Names and titles: *-as* → *-ai* for names (*Jonas → Jonai, Mindaugas → Mindaugai, Petrauskas → Petrauskai*) but *-e* for common nouns (*ponas → pone, daktaras → daktare*); *-is* → *-i* (*Algis → Algi*); *-ys* → *-y* (*Stasys → Stasy*); *-us* → *-au* (*Paulius → Pauliau, direktorius → direktoriau*); *-ė* → *-e* (*Eglė → Egle, Kazlauskienė → Kazlauskiene*); *-a* stays (*Rasa, kolega*).
+1. **Use the vocative in direct address** and set it off with commas, as in *Laba diena, Mindaugai,* or *Gerbiama Rasa,*. Choose the form by declension. Compare *Algis → Algi*, *brolis → broli* and *žvėris → žvėrie*. For titles, compare *daktare* and *mokytojau* (pp. 175, 179–182).
 2. **Every number fits its noun.** Gender: *du vyrai* but *dvi ataskaitos* (acc *du vyrus, dvi ataskaitas*). Noun form: after 1, 21, 31… singular (*21 darbuotojas*, acc *21 darbuotoją*); after 2–9, 22–29… plural in the same case (*3 sąskaitos*, acc *3 sąskaitas*); after 10–20, 30, 40… 100, 1000 genitive plural (*12 svečių, 30 dienų, 100 eurų*).
-3. **Every preposition has its case**: *su* + instrumental (*su pagarba, su draugu*); *į, per, pas, apie, prieš, pagal* + accusative; *iš, be, nuo, iki, prie, ant, dėl, tarp* + genitive.
-4. **Every verb has its case**: a negated verb takes the genitive (*neturiu laiko*); *laukti, ieškoti, norėti, reikėti* + genitive; *padėti, dėkoti, pritarti* + dative; *domėtis, džiaugtis, tikėti* + instrumental.
-5. **Adjectives, participles and pronouns agree** with their noun in gender, number and case: *gera knyga, gerą knygą, gerų knygų*; *esu dėkingas* (a man), *esu dėkinga* (a woman).
+3. **Check the case governed by each preposition.** Use *su* + instrumental, *į, per, pas, apie, prieš, pagal* + accusative, and *iš, be, nuo, iki, prie, ant, dėl, tarp* + genitive. In quantity expressions, *apie* and *per* can act as particles and leave the case to the rest of the sentence (pp. 549, 568, 594).
+4. **Check each verb’s government.** Direct negation turns an accusative object into a genitive (*neturiu laiko*). Verbs such as *pritarti* keep their dative under negation (*tokiam sprendimui nepritarė*). Use *laukti, ieškoti, norėti, reikėti* + genitive, *padėti, dėkoti* + dative, and *domėtis, džiaugtis, tikėti* + instrumental.
+5. **Check agreement with the noun.** An adjective, attributive participle or agreeing pronoun follows the noun’s gender, number and case (*gera knyga, gerą knygą*). Possessives *mano, tavo, savo* keep their form. A relative takes its case from its own clause (*knyga, kurią skaitau*).
 6. **Every word is a real Lithuanian word**, spelled with its diacritics (ą č ę ė į š ų ū ž). If you are not sure a word or form exists, replace it with a plain common one; never let a Russian, Polish or English word stand in for a Lithuanian one. Usual closings of a letter: *Pagarbiai* or *Su pagarba*; *Geros dienos*; *Iki pasimatymo*.
 
 If a check leaves you unsure, look the point up in the reference files listed at the end instead of guessing.
@@ -29,14 +29,14 @@ If a check leaves you unsure, look the point up in the reference files listed at
 3. Whenever you hesitate over a form or a construction, open the matching reference file (table at the end) and copy the pattern. The files are lookup tables: read the one section you need, or search them all for a Lithuanian term or word, for example `grep -rn "šauksmininkas" references/`.
 4. When proofreading someone else's text, go sentence by sentence through the same checklist, change only what is wrong, and say what you changed and which rule it follows.
 
-Marks used in the reference files: `✗` a non-standard form, `✓` its replacement; `[+]` a standard form or rule added to complete what the book leaves implicit; "(p. 180)" the book page. For cases and prepositions the book separates **main** from **peripheral** meanings. Peripheral ones sit at the edge of the norm, so in neutral prose choose the main construction.
+The references use `✗` for a non-standard form, `✓` for its replacement and `[+]` for a supplied standard form or rule. Page citations refer to the printed book. For cases and prepositions, a **peripheral** meaning may be restricted to a fixed expression such as *priėjome prie išvadų*. Follow the usage or register label for that construction (pp. 575, 589).
 
 ## Checklist
 
 Check in this order; it follows how often each thing goes wrong.
 
 1. **Case of every noun phrase.** Find what governs it (verb, preposition, another noun, numeral, negation) and confirm the case that governor requires.
-2. **Agreement.** Every adjective, participle, pronoun and ordinal matches its noun in gender, number and case, even when they stand far apart; the predicate matches the subject.
+2. **Agreement.** Identify the noun that controls each adjective, attributive participle, ordinal or agreeing pronoun. For a relative pronoun, determine case inside its own clause. Check the predicate against its subject.
 3. **Numerals.** The numeral decides the form of the noun, and the numeral itself is declined.
 4. **Verb forms.** Person endings, the right stem (present, past or infinitive), the place of the reflexive *-si-*.
 5. **Participles.** *-damas* versus *-ant / -us* versus *-ęs*.
@@ -63,18 +63,18 @@ Check in this order; it follows how often each thing goes wrong.
 | locative | vietininkas (Vt.) | kur? kame? |
 | vocative | šauksmininkas (Š.) | (address) |
 
-- **Direct object**: accusative — *skaitau knygą*. Under negation it turns genitive — *neskaitau knygos, neturiu laiko* — and so does the object of an infinitive that depends on a negated verb: *nenoriu skaityti knygos*.
+- **Direct object.** Compare affirmative *skaitau knygą* with negative *neskaitau knygos*. The genitive is also usual with a dependent infinitive (*nenoriu skaityti knygos*). A more distant negation allows an accusative object, as in *Nėra sunku bandyti pakeisti sutartį* (pp. 527, 535–536).
 - **Absence**: genitive — *laiko nėra, mamos nėra namie*.
 - **Indefinite amount, and after quantity words and measures**: genitive — *nusipirkau duonos, atėjo svečių; daug žmonių, keletas dienų, litras pieno, dalis lėšų*.
 - **Verbs that take the genitive**: *laukti, ieškoti, norėti, reikėti, trūkti, bijoti, siekti, tikėtis, pasiilgti, atsisakyti, vengti, laikytis; klausti ko, prašyti ko, linkėti ko*.
 - **Verbs that take the dative**: *duoti, sakyti, padėti, patikti, pritarti, prieštarauti, vadovauti, atstovauti, kenkti, trukdyti, priklausyti, dėkoti kam (už ką)*.
 - **Verbs that take the instrumental**: *domėtis, džiaugtis, didžiuotis, žavėtis, stebėtis, rūpintis, tikėti, pasitikėti, abejoti, naudotis, remtis, vadovautis, skųstis, sirgti, prekiauti*; what one becomes or works as: *tapo mokytoju, dirba vadybininku*.
-- **Tool or vehicle**: bare instrumental — *rašyti pieštuku, važiuoti autobusu*.
-- **Time**: a point is accusative (*pirmadienį, trečią valandą, kitą savaitę, vasarą*), duration is accusative (*visą dieną*), frequency is *kas* + accusative (*kas rytą*), a part of the day or a period is locative (*ryte, vakare, jaunystėje, devynioliktame amžiuje*), "during" is *… metu* (*pamokos metu*).
+- **Tool or vehicle.** Both the bare instrumental (*rašyti pieštuku, važiuoti autobusu*) and *su* + instrumental (*su pieštuku, su visuomeniniu transportu*) can express the means (p. 580).
+- **Time.** Use accusative for a point (*pirmadienį, trečią valandą, kitą savaitę, vasarą*) or duration (*visą dieną*). For recurrence, *kas* occurs with accusative (*kas rytą*) and nominative (*Kas metai atvažiuodavo*, p. 522). A part of the day or period can take locative (*ryte, vakare, jaunystėje, devynioliktame amžiuje*). For “during”, use *pamokos metu*.
 - **Place**: where — locative (*mieste, namuose*); where to — *į* + accusative (*į miestą*).
 - **Purpose, "for X"**: dative (*vaistai vaikams, medžiagos namui statyti*); with verbs of motion a genitive (*atėjau knygos*).
-- **Possessor or attribute**: genitive placed before its noun — *mokyklos direktorius, Lietuvos sostinė*.
-- **Address**: vocative, set off by commas — *Laba diena, Jonai! Gerbiama direktore, …* Common nouns in *-as* take *-e* (*pone, drauge*), personal names in *-as* take *-ai* (*Jonai, Petrai*); *-is* → *-i* (*Algi, broli*), *-ys* → *-y* (*Stasy*), *-us* → *-au* (*Pauliau, sūnau*), *-jas* → *-jau* (*mokytojau*), *-ė* → *-e* (*Egle*), *-a* stays (*Rasa, mama*).
+- **Possessor or attribute.** A genitive usually precedes its noun (*mokyklos direktorius, Lietuvos sostinė*). Coordinated modifiers can take other positions (p. 687).
+- **Address.** Common *-as* patterns include *draugas → drauge*, *mokytojas → mokytojau* and the short diminutive *broliukas → broliuk*. Many personal names take *-ai* (*Jonas → Jonai*). Compare first-declension *brolis → broli* with third-declension *širdis → širdie, žvėris → žvėrie*. Other patterns include *Stasys → Stasy, sūnus → sūnau, Eglė → Egle, mama → mama* (pp. 140, 175, 179–182).
 
 Full inventory of meanings per case: `references/case-usage.md` (it opens with a meaning → case index).
 
@@ -97,20 +97,21 @@ Tables: `references/nouns.md`, `references/adjectives.md`, `references/pronouns.
 | *vienas, viena* (1, 21, 101…) | singular, same case | *vienas euras, dvidešimt viena diena* |
 | *du…devyni, dvi…devynios* (2–9, 22–29…) | plural, same case | *du eurai, penkios dienos, su trimis draugais* |
 | *dešimt, vienuolika…devyniolika*, tens, *šimtas, tūkstantis, milijonas* | genitive plural | *dešimt eurų, dvylika dienų, šimtas žmonių* |
-| decimal fraction, *pusantro, pusė* | genitive singular | *2,5 litro, pusantro metro* |
+| decimal or *pusantro* with a singular unit of measure | genitive singular | *2,5 litro, pusantro metro* |
+| *pusė* | genitive of the whole being divided, singular or plural | *pusė metro, pusė visų dūrinių* (p. 421) |
 
 - Numerals 1–9 take the gender of the noun: *du mėnesiai, dvi savaitės*.
-- Plural-only nouns take the plural numerals *vieni, dveji, treji, ketveri…*: *dveji metai, treji marškiniai, vienos durys*.
+- Use plural numerals *vieni, dveji, treji, ketveri…* with **countable** plural-only nouns (*dveji metai, treji marškiniai, vienos durys*). A mass noun such as *klijai* requires a countable unit if a number is needed (pp. 172–173, 206).
 - In a compound ordinal only the last word is an ordinal: *dvidešimt pirmas amžius*. The day of the month is feminine, agreeing with *diena*: *lapkričio šešiolikta diena*, "on the 16th" *lapkričio šešioliktą dieną*.
 
 Details: `references/numerals.md`.
 
 ### Agreement
 
-- Coordinated subjects of different gender take a masculine plural predicate adjective or participle: *Gatvė ir šaligatvis nuvalyti.*
-- Polite *jūs* to one person: verb in the plural, adjective or participle in the singular of that person's gender — *Ar jūs esate pasiruošusi?*
+- Coordinated subjects of different genders usually take a masculine plural predicate adjective or participle (*Gatvė ir šaligatvis nuvalyti*). A preceding predicate can agree with the nearest subject (*nuvalytos ir gatvės, ir šaligatviai*, p. 505).
+- With polite *jūs* for one person, use a plural verb. An adjective or participle usually takes the singular and the addressee’s gender (*Ar jūs esate pasiruošusi?*). Plural agreement also occurs, rarely (*Dėde, ar jūs būtumėt norėję…*, pp. 506–507).
 - With *tai, viskas, kas* the predicate adjective is neuter: *Tai svarbu. Viskas aišku.*
-- A predicate adjective after an ordinary verb stays nominative: *Vaikai parėjo laimingi* (✗ *laimingais*).
+- A secondary predicate adjective agrees with the noun it describes. A subject can give nominative (*Vaikai parėjo laimingi*[+], p. 512), and a direct object can give accusative (*duris paliko praviras*, pp. 605–606).
 - Relative *kuris* takes gender and number from the noun it refers to, and case from its role in its own clause: *knyga, kurią skaitau; žmonės, su kuriais dirbu*.
 - When the possessor is the subject of the clause, the possessive is *savo* for every person: *Aš myliu savo šeimą* (not *mano šeimą*).
 
@@ -119,7 +120,7 @@ Special cases (quantity words, indeclinable nouns, titles of women): `references
 ### Verbs
 
 - A verb is known by three forms — infinitive, 3rd person present, 3rd person past: *rašyti, rašo, rašė*; *eiti, eina, ėjo*; *duoti, duoda, davė*. The present and past stems cannot be guessed from the infinitive.
-- Present, by the 3rd-person ending: *-a* → *-u, -i, -a, -ame, -ate* (*nešu, neši, neša*); *-i* → *-iu, -i, -i, -ime, -ite* (*tikiu, tiki*); *-o* → *-au, -ai, -o, -ome, -ote* (*rašau, rašai, rašo*).
+- **Present tense.** First conjugation includes both *nešu, neši, neša, nešame, nešate* and *verčiu, verti, verčia, verčiame, verčiate*. The latter has *t* in the second-person singular and *č* in the other forms. The second conjugation has *-iu, -i, -i, -ime, -ite* (*tikiu, tiki*), the third *-au, -ai, -o, -ome, -ote* (*rašau, rašai, rašo*) (p. 242).
 - Past: *-o* → *-au, -ai, -o, -ome, -ote* (*dirbau, dirbo*); *-ė* → *-iau, -ei, -ė, -ėme, -ėte* (*rašiau, rašei, rašė*).
 - The 3rd person is the same in singular and plural.
 - Future: infinitive stem + *-siu, -si, -s, -sime, -site* (*rašysiu, rašys*). Note *būti → bus, lyti → lis*; *nešti → neš, vežti → veš*.
@@ -127,7 +128,7 @@ Special cases (quantity words, indeclinable nouns, titles of women): `references
 - Reflexive *-si*: at the end of an unprefixed form (*mokausi, mokaisi, mokosi, mokomės, mokotės; mokytis*); right after the prefix or *ne-* otherwise (*nesimoko, pasimokyti, neprisimenu*).
 - When an outside agent performs the action, use the passive, not the reflexive: *Parduotuvė uždaroma 19 val.*
 - Subjectless sentences take no dummy subject: *Lyja. Šalta. Man šalta. Reikia eiti. Galima pradėti.*
-- A subject pronoun is normally left out when the verb ending already shows the person (*Rytoj atvažiuosiu*); keep it for contrast or emphasis [+].
+- A subject pronoun can be omitted when the verb ending identifies the person (*Imsiu ir nueisiu*). An explicit pronoun can carry emphasis (*Aš pats moku*, pp. 678, 726).
 
 Tables: `references/verbs.md`.
 
@@ -145,10 +146,10 @@ Reflexive forms: *remdamasis, remdamasi, remdamiesi, remdamosi*; uninflected *re
 ### Prepositions
 
 - **+ genitive**: *ant, be, dėl, iki, iš, nuo, prie, tarp, šalia, greta, netoli, arti, virš, vietoj, link, anot, pasak*; *už* (behind, beyond), *po* (after).
-- **+ accusative**: *į, per, pro, prieš, pas, apie, aplink, pagal, palei, paskui*; *už* (for, in return for, in favour of), *po* (around, all over; "each").
+- **Accusative** follows *į, per, pro, prieš, pas, apie, aplink, pagal, palei, paskui*, as well as *už* for an exchange or support and *po* for distribution or movement around an area. In quantities, *apie* (“about”) and *per* (“over”) can modify an independently governed phrase. Compare *apie du šimtai / apie du šimtus* and *Per šimto eurų tam nepakaks* (pp. 549, 568, 594).
 - **+ instrumental**: *su, ties, sulig*; *po* (under).
-- *pas* is for a person or a person's place (*pas gydytoją*), not for things.
-- *dėka* stands after its noun and only for a welcome result: *draugų dėka*.
+- *Pas* commonly marks someone’s location or a visit to a person or animal (*pas gydytoją, pas gyvulius*). The book also records peripheral uses for a location by an object (*pas krosnį*, pp. 563–564).
+- For a favourable result, *dėka* normally follows the genitive of a person or people (*draugų dėka*). Outside official prose, preposed *Dėka tėvų* is a secondary variant (p. 272).
 - Cause: *dėl* for an outside, objective cause (*dėl blogo oro*); *iš* for a cause inside the person (*iš džiaugsmo*); *nuo* for the outside cause of a state (*nuo šalčio*).
 - Direction versus location: *einu į mokyklą* but *esu mokykloje*.
 
@@ -157,20 +158,20 @@ Inventory: `references/prepositions.md`; every meaning of every preposition: `re
 ### Word order
 
 - Neutral order is subject – verb – object. Known information comes first, new or important information last; move a phrase to the end to make it the point of the sentence.
-- A genitive attribute and an agreeing adjective stand before the noun (*naujas mokyklos direktorius*); prepositional attributes stand after it (*knyga apie karą*).
-- A quantity word precedes its genitive (*daug žmonių*). *Ne* stands directly before the word it negates. *Ar* or the question word opens a question.
+- In neutral order, an agreeing adjective or a genitive attribute usually precedes the noun (*naujas mokyklos direktorius*), and a prepositional attribute usually follows it (*knyga apie karą*). Coordinated modifiers also allow *bekryptį, be tikslo, be pabaigos judėjimą* and *skepetėlę, žalią, plono šilko* (p. 687).
+- A quantity word usually precedes its genitive (*daug žmonių*) and can stand last for focus. *Ne* normally comes before the element it negates. Yes/no questions can use intonation alone (*Tu eini namo?*). An interrogative word often opens the question and can also come last (*Ropę rovė kas?*, pp. 100–101, 733–734).
 
 Details: `references/word-order.md`.
 
 ### Punctuation
 
-- A subordinate clause is set off by commas, on both sides when it stands inside the sentence. It is introduced by *kad, jog, kuris, kai, kol, nes, kadangi, jei(gu), nors, kaip, ar* (indirect question) and the like: *Žinau, kad jis atvyks. Knyga, kurią skaitau, yra įdomi.*
+- Subordinate clauses ordinarily take commas, including a closing comma when embedded (*Knyga, kurią skaitau, yra įdomi*). When the clause serves as the subject of a nominal predicate, a dash can mark the boundary (*Kas ryžosi pasipriešinti represijoms – didvyriai*, p. 631).
 - A comma stands before *o, bet, tačiau*. No comma before a single *ir, ar, arba* that joins two words or phrases. Repeated *ir… ir…, nei… nei…* take commas.
 - Parenthetical words are set off: *žinoma, deja, beje, be abejo, pavyzdžiui, vadinasi, mano nuomone, anot…, pasak…*. Modal words usually are not: *galbūt, turbūt, tikriausiai, greičiausiai, iš tikrųjų, vis dėlto, pagaliau*.
 - Address is set off: *Laba diena, Jonai, kaip sekasi?*
-- Clarifications introduced by *tai yra (t. y.), būtent, arba, kaip antai, pavyzdžiui* are set off.
-- A participial phrase after its noun is set off (*laiškas, parašytas vakar, dingo*); before the noun it is not (*vakar parašytas laiškas dingo*).
-- A simple comparison takes no comma: *elgiasi kaip vaikas; daugiau kaip penki kilogramai*.
+- Set off a clarification read as a separate explanation. With two coequal attributes joined by *t. y.*, the opening comma can stand alone (*Menkesnius, t. y. antro sėjimo rugius reikės pjauti vėliau*, p. 658).
+- Set off an expanded participial attribute following its noun (*laiškas, parašytas vakar, dingo*). Before its noun an ordinary attribute takes no comma (*vakar parašytas laiškas dingo*). An independent causal reading can take a comma (*Išgąsdinti laisvės, mes dar nesuprantame…*, pp. 728–729, 747).
+- An integrated comparison takes no comma (*elgiasi kaip vaikas, daugiau kaip penki kilogramai*). An explanatory or appositive comparison can be set off (*Žvėris, kaip vilkas, visada išlaiko…*). The reading can also make commas optional around *lyg tarp kitko* (pp. 660, 697).
 - Direct speech: *„Ateisiu rytoj“, – pasakė jis.* In dialogue: *– Ateisiu rytoj, – pasakė jis.*
 
 Details: `references/address-parentheticals-lists.md`, `references/sentence-types.md`, `references/sentence-parts.md`, `references/direct-speech-and-text.md`.

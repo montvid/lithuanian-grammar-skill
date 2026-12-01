@@ -6,13 +6,13 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 
 ## 1. Basics (p. 272, 275)
 - Over 70 prepositions in modern Lithuanian; they link a noun/pronoun case form to a verb, less often to a noun, adjective, numeral, pronoun, adverb: *nuvyko į Varšuvą; lauktuvės iš kelionės; panaši į mamą; antras nuo galo skiemuo; toli nuo mokyklos*.
-- In standard language (BK) prepositions govern only THREE cases: **gen, acc, ins**. Dative with prepositions occurs only in dialects and folklore (p. 274 fn 83).
-- Counts: gen > 50 prepositions; acc ~ 20 (fewer than 20); ins only 4 (*su, sulig, ties, po*).
+- The morphology chapter lists three regularly governed cases in the standard language: **gen, acc, ins**. It records dative uses in dialects and folklore (p. 274 fn 83). The syntax chapter also lists fixed *po* + dative expressions, e.g. *po dešinei*, *po šiai dienai* (pp. 570–571).
+- Counts: gen > 50 prepositions; acc > 20; ins only 4 (*su, sulig, ties, po*).
 - Meaning of a preposition is inseparable from the case it is used with. Primary prepositions are polysemous (~30); secondary ones are mostly monosemous, mostly local.
 - A preposition is mostly placed BEFORE the case form: *ant sofos, į kalnus, prie jūros* (✗ *sofos ant*).
 - Case ending vs preposition (same function): *rašau su parkeriu* = *rašau parkeriu*; *einu į mokyklą* = *einu mokyklon* (illative).
 
-## 2. Postpositions (polinksniai) and position (p. 272–273, 277, 279, 281)
+## 2. Postpositions (polinksniai) and position (pp. 272–273, 277, 279–281)
 | Word | Governs | Position | Notes |
 |---|---|---|---|
 | dėka | gen | normally AFTER the noun | cause of a favourable action/state, with persons: *Tų žmogelių dėka…; Energingo vado dėka…* |
@@ -20,8 +20,8 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 | dėl | gen | before the noun | *Dėl balsavimo motyvų…*; cause, aim, concession, subject of documents (not a postposition) |
 | link(ui) | gen | usually after, also before | *Kryžkalnio link; jų linkui; link galaktikos centro*; *linkui* rare in official language |
 | vietoj | gen | before OR after | *vietoj Petro* / *Kitas jo vietoj* |
-| vietoje | gen | long form only AFTER the noun | *Kitas jo vietoj*; *Kitas vietoje jo* (book example shows vietoje after/before pronoun: *vietoje jo*) |
-- Others (*dėlei, link(ui), vietoj(e)*): "after more often, before less often".
+| vietoje | gen | p. 273 records it before the pronoun; table 72 (p. 280) specifies the long form only after the genitive | *Kitas vietoje jo būtų džiaugęsis* (p. 273). For the position before the genitive, the table gives the short form *vietoj*, as in *vietoj Petro*. |
+- The prose on p. 273 describes *dėlei, link(ui), vietoj(e)* as more frequent after the genitive.
 - The book classes all of these as prepositions despite the name polinksniai.
 
 ### dėka (p. 272)
@@ -71,11 +71,13 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 | į | direction; time; aim, result | *į namus; į gydytoją; į senatvę; išversta į 469 kalbas* |
 | pagal | place along; direction; basis (in accordance with) | *pagal srovę; pagal įstatymą; Evangelija pagal Luką; ne pagal jėgas* |
 | palei | place along (like pagal 1) | *Palei marias*; typical of free styles |
-| pas | place; direction (to a person) | *pas gydytoją; pas uošvius; pas jį gyvenau* |
+| pas | place with a person or animal; direction to a person; see pp. 563–564 for peripheral uses with inanimate places | *pas gydytoją; pas uošvius; pas jį gyvenau* |
 | paskui | direction; time | *paskui rodyklę; Paskui vyrą išvyko* |
 | per | place through; distance; measure; time; excess; means | *per upę; per Kėdainius; per mažai; per platus; per 680 metų; per šiaudelį; per agentūrą* |
 | prieš (*priešais* can replace it for place, direction, manner) | place in front; opposite direction; time | *Prieš / priešais jį stovėjo šuo; prieš Kristaus gimimą; prieš vestuves* |
 | pro | movement past/through; manner | *pro langą; pro mane; pro sukąstus dantis* |
+
+In quantity expressions *apie* and *per* can also mark approximation or excess while the phrase keeps the case required by the sentence (pp. 549, 568, 594).
 
 ### 4.3 Instrumental (įnagininkas) (p. 284–285, table 74)
 | Preposition | Meaning | Example |
@@ -106,8 +108,8 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 
 ## 7. Norm notes
 - p. 272: *dėka* normally goes after the noun in standard language (gen of persons); before the noun it can be used as a secondary variant outside official discourse.
-- p. 273: *dėlei, link(ui), vietoj(e)*: normally after, sometimes before.
-- p. 274 fn 83: dative with prepositions only in dialects/folklore.
+- pp. 273, 280: *dėlei, link(ui), vietoj(e)* occur more often after the genitive. Table 72 restricts the long form *vietoje* to that position; the prose on p. 273 also records *vietoje jo*.
+- p. 274 fn 83: some prepositions take the dative in dialects and folklore. For fixed expressions with *po* + dat, see pp. 570–571.
 - p. 275 fn 84: *viduj, vidur, abigaliai* not in BK / very rare.
 - p. 279: *linkui* rare in official language.
 - p. 279: *pirm, pirmiau* more typical of informal sphere (found in writing and fiction).

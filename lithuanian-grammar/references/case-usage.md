@@ -21,7 +21,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 | You want to express | Use | Entry |
 |---|---|---|
 | direct object | acc: *skaitau knygą* | acc 1 |
-| direct object of a NEGATED verb | gen: *neskaitau knygos* | gen 7.1 (infinitive after a negated verb: gen 7.4, 17) |
+| formerly accusative direct object of a negated verb | gen, as in *Jis neturi priešų* (p. 526) | gen 7.1 (infinitive with a negated governing verb: gen 7.4, 17 or acc 5, 11) |
 | "there is no X", X missing | gen: *mamos nėra namie* | gen 7.2 |
 | indefinite amount, "some X" | gen: *nusipirko duonos, atėjo svečių* | gen 6 |
 | object of seeking, waiting, wanting, fearing, lacking, needing, avoiding | gen: *laukti lietaus, bijoti gyvačių, reikia padangų* | gen 1 |
@@ -34,7 +34,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 | experiencer in subjectless sentences | dat: *man šalta, vaikams nuobodu, kam nors reikės budėti* | dat 4.1 |
 | intended use, "for X" | dat: *vaistai sužeistiesiems, medžiagos namui statyti* | dat 7.2, 7.3 |
 | planned duration, "for a week" | dat: *išvyko savaitei* | dat 7.1 |
-| tool, means, vehicle | ins: *rašyti pieštuku, važiuoti dviračiu* | ins 2 |
+| tool, means, vehicle | ins, as in *skristi lėktuvu* and *važinėti dviračiais* (p. 537). Also *su* + ins (*su pieštuku*, p. 580) | ins 2 |
 | object of *domėtis, džiaugtis, abejoti, tikėti, skųstis, sekti, vadovautis* | ins: *domėtis naujovėmis* | ins 1 |
 | what one becomes, turns into, works as | ins: *tapo medžiu, dirbo mokytoju* | ins 4, 6 |
 | manner | ins: *visomis jėgomis, anglų kalba, didžiąja raide* | ins 7 |
@@ -45,7 +45,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 | field or sphere | loc: *politikoje, žuvininkystės srityje* | loc 1.8 |
 | time: point or date, day, season | acc: *trečią valandą, šeštadienį, vasarą* | acc 6.1 |
 | time: how long | acc: *visą naktį, kelias savaites* | acc 6.2 |
-| time: how often | *kas* + acc: *kas vakarą* | acc 6.3 |
+| time: how often | *kas* + acc (*kas vakarą*) or nom (*kas metai*) | acc 6.3, nom 5 |
 | time: period of life, century, part of day | loc: *jaunystėje, devynioliktame amžiuje, ryte, vakare* | loc 2 |
 | time: "during X", "at times" | ins: *pamokos metu, pastaruoju metu, retkarčiais* | ins 9 |
 | address | voc: *Direktore, Pone Petrauskai* | voc 1 |
@@ -53,7 +53,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 ## How to read the table (p. 589–590)
 - Each case lists **main meanings** (pagrindinės), **peripheral meanings** (periferinės), and **uses not connected with government** (su valdymu nesusijęs vartojimas). The last group counts as main, not peripheral.
 - The main/peripheral split rests essentially on normative publications. Peripheral = uses normative sources treat as non-systemic, plus phraseological / figurative fixed phrases (peripheral because of shifted meaning, not because of their norm status). The book does not call peripheral uses errors. The book states no preference rule between main and peripheral constructions.
-- Rule of thumb for writing (this skill's advice, not a statement of the book): in neutral prose prefer a main-meaning construction where one exists; peripheral ones are real but narrower.
+- Check the register or norm note for the individual construction. A fixed expression may be peripheral solely because its meaning is specialised.
 - Numbering is continuous within a case, for cross-references.
 - *plg.* (compare) = the other form's meaning is synonymous (interchangeable). *žr. dar* (see also) = close but different meaning; mind the difference when choosing. A *plg.* on one side and *žr. dar* on the other means the second form is a variant only for part of the cases.
 - Divisions are approximate; many intermediate meanings exist, especially among adverbial and object meanings.
@@ -90,7 +90,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 10. Object with neuter participles: *Senų miškai mylėta*; *Jų jau ir bulvės kasama*. Official-style lists: *Rašte nurodoma atsisakymo ... **pagrindai**, sprendimo apskundimo **tvarka ir terminai**; ... **vardas, pavardė ir parašas***.
 
 ### Uses not connected with government
-11. Symbolic names as non-agreeing attribute: *darželyje-lopšelyje „**Boružėlė**“*; *su viešąja įstaiga „**Menogenas**“*. (plg. gen 10)
+11. Symbolic names as non-agreeing attribute: *darželyje-lopšelyje „**Boružėlė**“*; *su viešąja įstaiga „**Meno genas**“*. (plg. gen 10)
 12. First element in fixed construction: *vienas kito paieškos, paklusti **vienas** kitam*.
 13. Vocative-and-agent unity (address with nom): *Dėdė kalbėjot apie sodybos pardavimą*; *Kur tu žmogus dėsies*.
 14. Address apposition *ponas*: *Ponas valdytojau, kaip bankas reaguos...?*
@@ -120,7 +120,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 10. Possession / attribute (the common noun + noun genitive): *paraudo **klevo** lapai*; *tėvų namuose*; *uosto kranai*; *ąžuolo suolai*; *Suvirinimo aparatas*; *Sausio mėnesio atlyginimą* (plg. už + acc 3); *Akcininkų susirinkimas*; *Duonos kepimas*; *kitos nuomonės*; *geros būklės*; *Klaipėdos miestas*; *Dunojaus upė*; *Rasos perlai*; *debesų jūra*; with names: *„**Žalgirio**“ komandoje*; *„**Versmės**“ gimnazijoje* (plg. nom 11); *Jis – blaivaus **proto** žmogus* (plg. ins 16).
 11. Partitive subset (išskirtis): *Vienas **ąžuolų** buvo papuvęs*; *Kukutis yra vienas gražiausių **paukščių*** (plg. iš 6).
 12. Respect / topic ("as for X"): ***Ūgio** krepšininkas nebuvo labai aukštas*; *septintą valandą **vakaro***; ***Tolumo** miškas nėra labai toli*; ***Gabumo** gabus, tik neapsisprendęs*.
-13. Intensification, same-root words: *Valandų **valandomis***; *Gražių gražiausią*; *Senų senovėje*.
+13. Intensification, same-root words: ***Valandų** valandomis*; *Gražių gražiausią*; *Senų senovėje*.
 14. *visų* + superlative: ***Visų** skaniausias buvo tortas*; *išaudė **visų** dailiausiai*.
 15. Addressee with *klausti, prašyti* when there is no content genitive, and *atsiprašyti*: *klausia **žvejo***; *Prašysiu **tėčio** išleisti*; *Atsiprašyk **kaimyno*** (plg. gen 22; acc 8).
 
@@ -143,7 +143,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
    - 4.1 Impersonal one-member sentences / participial constructions: ***Kam nors** reikės budėti*; ***Jam** nesisapnavo*; *Pagailo **man** paukštyčių*; ***Vaikams** nuobodu*; *Kaip **man** tuo nesidžiaugti?!*; *Kad taip **mums** tokius namus turėti*; *Nėra **Seimo nariui** svarbesnės užduoties*; *Nėra **kam** jo paguosti* (plg. nom 7); dative absolute: *Aušružei auštant*; *saulelei tekant*.
    - 4.2 In two-member sentences: ***Keleiviams** jau kaminai matyti*; ***Jiems** bus daug darbų*; *Senam **šuniui** kaulai per kieti*.
 5. Comparison (similar, equal, suited): *prilygti jos **balsui***; *tinka bet kokiam **orui***; *statmena **kraštinei***; *analogiškas ... **punktui***; *proporcingas **grėsmei*** (žr. dar su 8).
-6. Attribute with nouns of verbal origin retaining the verb's government: *Meilė **gėlėms***; *Užuojauta **draugei***; *Pagarba **vyresniesiems***; *Neapykanta **broliui***; *Reikalavimai **vadovams*** (plg. ant 4).
+6. Dative attribute of a deverbal noun. Derivation can change the governed case (*mylėti savo šalį* → *meilė savo šaliai*, p. 604): *Meilė **gėlėms***; *Užuojauta **draugei***; *Pagarba **vyresniesiems***; *Neapykanta **broliui***; *Reikalavimai **vadovams*** (plg. ant 4).
 7. Purpose (paskirtis):
    - 7.1 Duration: *visai **savaitei***; *Valandėlei atsitraukė* (plg. acc 6.1); *trims **dienoms***; *mėnesiui kelis šimtus eurų* (plg. per 2.3); *rytojui*; *antram **pusmečiui***.
    - 7.2 Aim: *Šventei išsikepė pyragą*; *vietos **nakvynei***; *vartoti **gydymui***; *skyrė ... sankryžos **rekonstrukcijai***; *įrangą **tuneliams** kasti*; *medžiagų **namui** statyti*; *laikas **rugiams** sėti*; *tinka ypatingoms **šventėms*** (plg. prie 6); (plg. acc 1).
@@ -190,7 +190,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 2. Means, instrument: *skristi **lėktuvu***; *važinėti **dviračiais***; *prekiauja naftos **produktais***; *priveršime **suktuku***; *krauna **kranu***; *žarstė **delnais***; *prilaikė **pečiais***; *neišlaikysi **rankomis*** (plg. ant 1.3); *išvažiavome **motociklais***; *Apsivilkęs šiltais **kailiniais***; *ausiuos žieminiais **batais*** (plg. acc 3; su 2.4); *tiriama **teleskopais***; *Mikroskopu galima sekti* (plg. per 7; pro 2); material/covering: *sukaustytas **ledu***; *nukloti **sniegu***; *nubalinti **šerkšnu***; *Žmogaus laisvė gali būti ribojama **įstatymais*** (plg. gen 9).
 3. Object with a weaker "means" nuance, less directed action: *patraukė **pečiais***; *linksėjo **galva***; *skėsčiojau **rankomis***; *trankė **kibirais***; *šiugždeno **popieriais***; *Vilkėjau **striuke***; *avėti **batais***; *Mūvėti **kojinėmis***. (plg. acc 3)
 4. Resultative object with verbs of becoming: *pasivertė **ponaičiu***; *darosi **šalimis***; *virto **jaunuoliais***; *taps **medžiu***; *užaugo **medžiu***. (plg. į 5.3)
-5. Companion object with verbal adjectives (participles): ***Kibirais** nešina ... šeimininkė*; ***Arkliu** vedinas berniokas*; ***Sparnu** velkinas paukštis*; ***Vaikais** vedina moteris*.
+5. Companion object with deverbal adjectives: ***Kibirais** nešina ... šeimininkė*; ***Arkliu** vedinas berniokas*; ***Sparnu** velkinas paukštis*; ***Vaikais** vedina moteris*.
 6. Temporary state expressed by noun: *dirbo generaliniu **direktoriumi***; *Padirbęs **mokytoju***; *pabūti **piršliu***; *dirbo **pusberniu***; *Piemeniu būti*. (plg. už 1.5)
 7. Manner: *įjojo **šuoliais***; *spruko **kūlverščiais***; *Piktuoju nieko nepasieksi*; *Visomis **jėgomis***; *Pradėjo snigti dideliais **kąsniais***; *Saujomis braukė uogas*; *Žodis **žvirbliu** išlekia*; *Tu **vilku** kauksi*; *nuolatiniu **bendravimu***; *švietimu ir **pavyzdžiais***; ***Piktumu** mielas nebūsi*; *visų kaimo gyventojų **vardu***; *pavojaus **režimu***; *dviem **egzemplioriais***; *anglų **kalba***; *dizaino **atžvilgiu***; *nauja **eilute*** (plg. loc 1; iš 4); *didžiąja **raide*** (plg. iš 4).
 8. Place:
@@ -207,7 +207,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 
 ### Peripheral meanings
 14. Content of a feature: *įkyrūs savo **rėkimu***; *garsi savo **praeitimi***; *vertingas ... duomenų **gausa***; *patraukli viršelių **dizainu*** (plg. dėl 4); *panašūs **išvaizda***; *įvairūs **tematika***; *neįprastas gerąja žodžio **prasme***.
-15. State/feature with concrete (body-part) nouns: *ilgais, neplautais **plaukais***; *sveikomis **kojomis***. (plg. gen 19)
+15. State/feature with concrete (body-part) nouns: *ilgais, neplautais **plaukais***; *sveikom **kojom***. (plg. gen 19)
 
 ### Uses not connected with government
 16. Concessive reduplications: *Juokas **juokais***; *pažadai **pažadais***; *Miškas **mišku**, o valgyti reikia*.
@@ -220,14 +220,14 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 1. Place:
    - 1.1 Extent of movement: ***Gatvėje** vėjas nešioja liekanas*; ***Miške** sklido ūžesys*. (plg. ins 8.3)
    - 1.2 Area of multi-directional action: *lakstė **pievoje***; *Vaikštinėjome **sode***; *irstėsi **ežere***. (plg. po + acc 1.1; ins 8.3)
-   - 1.3 Place of activity: *Dirbti **palėpėje***; *Ravėti **darže***; ***Žemaičiuose** ... **aukštaičiuose***; *rausėsi **kišenėje***; *tavo **praeityje***. (plg. pas 1; po + acc 1.4)
-   - 1.4 Location: *slėpėsi **žolėse***; *Javuose*; *Beržyne*; ***Namuose** jaučiuosi saugus*; ***Romane** yra*; ***Tolybėse** blyksėjo*; ***Lenktynėse** pasitaiko*. (žr. dar po + acc 1.3; tarp 1.3; plg. ins 8.4) Typographic: *rašoma **naujojoje eilutėje*** (plg. ins 7; iš 4); *rašomos **kabutėse***; *tekste **skliaustuose*** (plg. su 3; tarp 6).
+   - 1.3 Place of activity: *Dirbti **palėpėje***; *Ravėti **darže***; ***Žemaičiuose** ... **aukštaičiuose***; *rausėsi **kišenėse***; *tavo **praeityje***. (plg. pas 1; po + acc 1.4)
+   - 1.4 Location: *slėpėsi **žolėse***; *Javuose*; *Beržyne*; ***Namuose** jaučiuosi saugus*; ***Romane** yra*; ***Tolybėse** blyksėjo*; ***Lenktynėse** pasitaiko*. (žr. dar po + acc 1.3; tarp 1.3; plg. ins 8.4) Typographic: *rašoma **naujoje eilutėje*** (plg. ins 7; iš 4); *rašomos **kabutėse***; *tekste **skliaustuose*** (plg. su 3; tarp 6).
    - 1.5 Surface: ***Lentynoje** rikiavosi tomai*; ***Lape** buvo parašytas šūkis*. (plg. ant 1.2)
    - 1.6 Place with the meaning of sight/presence: *susidedu daiktus **akyse***; *nuolat turi turėti **akyse***. (plg. po + ins 2; prieš 2)
    - 1.7 Mixed place, time, condition: ***Lietuje** dirbome visą pusdienį*; *stovėjome **mėnesienoje***; *apsvarstyti **tyloje***; ***Tvankumoje** dirbti ... neįmanoma*; ***Prietemoje** važiuoti nėra malonu*. (žr. dar ins 9)
    - 1.8 Sphere of activity: *įsitvirtinti ... organizavimo **srityje***; *bendradarbiaujame **žuvininkystėje***; ***Praktikoje** įstatymai ne visada veikia*; ***Politikoje** reikia diplomatiškos elgsenos*; *Ankstyvojoje **poezijoje***; *žmoguje*.
 2. Time:
-   - 2.1 General period or approximate time with modifier: ***Jaunystėje** turėjome daugiau pasiryžimo*; *Jo **amžiuje** nederėtų*; ***Devynioliktame amžiuje***; *Devintame ... **dešimtmetyje***; ***Rugpjūtyje** naktys vėsios* (plg. acc 6.1); *dienos **pabaigoje***; *Pirmojoje nakties **pusėje***; *Švenčių **išvakarėse***.
+   - 2.1 General period or approximate time with modifier: ***Jaunystėje** turėjome daugiau pasiryžimo*; *Jo **amžiuje** nederėtų*; ***Devynioliktame amžiuje***; *Devintame ... **dešimtmetyje***; ***Rugpjūtyje** naktys vėsios* (plg. acc 6.1); *dienos **pabaigoje***; *Pirmoje nakties **pusėje***; *Švenčių **išvakarėse***.
    - 2.2 Time of day: ***Ryte** visi kėlėsi*; ***vakare** nenorėtų pasėdėti*; ***pavakaryje***; ***naktyje*** (plg. acc 6.1; ins 9).
    - 2.3 Duration of repeated action: *keletą kartų **metuose***; *kartą **dienoje***; *Du kartus **savaitėje*** (plg. per 2.2).
    - 2.4 Passage of time: *Diena **dienon*** [old locative]; ***Vakarop** ėmė vėsti*. (plg. į 3)

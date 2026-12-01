@@ -53,15 +53,15 @@ Partial agreement (nepilnasis): one adjective/participle before several heads th
 - Formal plural agreement (participle in pl) is possible but RARE (only a few corpus-type examples): *Dėde, ar jūs būtumėt norėję...*; *Rimantai, jūs būtumėt linkę dalyvauti...*; *Nesate nusivylę absoliučiai?* The plural participle gives a polite/respectful/official shade (stylistic).
 - A noun part of a compound predicate is put in the singular by meaning: *Jūs esate tiesmukiškas pragmatikas; Jūs be galo nelaimingas žmogus*; feminine noun predicate is semantically feminine: *Auklėtoja, jūs tikriausiai būsite nepastebėjusi...; ... jūs, ponia Agota, buvote tokia stipri, energinga*.
 - Adjective predicate with generic sense likely singular: *Ar jūs toks mažatikis? Jūs visiškai teisus. Jūs aukštas.*
-- Other agreeing forms can also show formal pl: *Jūs, kaip Būgų bičiulis ..., norėčiau, kad ... parašytumėte į vertindami jų veiklą* (rare, morphological).
+- Other agreeing forms can also show formal pl: *Jūs, kaip Būgų bičiulis ..., norėčiau, kad ... parašytumėte įvertindami jų veiklą* (rare, morphological).
 - Formal (pl) agreement is supported by a plural finite verb next to it, by masculine as unmarked gender, and by the neuter-like participle form identical to masc pl (see 3.6).
 
 ### 3.3 Coordinated subjects (pp. 507-508)
 | Situation | Predicate adjective/participle | Example |
 |---|---|---|
 | Several sg nouns, same gender | pl (meaning: not one bearer) | *Darius, Vytas ir Aurelijus buvo išradingiausi; Ir gidas, ir vaikai buvo labai pavargę* |
-| Different genders | masculine pl (generic) | *Gatvė ir šaligatvis nuvalyti, pabarstyti*; *Šaligatvis ir gatvė nuvalyti...* |
-| Different gender AND number | masculine pl | *...temperatūros pažemėjimas bei tokios kaitos erdvinės savybės yra didesni* |
+| Different genders, predicate after the subjects | masculine pl (generic); for a preceding predicate see §2 (p. 505) | *Gatvė ir šaligatvis nuvalyti, pabarstyti*; *Šaligatvis ir gatvė nuvalyti...* |
+| Different gender AND number, predicate after the subjects | masculine pl | *...temperatūros pažemėjimas bei tokios kaitos erdvinės savybės yra didesni* |
 | aš ir tu, mixed sexes | masculine pl | *Aš ir tu buvome susitarę anksčiau* (masc. is generic only when the pronouns stand for different sexes; two males: masc, not generic) |
 | aš ir tu, both female | feminine pl | *Ir aš, ir tu tuo metu jau buvome apsisprendusios* |
 | Alternative conjunction (ar, arba) | sg, by one of the subjects | *Parko prižiūrėtojas ar gėlininkas taką būtų sutvarkęs tą pačią dieną* |
@@ -81,7 +81,7 @@ Direct syntactic link is to the quantity word; the meaning link is to the geniti
 | Quantity word given qualifiers (*visa daugybė*) | agrees with it | *Ties mirusio vado namais buvo susirinkusi visa daugybė žmonių* |
 | Uncountable gen (no pl) | neuter (bevardė giminė) | *Dalis svorio būtų tekę labai silpnoms atramoms; Daug liūdesio ... būtų sugniuždę jį; Kubas vandens buvo išlaistyta* |
 
-- Both options exist for declinable quantity words (dalis, daugybė...): the author chooses between showing the quantity or the content; semantic (with the genitive) is more frequent. A formal-gender link with the quantity word also occurs: *Daug ne maisto prekių parduotuvių ... buvo užsidariusios; Daugybė smulkių plastiko fragmentų yra nusėdę*.
+- Both options exist for declinable quantity words (dalis, daugybė...): the author chooses between showing the quantity or the content; semantic (with the genitive) is more frequent. The predicate can also match the gender of the genitive noun (*parduotuvių* feminine, *fragmentų* masculine): *Daug ne maisto prekių parduotuvių ... buvo užsidariusios; Daugybė smulkių plastiko fragmentų yra nusėdę*.
 - Predicate meaning matters: motion verbs (*parėjęs, nuskridęs*) go with the doers (gen): *Nedidelis būrelis vaikų jau buvo parėję*; state/process (*sušalęs, supuvęs*) goes with the quantity word: *Viena krūva piktžolių jau buvo supuvusi*. Contrast *Kibirėlis uogų tebūtų parduotas* (price/quantity) vs *Kibiras ankstyvųjų bulvių buvo pasodintos* (action on potatoes).
 - Even a genitive-case participle is sometimes used with a quantity subject (agreeing with the gen, in gen): *Dalis gandrų jau buvo išskridusių prieš savaitę; Gana daug gydytojų yra išvykusių į užsienį; Juk daug lietuvių išeivių buvo išsimokslinusių*; same for compound object: *Turime išlikusių visą pluoštą polonezų* (p. 511).
 - Indefinite pronoun/numeral + partitive: number by the meaning of the quantity: *Vienas kitas iš dalyvių buvo nusiteikę gana priešiškai; Kažkas iš savanorių buvo jau sunešęs visas dėžes; Daug kas iš susirinkusiųjų buvo pasirengę taikiai išspręsti; Kiekvienas kalbėjusiųjų buvo linkę pritarti*.
@@ -128,9 +128,9 @@ The relative pronoun agrees only in gender and number with its antecedent; its c
 - Normally same case and number; gender cannot change (nouns are not inflected for gender) but agrees where the noun allows: *Visi mokytojai yra dideli mokyklos patriotai. Kaimo merginos buvo pirmosios festivalio rengėjų pagalbininkės. Tą minutę jis atrodė tikras nevykėlis. Danutė buvo paslaugiausia ir maloniausia ... darbuotoja.*
 - Classification (class of things) uses sg of one gender even for varied subjects: *Pilkoji varna yra varninis paukštis; Varputis yra piktžolė.*
 - Plural subject, many countable things, class word: pl by number: *Lapės yra gudrūs žvėrys; Žiurkės yra agresyvūs graužikai.*
-- Mixed-sex coordinated subjects chosen from a group: masc pl (unmarked): *Daiva, Vaida ir Rasa yra geriausi šių metų administracijos darbuotojai* (fem pl would only describe them).
+- When women are selected from a group including men and women, the predicate noun can take the unmarked masculine plural: *Daiva, Vaida ir Rasa yra geriausi šių metų administracijos darbuotojai* (feminine plural would describe the women themselves).
 - Abstract (uncountable, sg-only) noun predicate with pl subject: number differs: *Vaikai – ir mažos bendruomenės, ir visos šalies ateitis; Medžiai – tai miesto žaluma ir vėsuma.*
-- Case is NOT agreed only to mark temporariness (instrumental): *Susirgus žmonai, jis visą mėnesį turėjo būti ir šeimininke, ir aukle.*
+- A noun predicate can take the instrumental to mark a temporary role: *Susirgus žmonai, jis visą mėnesį turėjo būti ir šeimininke, ir aukle.*
 
 ### 6.2 Instrumental after becoming verbs and *būti*
 - *tapti, virsti, darytis*: noun in ins is a complement, not agreement: *Po penkerių metų jis tapo gydytoju. Kuklus berniukas darėsi ryžtingu ir veikliu vyru. Abejonės ... virto sunkiai pakeliama graužatimi. ... liko baukščiu, nesavarankišku jaunuoliu.*
@@ -154,7 +154,7 @@ Agrees with the subject in number when subject is 1st/2nd person pronoun: *Aš n
 - p. 505: adjective before coordinated nouns agrees with the nearest; other heads only in case/number.
 - p. 506: polite *jūs* to one person: predicate singular by meaning; plural participle is formal/respectful/official and rare.
 - p. 507: masc pl participle with fem pl noun (*Šios taisyklės ... įsigalioję*) is only a secondary norm variant (KP1 2002), heard colloquially, peripheral.
-- p. 508: different genders/numbers of subjects: masc pl; aš ir tu = masc pl only when mixed sexes.
+- pp. 505, 508: a following predicate normally takes masculine plural for mixed-gender subjects. A preceding predicate often agrees with the nearest subject; aš ir tu = masc pl only when mixed sexes.
 - p. 509-511: semantic agreement with the genitive dominates for pure quantity words; sg head agreement for *minia, būrys, kolona...*; neuter for uncountable gen.
 - p. 512-513: non-agreement in case allowed with *vadinti, laikyti, pripažinti, skelbti, išrinkti*; instrumental adjective with *tapti, virsti, darytis* is regular; elsewhere ✗; unclear in attributes (*tapusios skaitomiausios / -a?*) — no strict norm.
 - p. 514-515: 1pl with *kas, kiekvienas, visi* when speaker included, 2pl when excluded.

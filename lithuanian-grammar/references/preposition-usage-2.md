@@ -10,7 +10,7 @@ Answers: which case does preposition X take, which numbered meaning covers my se
 
 ## How to read the table (Lentelių paaiškinimai, p. 589–590)
 - Meanings are split into **main** (pagrindinės) and **peripheral** (periferinės). The split rests essentially on normative publications: peripheral = uses normative sources treat as non-systemic, plus phraseological / figurative fixed phrases (peripheral because of shifted meaning and narrower use, not because of their status vs. the norm).
-- Rule of thumb for writing (this skill's advice, not a statement of the book): in neutral prose prefer main-meaning constructions; peripheral ones are real but narrower. The book does not call any of them an error.
+- Use the register or norm note for the individual construction. A fixed expression can be peripheral solely because its meaning is specialised.
 - Meanings that are "not connected with government" (*Su valdymu nesusijęs vartojimas*: parentheticals, predicate/attribute states) are, per the book, counted with the MAIN meanings, not the peripheral ones. They are marked "(non-gov.)" below.
 - Numbering is continuous per preposition/case so cross-references work. Case names in cross-refs: nom = vardininkas, gen = kilmininkas, dat = naudininkas, acc = galininkas, ins = įnagininkas, loc = vietininkas; "prep X" = prielinksnis X (e.g. "prep pro 1.2").
 - **plg.** = the meanings are synonymous (competing constructions). **žr. dar** = close but different meaning; take care over the difference.
@@ -20,7 +20,7 @@ Answers: which case does preposition X take, which numbered meaning covers my se
 - Many intermediate meanings exist beyond those listed; borderline cases belong to the nearest numbered one.
 
 ## per + acc (p. 565–568)
-Governs acc only. Main meanings:
+As a preposition, *per* governs the accusative. In quantity expressions it can also modify a phrase whose case comes from the sentence (4.2, pp. 568, 594). Main meanings:
 - **1 Place**
   - 1.1 direction across an area: *per laukus nuskuodė*, *plaukėme per upes*, *eiti per kabantį tiltą*, *per dangų nugirgsėjo žąsų virtinė* (plg. ins 8.2)
   - 1.2 through, piercing: *per kaminą dūmai neina*, *per vartus įvažiavo*, *per langus veržėsi liepsna*, *per tokius tamsius akinius* (plg. prep pro 1.2)
@@ -67,7 +67,9 @@ Main:
 
 Peripheral:
 - **5 Metonymic time after which**: *po mokyklos*, *po universiteto*, *po ligoninės*
-- **6 (non-gov.) emotional parentheticals / worn phrases**: *Po perkūnų, kada baigsis…*, *Po šimts pypkių*, *Eik tu po velnių!*
+
+Uses outside government:
+- **6 Emotional parentheticals / fixed phrases**: *Po perkūnų, kada baigsis…*, *Po šimts pypkių*, *Eik tu po velnių!*
 
 ### po + dat
 - **1 Direction**: *suk po dešinei*, *nuvažiavo po kairei* (plg. prep į 1; prep po + ins 2)

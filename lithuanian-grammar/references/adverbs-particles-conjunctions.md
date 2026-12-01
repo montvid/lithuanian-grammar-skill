@@ -28,7 +28,7 @@ Contents: 1 Adverbs · 2 Particles · 3 Conjunctions · 4 Interjections · 5 Iš
 ## 2. Particle (dalelytė) (p. 288–296)
 - Uninflected, adds shades of meaning, modality, emotion; ~100 particles. Some can stand alone as an answer: *Ar rytoj susitiksime? Taip.* / *…ar ne?*
 - Structure: simple (*ar, be, dar, gi, ne, nė, net, pat, tik, taip, tiek, lyg, jau*); fused compound written as ONE word (*argi, bene, kone, nebe, nebent, negi, netgi, tartum, tiktai, nejaugi, galbūt, galgi, kadgi, visgi, beje, antai*); phrase particles written SEPARATELY (*ko tik, lyg ir, ne tik, vos tik, vien tik, kaip ir, vis dėlto, vis tiek, be kita ko, tarp kitko*).
-- *Tarsi, tartum* come from *tu tarsi*; *galbūt* < *gali būti* (written as one word).
+- *Tarsi* comes from *tu tarsi* and *tartum* from *tu tartum*; *galbūt* < *gali būti* (written as one word).
 - Writing of *gi* with other words: see https://vlkk.lt/konsultacijos/6707 (book only points there, p. 293 fn 94).
 
 ### Position (p. 289)
@@ -39,7 +39,7 @@ Contents: 1 Adverbs · 2 Particles · 3 Conjunctions · 4 Interjections · 5 Iš
 ### Inventory by function (table 77, p. 291–296)
 | Group | Particles | Examples |
 |---|---|---|
-| precising (tikslinamosios), quantity/degree | bemaž, beveik (veik), kone, mažne, mažkone, kuo tik, per, ne, tik, vos tik (+ dar, jau, vėl, vis, vis dar) | *per didelis, kad jį nešiotum; vos ilgėliau negu metus* |
+| precising (tikslinamosios), quantity/degree | bemaž, beveik (veik), kone, mažne, per, tik, vos | *per didelis, kad jį nešiotum; vos ilgėliau negu metus* |
 | precising: course/duration | dar, jau, kuo tik, tik, vėl, vis, vis dar | *ne visi dar yra užsiregistravę; Kai jau jį pamatėme* |
 | pat: limit of place/time | pat | *prie pat lango; toks pat žiaurus kaip ir…* |
 | singling out (išskiriamosios) | tik, tiktai, bent, ir, ypač, kad ir, nebent, net, net ir, nė, nors, vien, vien tik | |
@@ -54,21 +54,21 @@ Contents: 1 Adverbs · 2 Particles · 3 Conjunctions · 4 Interjections · 5 Iš
 | question / doubt | ar, argi, argi ne, ar ne, bene, gal, galgi, kažin, kažin ar, lyg ir, negi, nejau, nejaugi | *Ar tau nešalta? Bene jis viską mato? Nejaugi negalima buvo…?* |
 | comparison (apparent) | lyg, lyg ir, kaip, kaip ir, tarsi, tartum, tarytum | *Jis kaip ir žadėjo atvažiuoti; lyg susitarta* |
 | wish / urging | te, tegu, tegul, lai, kad; na (urging); še, te (offering) | *Tegul kas nors sustabdo…; Lai gyvuoja…; Kad tau tik pasisektų!; Na, paimkite šią dovaną* |
-- Negation: *ne* negates a concept or whole sentence (*Ne tau, Martynai, mėlynas dangus; ne aiškesnę, o tik daug nesuprantamesnę*) and is used in comparison *daugiau nei dvi valandos* (nei in comparison); *nebe* = state/action no longer (*nebe taip žiūri; – Nebe.*); *nė* = emphatic negation of any word/phrase (*nė vienas žmogus; nė galvoti; nebuvau nariu nė dienos*).
+- Negation: *ne* negates a concept or whole sentence (*Ne tau, Martynai, mėlynas dangus; ne aiškesnę, o tik daug nesuprantamesnę*) while *nei* introduces the comparison in *daugiau nei dvi valandos*; *nebe* = state/action no longer (*nebe taip žiūri; – Nebe.*); *nė* = emphatic negation of any word/phrase (*nė vienas žmogus; nė galvoti; nebuvau nariu nė dienos*).
 - Question particles: *ar, gal, ar ne* = plain question; *bene* may carry guess; *argi, negi, nejau(gi)* add surprise/doubt. They can stand at sentence start or end: *Vakare susitiksime, ar ne? Ar susitiksime?*
 - *Tik/tiktai*: restriction (*Tik tu man gali padėti*) or intensity (*Ji tik dirba ir dirba*). *Net*: emphasis, singling out, surprise; also a text-connecting marker.
 - Colloquial shortenings of *ar ne*: *ane, ne* (*O taip galima dar, ane?*) – spoken informal; usable in fiction/journalism as a deliberate stylistic device (p. 294 fn 95).
 
 ### Prefixed particles (priešdėliai be-, ne-, nebe-, te-, tebe-) (p. 290)
 - Come from particles; written FUSED with the verb/word: *bedarbis, bebaimis, belaidis* (be-); *nerodo, neklauso, nelaimė* (ne-); *nebedaro, nebesikalba* (nebe-); *tebedirba, tebesikalba* (tebe-).
-- *te-* forms imperative 3rd person: *tedirba, tegyvuoja*. Particles *te, tegu(l), lai* (wish) are parallel variants of the 3rd-person imperative forms *te būna, tebūnie* (p. 295).
+- *te-* forms imperative 3rd person: *tedirba, tegyvuoja*. Particles *te, tegu(l), lai* (wish) are parallel variants of the 3rd-person imperative forms *tebūna, tebūnie* (p. 295).
 - Fused compound particles (*nebe, argi, tiktai, galbūt*) are written as one word; phrase particles (*ne tik, vos tik, lyg ir*) as separate words (p. 289).
 
 ### Registers (p. 294–296)
 - *taip* is the only affirmative particle of the standard language; *aha, jo, taigi* are recorded only in fiction, dialects, informal spoken language.
 - *va* (demonstrative) recorded only in fiction, dialects, informal speech; not used in business style. Demonstratives listed for BK: *ana, antai, aure, šit, šitai, štai*.
 - *še, te* (offering, e.g. *Še, čia tavo daiktai; Te, paragauk*) belong to everyday style, familiar; NOT used in business/official style.
-- *lai* is regarded as dialectal in many grammars, but is frequent in all functional styles as a synonym of *tegu(l)*, so it can be judged a secondary norm variant (p. 295 fn 96).
+- *lai* is regarded as dialectal in many grammars, but is frequent across several functional styles as a synonym of *tegu(l)*, so it can be judged a secondary norm variant (p. 295 fn 96).
 - *vos* is a particle, but *vos ne vos* ("barely") is an adverb (p. 296); adverb *čia* may be a particle (*Koks čia džiaugsmas…*).
 - In speech *ar ne* used too often = filler (pertaras).
 
@@ -126,7 +126,7 @@ Contents: 1 Adverbs · 2 Particles · 3 Conjunctions · 4 Interjections · 5 Iš
 - p. 294: *va* only fiction/dialect/informal speech, not business style.
 - p. 294 fn 95: *ane, ne* for *ar ne* colloquial; can be a deliberate stylistic device in art/journalistic text.
 - p. 295: *še, te* (offering) familiar, not for business style.
-- p. 295 fn 96: *lai* = secondary norm variant of *tegu(l)*, though many grammars call it dialectal.
+- On p. 295, note 96, the authors suggest that *lai* may qualify as a secondary standard variant of *tegu(l)*. Many earlier grammars label it dialectal.
 - p. 296: overused *ar ne* in speech = filler (pertaras).
 - p. 298: *bei* only joins very similar notions.
 - p. 299 fn 99: *idant* very rare, bookish.

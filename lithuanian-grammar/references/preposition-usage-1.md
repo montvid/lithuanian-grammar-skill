@@ -7,7 +7,7 @@ Contents: How to read · anot · ant · apie · aplink · arti · artyn · be ·
 ## How to read this file (book pp. 589–590, "Lentelių paaiškinimai")
 - Meanings are numbered continuously per preposition, so cross-references like "plg. vietininkas, 1.5" can be followed. Numbers below are the book's.
 - **Main (pagrindinės) vs peripheral (periferinės):** the split rests essentially on normative publications; occasionally a systemic meaning that normative sources treat as non-systemic is placed under main. **Peripheral** = uses that normative sources treat as non-systemic, PLUS phraseological / figurative fixed phrases whose government changed through meaning shift and more specific use (not because of their norm status). The book does NOT call peripheral uses errors.
-- Rule of thumb for writing (this skill's advice, not a statement of the book): in neutral prose prefer a main-meaning construction where one exists; peripheral ones are real but narrower.
+- Use the register or norm note for the individual construction. A fixed expression can be peripheral solely because its meaning is specialised.
 - "Su valdymu nesusijęs vartojimas" (uses not connected with government: parentheticals, fixed adverbs, titles) counts as main, not peripheral.
 - plg. = the cross-referenced meaning is synonymous (competing construction, interchangeable). žr. dar = close but DIFFERENT meaning; mind the difference when choosing. A "plg." in a letter-case after one example applies to that example; after a group of examples it applies to the whole type; on a new line it applies to the whole meaning.
 - Case governed is read off the book's examples (the table does not state it in a column).
@@ -41,7 +41,7 @@ Main:
   - 1.3 Approximate place of a repeated action: *krebžda apie langus*, *apie Palangą žaibuoja*, *laksto apie ganyklos tvoras* (plg. aplink, 1)
 - 2 Generalised object content with mental / semi-mental verbs (thinking, perception, speaking, partly emotional states): *pasakoja apie audros padarinius*, *rašyta apie tuometinius įvykius*, *mąsčiau apie santykius*, *nieko apie jo gyvenimą*, *apie skolą pamiršau*, *pastabų apie šio žodžio rašybą*, *informacijos apie projekto terminus*. (žr. dar galininkas, 1; žr. dar dėl, 3)
 - 3 Approximate time (the phrase after *apie* keeps the case the sentence needs; nom and acc both shown): *Kelionės trukmė – apie keturios valandos / apie keturias valandas*; *apie dviejų šimtų metų pastatas*; *apie pusvalandžio mums reikės*; *atvažiuosiu apie antrą valandą*; *užtruksime apie pusvalandį*; *apie pusę metų*; *apie pietus*
-- 4 Approximate quantity (book gives both the nom and the acc after *apie*): *apie du šimtai / apie du šimtus žiūrovų*, *apie trys kilometrai / apie tris kilometrus*, *apie du kubai / apie du kubus*, *apie tona / apie toną*, *apie tūkstantis / apie tūkstantį eurų*, *apie šimtas / apie šimtą kilometrų*, *apie kilogramą*; *apie šimto darbuotojų įmonė* (gen)
+- 4 Approximate quantity (the quantity can be nominative or accusative, or retain a case required by the sentence): *apie du šimtai / apie du šimtus žiūrovų*, *apie trys kilometrai / apie tris kilometrus*, *apie du kubai / apie du kubus*, *apie tona / apie toną*, *apie tūkstantis / apie tūkstantį eurų*, *apie šimtas / apie šimtą kilometrų*, *apie kilogramą*; *Apie šimto darbuotojų įmonė atsisakė* (genitive governed by *atsisakė*)
 Not government-related:
 - 1 Subject matter as content: *mokslas apie gyvybės formas*
 (See also 1.1.4.2.4 of the book for approximate time/quantity.)
@@ -71,7 +71,7 @@ Main:
   - 5.1 time: *be penkių minučių dešimta*, *aštuoniasdešimt be metų*
   - 5.2 quantity: *šimtas be kelių kilometrų*, *toną be kelių dešimčių kilogramų*
 Not government-related:
-- 6 Exclusion in explanatory parts and parentheticals: *Be Baltijos šalių, …*; *Be kitako, …*; *Be to, …*
+- 6 Exclusion in explanatory parts and parentheticals: *Be Baltijos šalių, …*; *Be kita ko, …*; *Be to, …*
 
 ## dėka + gen (pp. 551–552)
 Main:
@@ -79,7 +79,7 @@ Main:
   - 1.1 Person as cause of a favourable outcome: *savanorių dėka*, *sumanių kaimynų dėka*
   - 1.2 Metonymically understood persons: *nevyriausybinių organizacijų dėka*, *opozicinių jėgų dėka*
   - 1.3 Person's activity as cause of a favourable outcome: *policijos veiksmų dėka*, *kapitono sumanumo dėka* (žr. dar dėl, 1)
-- Always a favourable result; the book's examples have the noun BEFORE *dėka*.
+- The usual position is after the genitive. Before the genitive it is a secondary variant outside official discourse, e.g. *Dėka tėvų įgijau puikų išsilavinimą* (p. 272).
 
 ## dėl, dėlei + gen (pp. 552–553)
 Main:
@@ -175,7 +175,7 @@ Main:
 - 2 Manner with direction shade: *pagal skambutį*, *plaukti pagal srovę*, *glostomi pagal plauką* (plg. po + ins, 2)
 - 3 Basis of action: *pagal vado komandą*, *pagal bendrąjį miesto planą*, *pagal laikinąją darbo sutartį*, *ne pagal paskirtį*, *pagal kitus požymius*, *pagal jo dūdelę*; *pagal receptą*, *pagal kvietimus*, *pagal konkursą*, *pagal įgaliojimą* (plg. su, 3); *pagal teismo sprendimą*, *pagal vado nurodymą* (plg. įnagininkas, 11)
 - 4 Basis of comparison: *pagal tokį darbą užmokestis*, *pagal save*, *pagal metus atrodė jaunas*, *pagal … agentūrų pranešimus*, *Evangelija pagal Matą*, *pagal valgytoją ir šaukštas*
-- 5 Comparative respect: *pagal brolį … žiūrėjo palankiau*, *pagal žmogų ir jį laikė …*
+- 5 Comparative respect: *pagal brolį … žiūrėjo palankiau*, *pagal žmoną ir jį laikė …*
 - 6 Compared object of an attribute/state: *pagal darbą ir uždarbis*, *pagal darbininką ir darbas*, *pagal sugebėjimus* (plg. sulig, 1.3)
 Peripheral:
 - 7 Evaluative aspect: *atpažinau pagal balsą*, *spręsti pagal … duomenis*, *pagal sudėtį*, *pagal profesiją jis gydytojas*, *giminės pagal tėvą* (plg. iš, 4)
@@ -188,7 +188,7 @@ Peripheral:
 
 ## pas + acc (pp. 563–564)
 Main:
-- 1 Location at (a person / their place): *pas tą ūkininką gyveno*, *pas tėvus*, *pas gyvulius*, *pas juos tvarka*, *svečiavausi pas kaimynus*, *pas dzūkus tradicijos kitokios* (plg. vietininkas, 1.3); *vergavo pas tą karalių* (žr. dar naudininkas, 2; prie, 1.3)
+- 1 Location with a person or animal, or at their place: *pas tą ūkininką gyveno*, *pas tėvus*, *pas gyvulius*, *pas juos tvarka*, *svečiavausi pas kaimynus*, *pas dzūkus tradicijos kitokios* (plg. vietininkas, 1.3); *vergavo pas tą karalių* (žr. dar naudininkas, 2; prie, 1.3)
 - 2 Direction (to a person): *užeisiu pas draugą*, *važiuosime pas tėvus*, *pas mus važiuoja*
 Peripheral:
 - 3 Location or direction in the territory of NON-living beings: *sėdėti pas krosnį*, *pas ežerą*, *eidavo pas ąžuolą pasėdėti*
@@ -197,14 +197,14 @@ Peripheral:
 Not government-related:
 - 1 Source of information in parentheticals: *Pasak mačiusiųjų, …*; *pasak epidemiologo* (plg. anot, 1)
 
-## paskui, paskum + acc (p. 564)
+## paskui, paskum + acc (pp. 564–565)
 - 1 Direction: following someone/something: *paskui mane pasuko*, *paskui karves*, *paskui gulbę*, *eik paskum mane*, *paskui sužeistą žvėrį* (plg. galininkas, 1)
 - 2 Time after which something happens: *paskui jį pradėjo kvatoti*, *paskui juos namo susiruošė*, *paskui sulčių spaudyklos įmonėlę kurtis*, *paskum tą lėktuvą skrido* (plg. po + gen, 1.2)
-- *paskum* is shown only in the same examples as *paskui*; the book gives no stylistic label.
+- 3 Manner, one after another: *vienas paskui kitą*, *viena paskum kitą* (plg. *po* + gen, 3). The table gives no stylistic label for *paskum*.
 
 ## Norm notes
 - p. 589: the main/peripheral split rests on normative publications; peripheral also covers phraseologised/figurative government; no "error" labels are given in this table.
 - p. 548: ant 5 (location above, not touching) is peripheral; p. 563: pagal 7, 8 peripheral; p. 561: nuo 8, 9 peripheral; p. 564: pas 3 (non-living territory) peripheral.
 - p. 548–549: apie 4 accepts both nominative and accusative of the quantity noun (*apie trys kilometrai / apie tris kilometrus*); 549 apie 3 same (*apie keturios valandos / apie keturias valandas*).
-- Synonymy: anot = pasak; apie 1.3 = aplink 1.3; dėl 3 ≈ apie 2; pagal 1.2 = palei 1.2; pagal 1.1 = palei 1.1; iš 3 = nuo 3; iš 4 ≈ pagal 7; nuo 4.1 = nuo 6.4; paskui 2 = po + gen 1.2; paskui 1 = acc 1.
+- Synonymy: anot = pasak; apie 1.3 = aplink 1.3; dėl 3 ≈ apie 2; pagal 1.2 = palei 1.2; pagal 1.1 = palei 1.1; iš 3 = nuo 3; iš 4 ≈ pagal 7; nuo 4.1 = nuo 6.4; paskui 2 = po + gen 1.2; paskui 1 = acc 1; paskui 3 = po + gen 3.
 - Different (žr. dar): apie 2 vs acc 1 and dėl 3; dėka 1.3 vs dėl 1; dėl 2 vs už + acc 1.1; iš 2.1 vs nuo 2; iš 5 vs dėl 1 / nuo 5; iš 7 vs nuo 1 and nuo 6.3; iki 1.4 vs sulig 1.1; pagal 1.1 vs prie 1.1; palei 1.1 vs prie 1.1; pas 1 vs naudininkas 2 / prie 1.3; į 1 vs naudininkas 2.

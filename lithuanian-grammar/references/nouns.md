@@ -284,14 +284,14 @@ Free styles accept both. Singular decl. + pl. i-stem is also proposed.
 
 | Type | Voc sg | Examples |
 |---|---|---|
-| a-stem common nouns (-as) | **-e** | *vyre* |
+| a-stem common nouns in *-as* | commonly *-e*, with a zero ending in some diminutives | *vyre, broliuk* (pp. 140, 179) |
 | a-stem **proper names** (Petras, Kazlauskas) | **-ai** | *Petrai, Kazlauskai* |
 | (i)a-stem -ias/-is: *brolis* | **-i** (also *brolau*; short *brol*) | *broli* / *brolau* / *brol* |
 | y-stem -ys | **-y** | *loky* |
 | nouns in -jas (-tojas, -ėjas) | **-jau** | *vairuotojau* (p. 175), *vėjau*; likewise *mokytojau, pardavėjau, kūrėjau* [+] |
 | nouns in -ias | varies in usage (p. 180–181); the usual forms are in -y [+] | *svety, kely* [+] |
-| *velnias* | *velnie* (13 corpus cases), *velniau* (2), *elni* (2, very rare); *elnie, elniau* unattested | *velnie prakeiktas* |
-| -a, -ia, -ė (II decl.) | = nom sg | *mama, ponia, marčia, bite, sauja* |
+| *velnias*, *elnias* | *velnias* → *velnie* (13 corpus cases) or *velniau* (2). For *elnias*, the corpus has *elni* twice and no instances of *elnie* or *elniau*. | *velnie prakeiktas* |
+| II declension | *-a, -ia* unchanged (*mama, ponia*). Nouns in *-ė* take *-e*. The vocative of *marti* is *marčia*. | *bitė → bite*, *marti → marčia* |
 | i-stem (-is, -ies) | **-ie** | *širdie, naktie, žvėrie* (*dantie* rare) |
 | u-stem -us | **-au** | *sūnau* |
 | (i)u-stem -ius | **-iau** | *karaliau* |
@@ -326,11 +326,11 @@ Free styles accept both. Singular decl. + pl. i-stem is also proposed.
 - p. 164: masc. gender is the unmarked generic for professions, posts, ranks; use fem. for a specific woman; doubling (*studentės ir studentai*) fine in ads/free style.
 - p. 165: M+F doublets for generic posts (*buhalterio (-ės)*) are a non-linguistic phenomenon; for unknown sex use both nouns or bracketed fem. ending.
 - p. 165–168: gender of indeclinables follows the person's sex, else the ending (-i, -o, -u masc.; stressed -ė fem.); usage is unsettled.
-- p. 168 fn. 49: ✗ *naujas amplua*, *kailinis boa* → ✓ *nauja amplua*, *kailinė boa* (textbook LBK 2014).
+- p. 167–168 n. 49: the standard dictionary and VLKK give masculine *amplua* (*komiškas amplua, nauju amplua*). A different textbook (LBKG 2014) recommends feminine agreement in *nauja amplua* and *kailinė boa*.
 - p. 169–170: ✗ numerals with uncountable abstracts (*dvi meiles*); plural recommended for professional-group holidays (*medicinos darbuotojų diena*).
-- p. 173: with plural-only nouns count with plural numerals (dauginiai: *dvejus kailinius*); for 'one' *vienos varžybos / vieni metai* is preferred over *vienerios / vieneri*.
+- p. 173: countable plural-only nouns take plural numerals (dauginiai: *dvejus kailinius*); for 'one' *vienos varžybos / vieni metai* is preferred over *vienerios / vieneri*.
 - p. 175–176: illative (*mokyklon*) is limited; in official and free combinations use *į* + acc (*į universitetą*).
-- p. 179–180: voc of proper names -ai (*Petrai*), common nouns -e (*vyre*); voc of inanimate only in personification; *elni, velniau* very rare.
+- On pp. 175, 179–180, compare *Petrai* (proper name) with the common-noun vocatives *vyre, vairuotojau, berniuk*. Inanimate nouns chiefly take the vocative in personification. The corpus forms *elni* and *velniau* are very rare.
 - p. 181: full loc forms (*brolyje*) in official communication; short (*broly, vėjuj*) are spoken.
 - p. 184: *krikščionio / krikščionies*, *ligonys* variants both possible in free styles; *ligonis* normally I declension.
 - p. 185: ✗ *sūnai, turgai* (colloquial) → ✓ *sūnūs, turgūs*.

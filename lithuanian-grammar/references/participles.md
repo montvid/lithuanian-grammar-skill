@@ -46,7 +46,7 @@ Built from the PRESENT stem (3rd person without ending), suffix by conjugation:
 - Long forms suit a participle that expresses a feature (attribute): *Kvepėjo ir dūzgė visas žydintis ir žaliuojantis pasaulis.*
 - Short forms express the main or a subordinate action: *Tačiau jis pripažįsta matąs nemažai spragų.* (reported speech)
 - Today the long forms often outcompete the short ones regardless of meaning; the semantic difference is levelling (p. 252).
-- Meaning: simultaneous action at present/at the moment spoken of (*gėles vežanti mamai*), or habitual/general (*būk tikintis, nebūk netikintis*); also the experiencer of an action from outside: *Politikas buvo sulaikytas imantis kyšį.*
+- Meaning: simultaneous action at present/at the moment spoken of (*gėles vežanti mamai*), or habitual/general (*būk tikintis, nebūk netikintis*); the subject can undergo the main action while performing the participle’s action. In *Politikas buvo sulaikytas imantis kyšį*, the politician took the bribe and someone else detained him.
 
 Declension (table 61, verified on page image). Endings only differ by stem; example *mat-*, *ein-*, *myl-* (II conj. has -int-/-inč-):
 
@@ -124,9 +124,11 @@ Declension (table 66, verified; example *keliamas, mylimas*):
 
 (The book marks the locative forms of *keliamas* as especially rare.)
 
+- A definite present passive participle can become a noun, e.g. *miegamasis* (bedroom).
+
 ### 3.2 Past passive (būtojo laiko) (p. 262)
 Infinitive stem + -t- + -as, -a: *pakeisti → pakeistas, pakeista, pakeista*. Mostly from PREFIXED TRANSITIVE verbs. Meaning: feature resulting from an earlier action: *Bankas moka klientui sutartyje nustatytas palūkanas.* Declined like the present passive.
-- Some became nouns (tools, objects): *miegamasis*, *greitoji* (*Iškviesta greitoji juos nuvežė į ligoninę*).
+- In *Iškviesta greitoji juos nuvežė į ligoninę*, *iškviesta* is the past passive participle. *Greitoji* is a substantivized adjective meaning “ambulance” (p. 156).
 - Neuter: *pakeista* (= f form). The future passive participle (*-simas*: *dirbsimas*) is fading; only *būsimas* is common (p. 224).
 
 ### 3.3 Necessity participle (reikiamybės dalyvis) (pp. 262–263)
@@ -140,7 +142,7 @@ Table 67, verified: m sg *keldamas*, m pl *keldami*, f sg *keldama*, f pl *kelda
 
 - Agrees in gender and number with the SUBJECT of the sentence: *Laukdama Sigitos, galvojau apie gimtadienio dovanas.* (= *Laukiau Sigitos ir galvojau ...*) ; *Skaitydamas bylą, buvau priblokštas.* (= *Skaičiau bylą ir buvau priblokštas.*)
 - Meaning: a side action of the SAME agent, simultaneous with the main action and acting as a circumstance (answers *kaip?*): *Nesu verksnys, bet po didelės pertraukos skaitydamas Tavo laišką apsiverkiau* (manner). Subject may be a pronoun (*O rašydamas šias eilutes, aš irgi su tuo sutinku*).
-- Governs cases like the finite verb (*Laukdama Sigitos*: gen). Not inflected.
+- Governs cases like the finite verb (*Laukdama Sigitos*: gen). Its forms distinguish gender and number. They have no case paradigm.
 - Reflexive forms in the book's examples: prefixed, with *-si-* after the prefix — *pasišokinėdama, nesiremdami* (*rašinėja nesiremdami archyvais*); unprefixed, with the particle at the end — *taškydamasi purvais*.
 - Reflexive endings [+] (the book prints no paradigm; standard forms, frequent in official texts with *remtis, vadovautis, kreiptis, džiaugtis*):
 
@@ -167,7 +169,7 @@ Uninflected. Same stems and suffixes as the active dalyvis, but NO ending. Four 
 - Meaning: side action (or state) of ANOTHER agent or a self-occurring one; subject of the padalyvis clause is in the DATIVE: *Seseriai pagaliau grįžus iš užsienio, jis pajuto palengvėjimą.* *Pakilus namo vertei, ... jis gavo ir antrą paskolą.* *Gimus vaikui jo tėvai ... gali pretenduoti į išmokas.* *Pasibaigus lenkų–vokiečių karui, ... savivaldybė nutarė ...* *Jums pasirašius sutartį, ją dar turi pasirašyti mokesčių administratorius.*
 - Impersonal: *Prieš valgant reikia nusiplauti rankas.* Can stand for a clause: *pro langą pamačiau sningant* (= *pamačiau, kad sninga*).
 - Tenses show only relation to the main action, not to the moment of speech.
-- Reflexive: present -ant-is, past pa-si-...-us: *rašantis* (*Rašantis informaciją reikia neskubėti*), *pasirašius* (*Jums pasirašius sutartį ...*; *Pasirašius sutartį su universitetu, ji susitiko su draugais.*).
+- Reflexive: present -ant-is, past pa-si-...-us: *rašantis* (*Rašantis informaciją reikia neskubėti*), *pasirašius* (*Jums pasirašius sutartį ...*). In *Pasirašius sutartį su universitetu, ji susitiko su draugais*, the same woman signs and meets her friends. Here *pasirašius* is the shortened form of the feminine past active participle *pasirašiusi*[+] (p. 268).
   - Unprefixed reflexive padalyvis looks identical to the m nom sg present active dalyvis: *Jis yra rašantis, o ne kalbantis žmogus.*
   - Prefixed reflexive past forms are identical to the shortened f nom sg past active participle (cf. 2.2).
 - Book example: *Bloko viršininkas, jį pamatęs, net susirietė koridoriuje ..., besiruošdamas žandarui į kinkas kibti* (same subject: past dalyvis *pamatęs*, pusdalyvis *besiruošdamas*); *Pasibaigus lenkų–vokiečių karui, ... savivaldybė nutarė ...* (different subject: padalyvis).

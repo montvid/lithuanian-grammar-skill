@@ -18,7 +18,7 @@ The book DESCRIBES productivity; it gives few prohibitions. Where it only descri
 ## General (p. 380–382)
 - Noun formation: suffixal (most), ending-derived, compounds, prefixal (fewest), mixed.
 - Derivation uses a stem of the base verb: affixes starting with a vowel usually attach to the past-tense stem (būtasis kartinis laikas, e.g. *kviet-imas* : kvietė); affixes starting with a consonant usually to the infinitive stem (*kel-tuvas* : kelti).
-- Verb suffixes (-inti, -oti, -auti, -yti …) often drop: *daug-yba* : dauginti, *abej-onė* : abejoti, *paskol-a* : paskolinti, *vaiš-ės* : vaišinti(s); reflexive -si- does not pass into the noun (*įkurtuvės*).
+- Verb suffixes (-inti, -oti, -auti, -yti …) often drop: *daug-yba* : dauginti, *abej-onė* : abejoti, *paskol-a* : paskolinti, *vaiš-ės* : vaišinti(s). A reflexive verb can retain its marker in a noun (*mokytis → mokymasis*, *apsipirkti → apsipirkimas*) or lose it (*įsikurti → įkurtuvės*, pp. 341, 383).
 - Same base + different affixes often gives synonyms: *atsak-ymas – atsak-as*, *tap-imas – tap-smas*, *blizgesys – blizgėjimas*. Plurals: abstract nouns are singular while abstract; concretised ones go plural (p. 383 fn).
 
 ## 9.1.1 Action nouns (veiksmų pavadinimai) (p. 382–386)
@@ -30,7 +30,7 @@ The book DESCRIBES productivity; it gives few prohibitions. Where it only descri
 ### Other suffixes (in order of productivity after -imas/-ymas; p. 383–385)
 | suffix | base / stem | examples |
 |---|---|---|
-| **-tis** (f, ia-stem, gen -ies) | infinitive stem; new coinages exist | *apsup-tis, baig-tis, išpažin-tis, netek-tis, užduo-tis*; new: *atpažintis, išvestis, įtrauktis* |
+| **-tis** (f, i-stem, gen. *-ties*, as in *užduoties*; see p. 182, Table 14) | infinitive stem; new coinages exist | *apsup-tis, baig-tis, išpažin-tis, netek-tis, užduo-tis*; new: *atpažintis, išvestis, įtrauktis* |
 | -esys | sound verbs in -ėti, present stem | *baršk-esys, čiulb-esys, skamb-esys, elg-esys* |
 | -ulys | physiological/mental states, non-suffixal stem | *čiaud-ulys, kos-ulys, sop-ulys, dus-ulys, žiov-ulys* |
 | **-yba (-ybos)** | specialised actions/fields; non-suffixal stem | *gav-yba, gyn-yba, dar-yba, stat-yba, tap-yba, vad-yba, drož-yba, daug-yba*; plural-only: *ved-ybos, varž-ybos, prat-ybos* |
@@ -125,7 +125,7 @@ Productivity order; no formal rule of choice is given, only lists:
 
 ## 9.1.10 Female / male counterparts (pagal lyties skirtumą) (p. 404)
 - **Wives and female animals: -ienė from masculine nouns**: *baron-ienė, brol-ienė, direktor-ienė, karal-ienė, karinink-ienė, gandr-ienė, vilk-ienė*. Longer **-(i)uvienė** (after disyllabic nouns in -(i)us; for women with a usually negative trait) is mostly NOT standard: *dėdž-iuvienė, puodž-iuvienė, tupk-uvienė, sukč-iuvienė*.
-- **Female counterpart of a masculine noun: ending -ė** (only ending used): *bried-ė* (briedis), *kalakut-ė, koleg-ė* (kolega), *liūt-ė, vilk-ė*; new: *orakul-ė, viršil-ė* (viršila), *urėd-ė* (urėdas). (Agent/profession suffixes carry -ė of their own: -tojas/-toja, -ėjas/-ėja, -ikas/-ė, -ininkas/-ininkė, -ietis/-ietė, -iškis/-iškė.)
+- **Female counterpart of a masculine noun: ending -ė** (only ending used): *bried-ė* (briedis), *kalakut-ė, koleg-ė* (kolega), *liūt-ė, vilk-ė*; new: *orakul-ė, viršil-ė* (viršila), *urėd-ė* (urėdas). Agent and profession nouns have paired forms. The feminine ends in *-a* in *-tojas/-toja* and *-ėjas/-ėja*, and in *-ė* in *-ikas/-ikė, -ininkas/-ininkė, -ietis/-ietė, -iškis/-iškė* (pp. 387–388).
 - Rare male from female: **-inas, -ėnas**: *av-inas* (avis), *bit-inas, kat-inas; tet-ėnas* (teta).
 
 ## 9.1.11 Collectives (kuopiniai) (p. 405)
@@ -141,11 +141,11 @@ Most productive in order: **-ynas, -ynė, -inė, -ykla, -uma**.
 | **-inė** | nouns only | closed place/container/room for something | *cukr-inė, pelen-inė, pinig-inė, kortel-inė, vaist-inė, ligon-inė* |
 | **-ykla** | non-prefixed verbs | place of an action (room or open area) | *čiuož-ykla, kep-ykla, kirp-ykla, daž-ykla, mok-ykla, skait-ykla, valg-ykla, džiov-ykla* |
 | -uma | adjectives | | *ankšt-uma, dyk-uma, klamp-uma, saus-uma, sekl-uma, žem-uma* |
-| -iena | cultivated plants | where X grew | *bulv-iena, lin-iena, raž-iena* |
+| -iena | usually cultivated plants | field where the crop grew | *bulv-iena, lin-iena*. Exception: *raž-iena* is a field where stubble remains after harvest (p. 407 n. 246). |
 | **-idė** | animals, birds | shelters | *avi-dė, bit-idė, karv-idė, kiaul-idė, višt-idė, mėšl-idė* |
 | **-tuvė** and others | verbs | | *dirb-tuvė, parduo-tuvė, slėp-tuvė; dė-klė; gim-tinė; sandė-lis; buv-einė; paplūd-imys; kal-vė* |
 - Endings: -a (*įland-a, prieglaud-a, prieplauk-a, perėj-a*), -os (*ėdžios*), -is (*guol-is, mig-is*), -ė (*gyl-ė, nuošal-ė, plyn-ė*), -as (*atabrad-as, nuotak-as, pervalk-as*).
-- *-ovė* in the sense "place" is not in the book (only -ovė as quality abstract: *dor-ovė, verg-ovė*; and *darž-ovė* under 9.1.7).
+- **-ovė** can form nouns denoting places from adjectives: *ramovė, šventovė, tvirtovė* (p. 359). It also forms quality abstracts such as *dor-ovė, verg-ovė*. For *darž-ovė*, see 9.1.7.
 
 ## 9.1.13 Feasts and rites (p. 407–408)
 - Mostly plural. **-tuvės** (most): *pabaig-tuvės, sukak-tuvės, įkur-tuvės, sužadė-tuvės, ves-tuvės*. -inė(s): *geguž-inė, Petr-inės, Vėl-inės, Žolinė*. -ynos/-ynė/-tai: *pakas-ynos, gėr-ynė, sugrąž-tai*. Endings: *nuobaig-os, atlaid-ai, vaiš-ės*.
@@ -163,7 +163,7 @@ Most productive in order: **-ynas, -ynė, -inė, -ykla, -uma**.
 
 ## 9.3 Compounds (dūriniai) (p. 412–424)
 - Two bases. Most have ending **-is (rarely -ys)** and **-ė**. For beings, gender and ending follow the sex of the being (both gender forms or common gender). Compound ending usually differs from the second element's ending.
-- Linking vowel (jungiamasis balsis) or none: **-a- / -ia-** (most common; -ia- after soft stems), then -i-, -o-/-io-, -u-/-iu-, -ė-, -y-, -ū-/-iū-, -uo- (rare). Roughly half of noun+noun compounds have none. Variants exist: *rad-vietė / rad-a-vietė, basl-i-galis / basl-iu-galis*, *juod-a-rankis / juod-rankis, stor-a-pilvis / stor-pilvis*, *atgrub-nagis / atgrub-a-nagis, nutrūkt-galvis / nutrūkt-a-galvis*, *pien-vežis / pien-o-vežis*, *orpūtė / orapūtė*. Both variants may be standard; usually one is (e.g. *bendranuomis* preferred over *bendranuomininkis*).
+- Linking vowel (jungiamasis balsis) or none: **-a- / -ia-** (most common; -ia- after soft stems), then -i-, -o-/-io-, -u-/-iu-, -ė-, -y-, -ū-/-iū-, -uo- (rare). Roughly half of noun+noun compounds have none. Variants exist: *rad-vietė / rad-a-vietė, basl-i-galis / basl-iu-galis*, *juod-a-rankis / juod-rankis, stor-a-pilvis / stor-pilvis*, *atgrub-nagis / atgrub-a-nagis, nutrūkt-galvis / nutrūkt-a-galvis*, *pien-vežis / pien-o-vežis*, *orpūtė / orapūtė*. Check each pair for meaning and standard usage (pp. 335–336, 373, 377).
 - Compounds are written as ONE word.
 - The base's suffix often does not pass: *kiauš-ia-ląstė* (kiaušinėlis), *vainik-lapis*, *aplink-o-sauga*.
 ### 7 lentelė (checked against p. 413–414 image)
@@ -215,7 +215,7 @@ Three types (VLKK decision N-2 (87) "Dėl moterų pavardžių darymo"; the book 
 | unmarried women (mergaičių) | **-aitė, -ytė, -utė, -(i)ūtė** | *Macas → Mac-aitė; Tamakauskas → Tamakausk-aitė; Alekna → Aleknaitė; Adeikis → Adeik-ytė; Bubnys → Bubn-ytė; Drūlia → Drūl-ytė; Skuja → Skuj-ytė; Blož-ytė (Bložė / Bložys); Butkus → Butk-utė; Katkus → Katk-utė; Amšiejus → Amšiej-ūtė; Nacevičius → Nacevič-iūtė; Šalčius → Šalč-iūtė* |
 | married (šeiminę padėtį rodančios) | **-ienė** (the only such suffix; not -uvė) | *Macas/Macys → Mac-ienė; Načas/Načys → Nač-ienė; Radvila/Radvilas → Radvil-ienė; Adeikis → Adeik-ienė; Stonys → Ston-ienė; Rabavičius → Rabavič-ienė; Šalčius → Šalč-ienė* |
 | marital status not shown | ending **-ė** | *Dagys → Dag-ė; Daukšas/Daukša → Daukš-ė; Jasiūnas → Jasiūn-ė; Kazlauskas → Kazlausk-ė; Ramonas → Ramon-ė; Smilga → Smilg-ė; Vaitkus → Vaitk-ė; Vėžys → Vėž-ė; Voveris → Vover-ė; Žiedas → Žied-ė; Žilius → Žil-ė; Gervė → Gerv-ė; Kielė → Kiel-ė* |
-- Pattern in the examples (-aitė/-ytė/-utė/-iūtė): stem-final consonant + -aitė for -as, -a names (*Macas, Alekna*); -ytė for -ys, -is, -a, -ė names (*Bubnys, Adeikis, Drūlia, Skuja, Bložė*); -utė for -us (*Butkus, Katkus*); -(i)ūtė for -(i)us (*Amšiejus, Nacevičius, Šalčius*). This reading is from examples only; the book states no formal rule; one masculine surname may give several (e.g. *Bložė / Bložys → Blož-ytė*).
+- Pattern in the examples (-aitė/-ytė/-utė/-iūtė): stem-final consonant + -aitė for -as, -a names (*Macas, Alekna*); -ytė for -ys, -is, -a, -ė names (*Bubnys, Adeikis, Drūlia, Skuja, Bložė*); -utė for -us (*Butkus, Katkus*); -(i)ūtė for -(i)us (*Amšiejus, Nacevičius, Šalčius*). This reading is from examples only; the book states no formal rule. Two masculine surnames can give the same feminine form, as in *Bložė / Bložys → Bložytė*.
 - Longer married form **-(i)uvienė** from disyllabic surnames in -(i)us: *Anc-iuvienė (Ancius), Butk-uvienė, Zuj-uvienė*. Same for common nouns: *daktar-ienė, degučiuvienė, sukčiuvienė* (see 9.1.10: mostly non-standard in the general language).
 - Unclear without the husband's surname: *Almon-aitė (Almonas)* vs *Almonait-ė (Almonaitis)*; *Balč-ytė (Balčys)* vs *Balčyt-ė (Balčytis)*. Men's -ė surnames (*Jonas Lingė, Leonas Kielė*) equal women's (*Rita Lingė*) formally but are different names.
 - Girls' surnames resemble children-by-parent nouns: *bajoraitė, karalaitė, brolaitė*.

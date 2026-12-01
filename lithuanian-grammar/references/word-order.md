@@ -22,13 +22,13 @@ Book: this order is "self-evident" for practice, but "even here the order is not
 | Question particle / question word AT SENTENCE START | *Ar galėčiau tęsti?* *Kur visi pradingo?* | *Ropę rovė **kas**?* (question word last) |
 | Quantity word BEFORE its genitive | *daug paukščių*, *dešimt eurų* | split: *Paukščių į ežerą šiais metais priskrido **daug**.* |
 | Partitive: *vienas* BEFORE *jų / iš jų* | *vienas jų / iš jų* | *Iš jų **vienas** prisipažino.* |
-| Copula / auxiliary BEFORE the second part of a compound predicate | *Medis **buvo** aukštas*; *Lapai **pradėjo** kristi*; *Aš **neketinu** grįžti* | emphasis moves the second part first/ the verb last: *Lapai **kristi** jau pradėjo*; *Aš **grįžti** neketinu*; *Medis **aukštas** buvo* |
+| Copula / auxiliary BEFORE the second part of a compound predicate | *Medis **buvo** aukštas*; *Lapai **pradėjo** kristi*; *Aš **neketinu** grįžti* | emphasis on the verb at the end: *Lapai kristi jau **pradėjo***, *Aš grįžti **neketinu***. Emphasis on the adjective in front of the copula: *Medis **aukštas** buvo* |
 - The first (preposed) part of a compound predicate can be moved to the end when its communicative weight grows, "especially if inversion is strengthened by particles" (p. 735).
 
 ### Correlative and paired conjunctions (p. 734)
 Fixed positions (examples as in book):
 - concessive pair + adversative: *nors ir aukštas, tačiau netvirtas*; *kad ir sunku, bet įveikiama*
-- condition + correlate *tai*: *Jei niekas neprieštaraus, tai sprendimą priimsime nedelsdami.* *Jeigu nerytoj, tai po dviejų trijų dienų tikrai jau būsiu sutaisęs.*
+- condition + correlate *tai*: *Jei niekas neprieštaraus, tai sprendimą priimsime nedelsdami.* *Jeigu ne rytoj, tai po dviejų trijų dienų tikrai jau būsiu sutaisęs.*
 - paired conjunctions (list, p. 734): *nors (ir)... bet*, *kad (ir) ... bet*, *jei(gu) ne ... tai*, *ne tiek ... kiek*, *ne tik ... bet (ir)*, *kaip ... taip (ir)*: *Netoliese augo nors ir nedidelis, bet jau paaugusių pušų jaunuolynas*; *Ne tiek gražus, kiek išmintingas jos veidas suteikė ramumos ir pasitikėjimo*; *...vilioja ne tik vietos žmones, bet ir pravažiuojančius turistus*; *Kaip vargo, taip ir vargs...*
 - comparison with a correlate before the comparative word: *toks ... kaip, taip ... kaip, tiek ... kiek*: *Toks gamtos reiškinys kaip Šiaurės pašvaistė mūsų platumoje pasireiškia itin retai*; *Man niekada nebuvo taip sunku, kaip pasakoja kiti ten buvę*; *Jis padarė tiek, kiek darbdavys buvo nurodęs.*
 - comparison WITHOUT correlate and with a comparative-degree word, esp. for quantity: fixed place after the comparative: *Į šias pareigas asmuo negali būti renkamas daugiau kaip dvi kadencijas*; *Lynas turi būti ne trumpesnis nei penki metrai*; *Kartesni negu pasakyti žodžiai vargu ar begalėjo būti.*
@@ -51,7 +51,7 @@ Neutral, non-emphasised single sentence: subject – predicate (– object): *Ke
 ### Attributes (pažyminiai) (p. 736–738)
 | Kind | Neutral position | Shift / what it shows |
 |---|---|---|
-| Agreeing attribute (derinamasis: adjective, participle) | BEFORE the noun: *romantizmui būdingą vaizdą*, *nespėtas nuvalyti sniegas* | After the noun = unusual; an extended attribute after the noun is set off by punctuation (commas): *Nė už ką nenorėčiau pritarti šiems skeptikams, praradusiems bet kokį polėkį ir pozityvų požiūrį į gyvenimą.* Several simple agreeing attributes after the noun are also set off: *Šunys ar katės, neiprašomi, neivaromi, taip ir taikysis įsibrukti...* |
+| Agreeing attribute (derinamasis: adjective, participle) | BEFORE the noun: *romantizmui būdingą vaizdą*, *nespėtas nuvalyti sniegas* | After the noun = unusual; an extended attribute after the noun is set off by punctuation (commas): *Nė už ką nenorėčiau pritarti šiems skeptikams, praradusiems bet kokį polėkį ir pozityvų požiūrį į gyvenimą.* Several simple agreeing attributes after the noun are also set off: *Šunys ar katės, nei prašomi, nei varomi, taip ir taikysis įsibrukti...* |
 | Single unextended agreeing attribute after noun | possible with a close tie, NO punctuation (examples show): *Gogolis mums **šiandieniniams** sako...* ; *Viešnią **neprašytą** išvijau garsiai belsdamas pagaliu į tvorą.* | inversion with close relation to the noun |
 | Genitive attribute (kilmininko pažyminys) | BEFORE the noun: *laisvės daigus*, *Bažnyčios architektas*, *praeities stilius* | After the noun: as an addition, esp. several in a row, with dash/commas: *...medžiagą tarsi pakreipiant kita linkme, rūstaus skausmo.* ; *Švytėjimą, spinduliavimą – veido, akių – Sofija pastebėdavo...* ; more often after the noun when continued by a subordinate clause: *...lietuviški motyvai – senųjų dainų, kuriose išlaikytos...* |
 | Genitive attribute as rheme at the sentence end | no addition effect, just emphasis: *...tų kitokių sakinių esu skaitęs ne tik **Apučio**.* | |
@@ -62,7 +62,7 @@ Neutral, non-emphasised single sentence: subject – predicate (– object): *Ke
 ### Apposition (priedėlis) (p. 738–739)
 - BEFORE the head noun: characterises it like an attribute: *lituanistas akademikas Just. Marcinkevičius*; *teta Juzė*; no commas.
 - AFTER the head noun: explanatory; set off by dash or commas: *...nematytas gyvūnas – Afrikos dramblys.* *Mes, kaimynai, turėjome galimybę...*
-- Narrower-kind apposition (usually unextended) after the head: NOT explanatory, no punctuation: *Vabzdys **maldininkas** yra plėšrūnas.* Same for comparative phrases: *Žodžiai apie poetą **kaip apie taikdarį**...* and for a pronoun head: *Mes **bendradarbiai** neoficialiai bendraudavome...*
+- Narrower-kind apposition (usually unextended) after the head: NOT explanatory, no punctuation: *Vabzdys **maldininkas** yra plėšrūnas.* Same for comparative phrases: *Žodžiai apie poetą **kaip apie taikdarį**...* and for a short apposition closely joined to a pronoun: *Mes **bendradarbiai** neoficialiai bendraudavome...*
 
 ### Explanatory parts (aiškinamosios sakinio dalys) (p. 739–740)
 - Usually right AFTER the part explained: *Čia, atokiau nuo karnavalo šurmulio, sava vaga tekėjo...*
@@ -75,8 +75,8 @@ Neutral, non-emphasised single sentence: subject – predicate (– object): *Ke
 With an impersonal predicate (*buvo malonu*, *yra gera*) the infinitive can stand first as the topic (subject position): *Pasikalbėti man buvo be galo malonu. Atostogauti sodyboje yra labai gera.*
 Quantity-subject: *Kieme buvo daug žmonių* [*buvo* = predicate, *daug žmonių* = compound subject]. Genitive fronted as topic → quantity word becomes the nominal part of the predicate: *Žmonių kieme buvo daug. Eurų dėžutėje buvo visas šimtas.*
 
-### Not covered by the book
-No explicit statement on: position of pronoun objects, adverbs of manner, time-and-place expressions relative to each other, or order of main vs subordinate clause beyond the conjunction facts above. Only the statements above exist (adverbial of place/direction after the predicate; degree adverb before its word; time/frequency adverbs: *Rudenį paukščiai skrenda į pietus*, time first in the example).
+### Other position questions
+This chapter gives examples of time expressions, such as *Rudenį paukščiai skrenda į pietus*, without specifying their order relative to place expressions. It gives no general position for pronoun objects or adverbs of manner. For the position of a subordinate clause before, inside or after the main clause, see `sentence-types.md` § 5 (p. 629).
 
 ## 3. Sentence intonation as it shows in writing (4.5.3) (p. 740–748)
 Pure phonetics skipped. Neutral statement: rising then falling intonation = theme then rheme. Items below affect punctuation or form.
@@ -104,12 +104,12 @@ Book: all parenthetical words (įterpiniai) have a separating intonation → the
 - Explanatory part introduced by complementing words (*bent (jau), daugiausia(i), dažniausia(i), greičiausia(i), ypač, kaip ir, lygiai kaip (ir), panašiai kaip ir, kartu ir, labiausiai, net, paprastai, pirmiausia, veikiausiai, visų pirma*) only partly repeats; weakens the pause; the comma AFTER it is OPTIONAL, shown `(,)`: *...kova, kurioje velnias nuolat, bent jau dažniausiai(,) pralaimi.* *Menas, ypač muzika(,) Vydūnui tapo...* *Mes visada pradedame kažką sakyti, kartu ir pasakome(,) lygiai tą patį.* *Šis bankas, panašiai kaip ir kiti ekspertai(,) skeptiškai vertina...* *Pavasarį, labiausiai per beržų žydėjimą(,) liga paūmėja.*
 - Explanatory part WITHOUT any introducing word and read in one breath: NO punctuation: *Sutarėme susitikti rytoj per pietus.* *Aukštai padangėje matėsi...* *Pievoje visur pūpsojo...*
 - Identity relations without introducer: dash(es) in the examples: *...už jam pavaldžių žmonių – vykdytojų veiklą.* *...dar viena – tulžies pūslės šalinimo operacija.* *...į disertacijos tyrimo objektą – mokyklų vadovių profesinės tapatybės konstravimą bei ...*
-- Book (p. 746): punctuation norms prefer the formal sign: the mark after an explanatory part introduced by *arba / tai yra* is obligatory even without a pause: *Gerai moku tik tilžiškių, Prūsijos vidurio lietuvių, tarmę ir lietuvių aukštaičių, arba rašto kalbą.*
+- For an internal phrase read as a separate explanation, the closing comma is required even without a pause. The book quotes this spelling on p. 746 and explains the correction. ✗ *lietuvių aukštaičių, arba rašto kalbą* → ✓ *lietuvių aukštaičių, arba rašto, kalbą*[+]. Two attributes read as equal can take just the opening comma (*Menkesnius, t. y. antro sėjimo rugius*, p. 658).
 
 ### Homogeneous parts (vienarūšės) (p. 745–746)
 - Enumeration intonation → commas. Speaker's wish to present items as equal also gives commas: agreeing + non-agreeing attributes before the noun can be written as homogeneous: *su stambiu, akmeninio veido indėnu*; *treninguoti, tamsaus gymio vyrukai.*
 - Non-homogeneous parts can be presented as equal and even joined by a conjunction: *...fantazijoms, kurios Čia ir Dabar gali virsti realybe!*
-- Contrast/cause/condition relation between unconnected parts: dash: *Nešiemet – kitąmet reikės remontuoti...* *Norėsiu – eisiu, nenorėsiu – neisiu.* *Papūtė stipresnis rudens vėjas – išnešiojo visas lapų krūvas.*
+- Contrast/cause/condition relation between unconnected parts: dash: *Ne šiemet – kitąmet reikės remontuoti...* *Norėsiu – eisiu, nenorėsiu – neisiu.* *Papūtė stipresnis rudens vėjas – išnešiojo visas lapų krūvas.*
 
 ### Omissions (p. 746–747)
 - Omitted predicate (strong pause): dash: *Pakeliu galvą, priešais mane – niša.* *Turgaus centre – nedidelė bažnytėlė.* *Bet tai, kas mirusiųjų – mirusiesiems, kas gyvųjų – gyviesiems.*
@@ -124,19 +124,19 @@ Before the noun/pronoun, with a separating pause → comma-separated (reason or 
 - Comma vs semicolon in lists: comma = lighter separation; semicolon (with falling intonation) separates items more, stressing each: *...kenkėjų pavadinimai: žemesniųjų sferų dievai; demonai; dvasios – kapinių, namų, laukų, protėvių; ...; piktavaliai žmonės; galų gale tiriamasis individas...* ; also between numbered or longer homogeneous parts: *Atskleista, kad: 1) ...; 2) ...; 3) ...; 4) ...*; and between clauses made more independent: *„Umnachting“, aptemimas – taip išsitariama vokiečių humanistikoje; vartoja šią sąvoką ir Gintaras Beresnevičius...*
 
 ### Inversion of an agreeing attribute / apposition (p. 748)
-The stricter the normal position, the stronger the intonation of a shift. Agreeing attributes and appositions after the noun get punctuation if extended; if unextended they bind closely and carry NO punctuation: *Gogolis mums šiandieniniams sako...* *Mes vaikai turėdavome palaukti...*
+Extended postposed agreeing attributes and explanatory appositions take punctuation. A short modifier or apposition can bind closely to its head (*Gogolis mums šiandieniniams sako...*, *Mes vaikai turėdavome palaukti...*). A short explanatory apposition is set off, as in *Mes, kaimynai, turėjome galimybę...* (p. 738).
 
 ## 4. Norm notes
 - p. 733–734: fixed order is not absolutely strict (negation, question word can move; inversion in some styles).
 - p. 735: relative/conjunction word placed after the start of its clause: may occur in artistic or colloquial style.
 - p. 736: order of main parts is free, governed by style and theme–rheme; new information last is neutral.
 - p. 736: degree adverbs before the word they modify; required place/direction adverbials after the predicate (tendency).
-- p. 736: agreeing attribute before noun; after the noun = unusual, shown by punctuation.
-- p. 737: genitive attribute before its noun; after it = addition (commas/dash).
-- p. 738: agreeing attribute before non-agreeing one; reverse only in terminological compound names.
-- p. 738–739: apposition before noun = attributive; after = explanatory (set off), except narrower-kind appositions (no punctuation).
+- pp. 736–737. An agreeing attribute usually precedes the noun. An extended postposed attribute takes commas, while a closely bound single attribute can follow without them.
+- p. 737. A genitive attribute usually precedes its noun. A postposed genitive may be set off as an addition or stand in final position for focus.
+- p. 738: an agreeing attribute usually precedes a non-agreeing one. A compound name or the intended scope of a modifier can reverse their order (*motinos vardo pirmosios raidės*).
+- p. 738–739: a postposed explanatory apposition is set off. A closely bound apposition, including one naming a subtype, takes no commas.
 - p. 740: explanatory part always before *toks, šitiek, šitaip*.
 - p. 743: modal words: commas optional; parenthetical words (įterpiniai): always separated.
 - p. 745: comma after a complementing introducer (*ypač, panašiai kaip ir*...) optional.
-- p. 746: mark after explanatory part with *arba / tai yra / būtent* is obligatory even without a pause.
+- pp. 658, 746. Close an internal explanation with a comma. Equal attributes with *t. y.* can take only the opening comma.
 - p. 747: dash before an adjectival nominal predicate is rare, before a noun nominal predicate more usual.

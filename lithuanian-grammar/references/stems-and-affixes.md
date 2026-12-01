@@ -26,14 +26,14 @@ The book gives patterns by example, not closed lists. Alternants are regular and
 - Inflection (forms of one verb): *pirk-ti ~ perk-a*; *lėk-ti ~ lek-ia*; *ger-ti ~ gėr-ė*; *šau-ti ~ šov-ė*; *kelti ~ kėlė*; *riš-ti* / *dur-ti ~ dūr-ė*.
 - Word formation: *graž-us ⇨ grož-is*; *lauž-ti ⇨ lūž-is*; *verk-ti ⇨ virk-dyti*; *riš-ti ⇨ ryš-ys*.
 - Iterative verbs in *-yti*: ė ⇨ ai (*brėž-ti ~ braiž-yti*).
-- Root types by centre: single vowel (*plet-/plat-*), diphthong *ei/ie ~ ai ~ i/y* (*teig-ti ~ taig-a*, *keis-ti ~ kis-ti*, *lij-o ~ ly-noti*), diphthong *(i)au ~ av ~ ov ~ uv ~ ū* (*gau-ti ~ gav-o*, *griov-ė*, *griuv-o*, *griū-tis*, *šov-ė*, *šūv-is*), mixed *e+l/m/r* (*kel-ti ~ kal-nas ~ kil-ti ~ pa-kyl-a*; *rem-ti ~ ram-stis ~ pa-rim-ti ~ rym-oti*; *sver-ti ~ svar-us ~ svir-ti*), *en ~ an ~ in ~ ę ~ ą ~ į* (*kenč-ia ~ kęs-ti*; *kanč-ia ~ mą-styti*; *min-ti ~ mį-slė*; *men-a*).
+- Root types by centre: single vowel (*plet-/plat-*), diphthong *ei/ie ~ ai ~ i/y* (*į-teig-ti ~ į-taig-a*, *keis-ti ~ kis-ti*, *lij-o ~ ly-noti*), diphthong *(i)au ~ av ~ ov ~ uv ~ ū* (*gau-ti ~ gav-o*, *griov-ė*, *griuv-o*, *griū-tis*, *šov-ė*, *šūv-is*), mixed *e+l/m/r* (*kel-ti ~ kal-nas ~ kil-ti ~ pa-kyl-a*; *rem-ti ~ ram-stis ~ pa-rim-ti ~ rym-oti*; *sver-ti ~ svar-us ~ svir-ti*), *en ~ an ~ in ~ ę ~ ą ~ į* (*kenč-ia ~ kęs-ti ~ kanč-ia* and *men-a ~ min-ti ~ mį-slė ~ mą-styti*).
 - Not every root shows every grade: *rėk-ti, rėk-imas* (long) ~ *su-rik-ti* (reduced).
 - Derived forms keep the vowel of their base form: *krės-ti ⇨ krėsk; kreč-ia ⇨ kreč-iamas; krėt-ė ⇨ krėt-ęs*.
 - Semivowels j, v after the vowel: *griov-ė, griuv-o, lij-o, gyj-a/gij-o, srūv-a/sruv-o*; for infix (intarpiniai) verbs j/v always belong to the root.
 
 **Consonant alternation (priebalsių kaita):**
 - **Affrication (afrikacija)**: t ⇨ č, d ⇨ dž before the old *j* (where a stem ends in -tj-/-dj-): *med-is ~ medž-io*; *jaut-ė ~ jauč-iu*; *keit-ė ~ keič-ia ~ keič-iau* (*keič- / keit-* also *keit-i, keit-ei*); *jaus-ti ~ jauč-ia ~ jaut-ė*. Conditional mood suffix has the same variant: *-t-* / *-č-* (*eitų, eičiau*).
-- **Dissimilation (disimiliacija)**: root-final t, d before suffix-initial t/d become s: *\*met+ti ⇨ mesti; \*ved+ti ⇨ vesti* (so *ves- / ved- / vad-* are alleles of one root).
+- **Dissimilation (disimiliacija)**: root-final t, d before suffix-initial t/d become s: *\*met+ti ⇨ mesti; \*ved+ti ⇨ vesti* (so *ves- / ved- / vad-* are allomorphs of one root).
 - **Assimilation, fusion of identical sounds**: root-final consonant merges with identical suffix consonant: *mes-ti + -s ⇨ mes* (fut. 3rd); *lauk-ti + -k ⇨ lauk* (imper. 2sg). Spelling keeps etymological form (*mes-damas*, *seg-ti*, *už-kop-ė*); do not write voicing/devoicing as pronounced.
 - Vowel prefix fusion: *ne + eina ⇨ neina; ne + yra ⇨ nėra*.
 - **Metathesis (metatezė)** in clusters sk, šk, zg: *rigzti ~ rizgo; drėksti ~ drėskė; barkšt ~ barška*.
@@ -84,15 +84,15 @@ Past simple: *-o* / *-ė* ending of stem (*keit-ė*); no separate suffix given.
 | passive pres. | *-(i)am-, -om-, -im-* | *kel-iam-as, -a; sak-om-as, -a; tur-im-as, -a* |
 | passive past | *-t-* | *pasak-y-t-as, -a; vir-t-as, -a* |
 | passive future | *-s-* + *-im-* | *rašy-s-im-as, -a* |
-| half-participle (padalyvis) | pres. *-(i)ant / -int*; past *-us*; freq. *-dav-us*; fut. *-s-iant* | *kel-iant; sak-ant; vieš-int*; *kėl-us, viešėj-us*; *kel-dav-us*; *saky-s-iant* |
-| pusdalyvis | *-dam-* | *kel-dam-as, -a; vir-dam-as, -a* |
+| indeclinable adverbial participle (padalyvis) | pres. *-(i)ant / -int*; past *-us*; freq. *-dav-us*; fut. *-s-iant* | *kel-iant; sak-ant; vieš-int*; *kėl-us, viešėj-us*; *kel-dav-us*; *saky-s-iant* |
+| half-participle (pusdalyvis) | *-dam-* | *kel-dam-as, -a; vir-dam-as, -a* |
 | necessity participle (reikiamybės dalyvis) | *-tin-* | *kel-tin-as, -a; var-y-tin-as* |
 | būdinys (manner) | *-te*; *-tinai* | *bėg-te, bėg-tinai; neš-te, neš-tinai* |
 - Active pres. participle masc nom endings: sg *-ąs, -įs* (*sak-ąs, vieš-įs*), pl *-ą, -į*; competing generalised forms *sakantis, viešintis* (pl. *sakantys*) are winning out (corpus: *sakantis* 95 : *sakąs* 44; *viešintis* 104 : *viešįs* 4) (p. 146 fn).
 - Active past masc nom: sg *-ęs* (*sak-ęs, saky-dav-ęs*), pl *-ę*. Future masc nom: sg *-(i)ąs* (*sak-ys-(i)ąs*), pl *-(i)ą*.
 - *-ant-* with III conjugation: not *\*sakontis* (the *-ant-* variant is used: *sak-ant-is*).
 - The old *siekinys* in *-tų* (*pirktų, keltų*) is not used in the standard language, dying in dialects.
-- *-tin-as/-ė* verbal adjectives are often used purely as adjectives (see § 8).
+- Necessity participles in *-tin-as/-tin-a*, such as *keltinas, keltina*, are often used purely as adjectives (see § 8).
 
 **Degree suffixes (laipsnio priesagos)** (tables 5–6, p. 148):
 | Degree | Adjective | Adverb |
@@ -108,7 +108,7 @@ Identical-looking suffixes can differ: *-t-as* gram. in *parašy-tas* vs lexical
 
 ## 4. Prefixes (priešdėlis) (p. 150–151)
 - Order: prefix(es) → [reflexive particle] → root: *ne-pa-justi*, *pa-si-matymas*, *ne-pa-dain-uo-s-ime*. Prefix goes before another prefix and before *-si-*.
-- A prefix derives a new word only within the same part of speech (verb from verb, noun from noun: *pajautė* from *jautė*).
+- Prefixation often preserves the part of speech, as in *jautė → pajautė*. The word-formation chapter also derives adjectives from nouns with a prefix and a change of ending, as in *spalva → bespalvis* (pp. 437–438).
 - **Prefixes and variants (table 7):**
 | Prefix | Example | Variants | Example |
 |---|---|---|---|
@@ -135,8 +135,8 @@ Identical-looking suffixes can differ: *-t-as* gram. in *parašy-tas* vs lexical
 Variants: **-si-**, **-s**, **-is**.
 - Unprefixed verb: at the end of the word: *sukie-si, bučiuoti-s* (infinitive suffix *-ti* + *-s*), *suk-uo-si*.
 - Prefixed verb: between prefix and root: *pa-si-gavo*, *nu-si-dėti* (*nudėti* ‘kill’ ~ *nusidėti* ‘sin’).
-- Nouns/adjectives/adverbs derived from reflexive verbs keep the particle: nom sg **-is** (*brovimas-is*), other cases **-si** (*brovimo-si, brovimui-si, brovimą-si*).
-- Function: removes the accusative object (*Aš matau tave / Aš matausi su tavimi*); often no meaning change (*plaunu rankas / plaunuosi rankas*); can change lexical meaning.
+- Nouns and, less often, adjectives and adverbs can retain the reflexive marker from a base verb. In nouns with a final marker, the nominative singular has **-is** (*brovimas-is*) and other cases have **-si** (*brovimo-si, brovimui-si, brovimą-si*). A prefixed noun can retain internal **-si-** (*apsipirkimas*). Some derivatives lose the marker (*įkurtuvės*, pp. 341, 383).
+- The marker can make a verb intransitive when the action is directed at the subject or is reciprocal (*Aš matau tave / Aš matausi su tavimi*). Actions done for oneself can retain an accusative object (*plaunuosi rankas, pirktis namą, šukuotis plaukus*). The marker can also change the verb’s lexical meaning (pp. 151–152, 233–234).
 
 ## 6. Infix (intarpas) (p. 136, 152)
 - Infix **-n-** is in the present stem of "intarpiniai" verbs whose root ends in a stop: *ti-n-ka ~ tiko* (*tikti*); *kint-a ~ kit-o*; *brend-a ~ brid-o*.
@@ -146,7 +146,7 @@ Variants: **-si-**, **-s**, **-is**.
 - Infix loss produced extra markers *-st-* (*gęsta*) and *-n-* (*pūna*) (see § 3). The book gives no complete verb list here; see the verb chapter.
 
 ## 7. Linking vowels and inserted consonants (p. 127–128, 153)
-- **Compound linking vowels** (jungiamieji balsiai) have no meaning and are optional: *(i)a, ė, i, y, o, u, ū, uo*: *kel-ia-lapis, tinkl-a-lapis, dail-ė-tyra, ak-i-plotis, dail-y-raštis, kalb-o-tyra, tarp-u-šventis*; also *rug-ia-gėlė, stog-a-stulpis*. With and without: *pil-ia-kalnis ~ pil-kalnis; kel-ia-rodis ~ kel-rodis; juod-varnis*.
+- **Compound linking vowels** (jungiamieji balsiai) join the two stems in some compounds and have no independent meaning: *(i)a, ė, i, y, o, u, ū, uo*: *kel-ia-lapis, tinkl-a-lapis, dail-ė-tyra, ak-i-plotis, dail-y-raštis, kalb-o-tyra, tarp-u-šventis*; also *rug-ia-gėlė, stog-a-stulpis*. The choice depends on the word. Attested pairs include *pil-ia-kalnis ~ pil-kalnis; kel-ia-rodis ~ kel-rodis*. The compound *juod-varnis* has no linking vowel.
 - **Inserted j, v** (įspraustiniai priebalsiai) prevent hiatus after a vowel-final root or suffix: *sto-j-a, sto-j-o; jo-j-a, jo-j-o; uogau-j-a, uoga-v-o*.
 - Frozen elements in fused compounds: *šiąnakt, šįkart, šiandien, tuokart*.
 
@@ -156,7 +156,7 @@ Variants: **-si-**, **-s**, **-is**.
 - New word by derivation: different part of speech or meaning (*pa-jaut-ė* vs *po-jūt-is*).
 
 **Functional (syntactic) derivation (funkcinė daryba)**: the same word shape is used as another part of speech; no affix added.
-- Substantivisation (daiktavardėjimas): adjectives in *-inis*: *megztinis* ‘sweater’, *rankinis, rankinė*; definite adjectives: *greitasis ‘greitoji pagalba’* (*Pakvieskite greitąją* — free styles), *jaunasis / jaunoji* ‘groom / bride’, *piktasis* ‘devil’; compounds *antrametis, ilgapirštis, ilgauodegė*; participles: *tikintysis, tikinčioji; valgomasis* ‘dining room’, *palaimintasis*; *peleninė lėkštelė = peleninė*.
+- Substantivisation (daiktavardėjimas): adjectives in *-inis*: *megztinis* ‘sweater’, *rankinis, rankinė*; definite adjectives: *greitoji* ‘ambulance’ (from *greitoji pagalba*) (*Pakvieskite greitąją* — free styles), *jaunasis / jaunoji* ‘groom / bride’, *piktasis* ‘devil’; compounds *antrametis, ilgapirštis, ilgauodegė*; participles: *tikintysis, tikinčioji; valgomasis* ‘dining room’, *palaimintasis*; *peleninė lėkštelė = peleninė*.
 - Adjectivisation (būdvardėjimas): participle → adjective (loses tense and voice): *pažįstamas, žinomas, riestas, lenktas*; active: *pasiutęs, pasiturintis*; necessity participles used as adjectives: *abejotini pavyzdžiai, įtartinas žmogus, mirtina liga*. The book still lists as verb forms: *girtinas, peiktinas, skaitytinas, smerktinas, taisytinas, teiktinas, (ne)vartotinas, vengtinas*.
 - Sequence: participle → adjective → noun: *ginamasis, išrinktasis, kaltinamasis, mylimasis, teisiamasis, tikintysis, miegamasis, priimamasis*. Such nouns take the definite ending (*-asis, -oji*).
 - Pronominalisation: *pats, pati* (‘husband, wife’ in free styles) → pronoun; *pastarasis* ‘šis’; numeral *vienas* in *Vieną rytą…*, *vienoje mokykloje*.

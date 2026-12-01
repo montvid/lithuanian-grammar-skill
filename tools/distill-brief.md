@@ -32,6 +32,8 @@ All paths below are relative to the repository root.
   stress alone and you must tell them apart.
 - `build/book/plain_layout.txt` — layout-preserving extraction (different line numbers; find your place by the
   page marker). Sometimes easier for tables.
+- `build/book/plain_raw.txt` preserves many word boundaries that disappear in letter-spaced passages
+  in the default extract. Use the same printed page marker to compare the two.
 - Page images: `tools/render_page.sh 180 183` renders BOOK pages 180 and 183 and prints PNG paths;
   open them with the Read tool.
 

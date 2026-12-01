@@ -72,13 +72,14 @@ The book's statements — 1–9 agree with the noun, 10 and up govern the geniti
 | *du…devyni / dvi…devynios* (2–9, 22–29, 102…) | plural, same case and gender as the numeral | *du eurai, penkios dienos, su trimis draugais, dvidešimt dviejų metų* |
 | *dešimt, vienuolika…devyniolika, dvidešimt…devyniasdešimt* | genitive plural | *dešimt eurų, dvylika dienų, trisdešimt mokinių* |
 | *šimtas, tūkstantis, milijonas, milijardas, nulis* | genitive plural | *šimtas eurų, du tūkstančiai žmonių, penki milijonai eurų* |
-| decimal fraction, *pusantro, pusė* | genitive singular (plural for plural-only nouns) | *2,5 metro, 0,5 litro, pusantro kilogramo, pusė metų* |
+| decimal fraction, *pusantro* | genitive singular (plural for plural-only nouns) | *2,5 metro, 0,5 litro, pusantro kilogramo* |
+| *pusė* | genitive singular for part of one unit, genitive plural for part of a group | *pusė metro*, *pusė visų dūrinių* (p. 421) |
 
 - The noun stays in the genitive plural whatever case the governing numeral is in [+]: *iš dvylikos mokinių, su šimtu eurų, dešimčiai dienų*.
 - Agreeing numerals take the gender of the noun: *du mėnesiai* but *dvi savaitės*; *dvidešimt vienas metras* but *dvidešimt viena minutė*.
 
 ## 3. Plural numerals (dauginiai) (p. 205–207)
-- Used **with plural-only nouns (daugiskaitiniai daiktavardžiai)** in standard language: *praėjus beveik dvejiems metams; keleri(os) varžybos; abejus marškinius.* Formed with *-eji, -ejos* (*dveji, treji*) or *-eri, -erios* (*ketveri…devyneri*).
+- Used **to count units named by plural-only nouns (daugiskaitiniai daiktavardžiai)** in standard language: *praėjus beveik dvejiems metams; keleri(os) varžybos; abejus marškinius.* Formed with *-eji, -ejos* (*dveji, treji*) or *-eri, -erios* (*ketveri…devyneri*).
 - Nom m/f: dveji/dvejos, treji/trejos, ketveri/ketverios, penkeri/penkerios, šešeri/šešerios, septyneri/septynerios, aštuoneri/aštuonerios, devyneri/devynerios.
 - *vieni, vienos* with plural-only nouns is the preferred (main) form; *vieneri, vienerios* (formed by analogy) is a secondary norm variant `*` — both are accepted; prefer *vieni, vienos*. Example: *Ketverios vestuvės ir vienerios laidotuvės*.
 - Compounds: *septyniasdešimt penkerių metų vyras; trisdešimt ketverios kelnės ir trisdešimt treji marškiniai* (numeral + plural-form last component agreeing with the noun).
@@ -126,7 +127,7 @@ Masc (fem in brackets differs only by -ios/-os-type endings):
 
 ## Norm notes
 - p. 206: *vieni, vienos* and *vieneri, vienerios* are both standard norm; prefer *vieni, vienos* (the `*` variant is secondary).
-- p. 205/216: with plural-only nouns use the plural numerals (*dveji marškiniai, kelerios varžybos, abejus marškinius*), not *du, keli, abu*.
+- p. 205/216: to count units named by plural-only nouns, use the plural numerals (*dveji marškiniai, kelerios varžybos, abejus marškinius*), not *du, keli, abu*.
 - p. 205: 11–19 and tens are not gender-inflected; tens (*dvidešimt…*) are not declined; in compounds the tens words stay unchanged.
 - p. 209–210: ordinals *šimtas, -a; milijonas, -a* no longer used; use *šimtasis, -oji* etc.
 - p. 215 (fn. 67): ✗ masculine genitive of *kelintas* for a day of the month (*kelinto*) is "nevartotina" — the form must agree with feminine *diena* (*Kelinta šiandien diena?*).

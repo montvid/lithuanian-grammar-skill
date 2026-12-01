@@ -6,15 +6,15 @@ Contents: 1 Types · 2 Gender · 3 Number/case/declension tables · 4 Stem mixin
 
 ## 1. Types (p. 189–190)
 - Qualitative (kokybiniai): *geras, šlapias, stiprus; didelis*; have 3 gender forms, degrees, definite forms.
-- Relational (santykiniai): *gintarinis, -ė; pernykštis; dvejopas, -a*; only m/f forms, no degrees, no definite forms; voc = nom except -is/-ė adjectives (voc *-i*).
+- Relational (santykiniai): *gintarinis, -ė; pernykštis; dvejopas, -a*; only m/f forms, no degrees, no definite forms; adjectives in masculine *-inis* and feminine *-inė* take vocative *-ini* and *-ine* respectively.
 - Agree with noun in gender, number, case: *geras berniukas; gera mergaitė; geriems berniukams; geroms mergaitėms*.
 
 ## 2. Gender (giminė) (p. 190–192)
 - Forms: m *geras*, f *gera*, neuter (bevardė giminė) *gera* / *-u* type: *geras, gera, -a; puikus, -i, -u*. Neuter of -as/-ias adjectives is *-a* (same as f nom sg); of -us adjectives *-u*: *stiprus, stipri, stipru*; *šlapias, šlapia, šlapia*.
 - Neuter exists only for qualitative adjectives, singular only (no plural, no case change); used mostly in nom/acc function.
-- Used with no noun subject, as predicate: *Mums čia gera. Tai puiku. Visa tai įdomu. Medus – skanu. Megztos suknelės – gražu.* *Neapsakomai gera nuo tos gyvasties.*
+- A neuter predicate can express an impersonal state or a general assessment of something named in the sentence: *Mums čia gera. Tai puiku. Visa tai įdomu. Medus – skanu. Megztos suknelės – gražu.* *Neapsakomai gera nuo tos gyvasties.*
 - Neuter = generalised quality, usually predicate; m/f forms = quality of a particular noun, usually attributive: *šį įdomų žmogų*; *ta įdomi moteris*.
-- Neuter is rarer than m/f. Used when there is no noun in the clause: *Visa kita aptarsime per kitą paskaitą.*
+- Neuter is rarer than m/f. The book also gives the independent neuter pronoun phrase *visa kita* in *Visa kita aptarsime per kitą paskaitą* (p. 191 n. 57).
 - Plural: m *puikūs studentai*, f *geros studentės*.
 - Vocative = nominative for most: *Paskubėk, miela dukrele!* Exception: m -is/-ys and f -ė types: *mažuti sūneli; gintarine ledi!*
 

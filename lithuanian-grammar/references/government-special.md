@@ -27,7 +27,7 @@ Book's view: every case has a concrete core meaning and can become "grammatical"
 | loc abstract (not spatial) | *Terminologijoje pažyminių tvarka priklauso nuo sąvokų klasifikacijos* |
 | "other relation" made direct object by prefix/verb change (acc) | *apvažiuoti ežerą* (cf. *važiuoti apie ežerą*); *išvaikščioti parką* (*vaikščioti po parką*); *pereiti girią* (*eiti per girią*); *prieiti ežerą* (*eiti prie ežero*); *barstyti taką (smėliu)* (*barstyti (smėlį) ant tako*); *uždėti ranką ant skruosto* → *paliesti ranka skruostą* |
 | dat valency changes with part of speech | *domisi migracijos tema* → *dėmesys migracijos temai* |
-| ins ↔ acc (object role shifted) | *dovanoti mokytojai gėlių* ↔ *apdovanoti mokytoją gėlėmis* |
+| recipient dat → acc and gift gen → ins | *dovanoti mokytojai gėlių* ↔ *apdovanoti mokytoją gėlėmis* |
 
 - Accusative: typical meanings run from direct effect (*traukti vežimą, lenkti medį, sudaužyti stiklinę*) to causing a state (*nuliūdinti draugus, skandinti laivą*) to bare "direct relation" (*apvažiuoti ežerą*).
 - Dative: core = addressee/beneficiary (*duoti (knygą) bendradarbiui, pasakoti draugui, rašyti (laišką) tėvams*); also gainer/loser (*Grėbliui sudėjo dantis; Sūnus padeda tėvui; Namas priklauso broliui; Mums trūksta laiko*), experiencer (*Jonui pagailo draugo; Seseriai patinka ši daina; Man šalta*). Sentence type decides: *Mergaitė liūdi* vs *Mergaitei liūdna*. Split-up effect construction: *Bitė įkando man į ranką*.
@@ -97,7 +97,7 @@ General: a governed form brings the meaning typical of that form into a verb (mo
   - Dat as a peripheral option when the second verb is an infinitive: *Paprašė vienam kitą pagloboti, pasaugoti; Tiek savo darbuotojų, tiek keleivių visada prašome gerbti vieniems kitus; …nuo mūsų noro vieniems kitus pažinti; nesugebėjimas suprasti vienam kitą; Išlieka valia tvirtai paneigti vienam kitą* (dat first member is usual in infinitive attributes).
   - Nominative not required by government, used to disambiguate: *Paliepė perduoti kamuolį vienas kitam; Vienas kito paieškos…*
 - Overall: first-member nom or dat are "functionally motivated, peripheral-system forms" when the pair's forms coincide. Same idea: *nuolaida kavai* is a secondary variant, *kavos nuolaida* preferred; but with a subject gen also present: *gamintojų nuolaida kavai* (dat is the norm).
-- Pair forms taken from the book (gender/number follow the referents: *vienas kitam*, *vieniems kitus*, *viena kitai* by the same pattern [+]).
+- Pair forms taken from the book (gender/number follow the referents: *vienas kitam*, *vieniems kitus*, *viena kitai* [+] by the same pattern).
 
 ## 5. International words (tarptautiniai žodžiai) (p. 601–603)
 Main criterion: copy the government of a synonymous Lithuanian word; usage in the corpus also counts. Table of what the book gives:
@@ -151,7 +151,8 @@ Main criterion: copy the government of a synonymous Lithuanian word; usage in th
 
 ## 7. Šliejimas — adjunction (p. 605–606)
 Adjunction = a dependent word joined by meaning only; the form does not depend on the head. Matters for writing: such words are not inflected to agree/govern.
-- Full adjunction: adverb, infinitive, participle (padalyvis), *būdinys*, rare supine (*siekinys*): *Pašnekovas nežymiai nusišypsojo; Ketinu važiuoti pas tėvus; Atėjau aptarti rytojaus renginio; Šviečiant saulei, sniegas tuoj ir ištirps; Vakare namo kojos tiesiog nešte neša*; *Vyrai renkasi medžioti* [supine].
+- Full adjunction includes adverbs, infinitives, the *padalyvis* and the *būdinys*. Examples include *Pašnekovas nežymiai nusišypsojo*, *Ketinu važiuoti pas tėvus*, *Atėjau aptarti rytojaus renginio*, *Šviečiant saulei, sniegas tuoj ir ištirps* and *Vakare namo kojos tiesiog nešte neša*.
+- The syntax chapter illustrates the rare supine (*siekinys*) with *Vyrai renkasi medžiotų* (p. 605). The morphology chapter describes this form as surviving in dialects and superseded by the infinitive in modern standard usage (p. 145, note 31).
 - Particles (*net, vos, dar*) are not adjoined words: *net nepasiklausė, vos rausvas, dar anksti*.
 - Partial adjunction: inflected words agreeing with the noun but adjoined to the verb: *brolis išėjo suirzęs; senutė ėjo pasiramsčiuodama; duris paliko praviras; Tegul jis dirba vienas; Vėrinį aš pasirinksiu šitą* (all adjectival words incl. numerals, pronouns, nominal comparisons). Nominal comparison after adjective: full adjunction, invariable: *Vanduo buvo šaltas kaip ledas; vandeniui tapus šaltam kaip ledas; praustis vandeniu, šaltu kaip ledas*.
 - Weak (omissible): *parvažiavo anksti, nubėgo greitai, sugrįžo pasiimti, išėjo auštant, susirgo keliaudama, parėjo pavargęs, labai aukštai, nepaprastai gražus*.

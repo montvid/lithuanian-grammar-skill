@@ -35,7 +35,7 @@ Not in this slice: no list of irregular verbs (būti, eiti, duoti), no separate 
 - Future passive participle (*dirbsimas*): fading; only *būsimas* common (p. 224).
 
 ## 2. Structural types (9.1) (p. 225–227)
-Types: primary (pirminiai: *kalti, kala, kalė*), reflexive (*kaltis, kalasi, kalėsi*), suffixed (priesaginiai: *kaldinti, -dina, -dino*), prefixed (priešdėliniai: *sukalti, sukala, sukalė*). Suffixed/prefixed/reflexive verbs have a stable structure in all three forms (*auginti, -ina, -ino; užauginti; užsiauginti*).
+Types: primary (pirminiai: *kalti, kala, kalė*), reflexive (*kaltis, kalasi, kalėsi*), suffixed (priesaginiai: *kaldinti, -dina, -dino*), prefixed (priešdėliniai: *sukalti, sukala, sukalė*). Some derivatives keep their structure in all three forms (*auginti, -ina, -ino*, also *užauginti, užsiauginti*). Others have a variable suffix, as in *raityti, raito, raitė*.
 Primary verbs with stable stem: *aug-ti, aug-a, aug-o; kel-ti, kel-ia, kėlė; jo-ti, jo-ja, jo-jo*.
 
 **Variable stem, present differs from infinitive (primary verbs only) (table 40):**
@@ -76,7 +76,7 @@ Primary verbs with stable stem: *aug-ti, aug-a, aug-o; kel-ti, kel-ia, kėlė; j
 - Contracted colloquial future: *tvarkysiuos* (spoken only) (p. 244).
 - Meanings of reflexives (p. 232): action on oneself (*gintis, suktis*, *rengtis, maudytis*); reciprocal (*myluotis, bučiuotis, šnekėtis*); for one's own benefit (*šluotis, pirktis, šukuotis* — these keep the accusative: *šluotis kiemą, pirktis namą, šukuotis plaukus*); change of state (*lenktis, nusiminti*); characterising (*keiktis*); intensity (*imtis veiksmų*); spontaneous (*matytis, girdėtis*: *Tolumoje matosi žvaigždės*; *tęstis, keistis*). Reflexiva tantum (no non-reflexive partner): *džiaugtis, juoktis, sektis*.
 - Reflexive removes transitivity for most pairs: *aš matau tave / aš matausi su tavimi*; *maitinti šeimą / maitintis restorane*. But *plaunu rankas / plaunuosi rankas* keep acc.
-- Prefixed verbs from intransitives can exist ONLY as reflexive: *atsidusti* (from *dusti*), *atsitikti* (from *tikti*) (p. 234).
+- Some prefixed derivatives of intransitive verbs exist only in the reflexive form: *atsidusti* (from *dusti*), *atsitikti* (from *tikti*) (p. 234).
 - Synonymous pairs with/without -si (reflexive just stresses the subject): *bijoti / bijotis, klausyti / klausytis*; spontaneous *kisti / keistis* (*kinta požiūris = keičiasi požiūris*).
 - **Norm**: if the action cannot happen by itself and needs an agent, the reflexive is NOT used in the standard language: *žiemos laikas keičiamas į vasaros laiką; keičiami traukinių tvarkaraščiai; parduotuvė uždaroma devynioliktą valandą* (not *-si*) (p. 234).
 
@@ -91,7 +91,7 @@ Primary verbs with stable stem: *aug-ti, aug-a, aug-o; kel-ti, kel-ia, kėlė; j
 - 1st = speaker(s) (aš, mes), 2nd = addressee(s) (tu, jūs), 3rd = anyone/anything; 3rd person sg and pl are identical (*vaikai išsigando, vėjas neša*).
 
 ## 7. Mood (nuosaka) (p. 237–241)
-Three moods: indicative (tiesioginė), subjunctive (tariamoji), imperative (liepiamoji). Indicative can also express command (*Nueini ir atsiprašai!*) or unreal action (*Matys jis tą kelionę* = he won't see it). Colloquially present is used for the imperative: *Einame į kiną* = *Eikime į kiną*.
+Three moods: indicative (tiesioginė), subjunctive (tariamoji), imperative (liepiamoji). Indicative can also express command (*Nueini ir atsiprašai!*) or unreal action (*Matys jis tą kelionę kaip savo ausis!* = he won't see it). Colloquially present is used for the imperative: *Einame į kiną* = *Eikime į kiną*.
 
 ### Subjunctive (tariamoji nuosaka) (p. 238–239) — table 51 (verified)
 Formed from infinitive stem + -t-/-č- + ending. 1sg and (only) 1sg use -č-; all others -t-.
@@ -112,7 +112,7 @@ Infinitive stem + -k- + ending; no 1sg.
 | 2 | *nešk (neški); neškis* / *matyk (matyki); matykis* / *tikėk (tikėki); tikėkis* | *neškite (neškit); neškitės* / *matykite (matykit); matykitės* / *tikėkite (tikėkit); tikėkitės* |
 | 3 | *teneša / tegu(l) neša(si); tegu(l) neš(is)*; *temato / tegu(l) mato(si); tegu(l) matys(is)*; *tetiki / tegu(l) tiki(si) / tegu(l) tikės(is)*; relic -ie forms: *teeinie, tenešie, tebūnie* | |
 - Long sg 2 (*neški, matyki*) very rare (corpus has no *matyki*); shortened pl (*-im, -it*) common, especially spoken.
-- 3rd person (wish/permission/greeting): prefix *te-* + 3rd pers. present (*temato, tebūna*; relic *tebūnie*) OR particle *tegu / tegul* + present or future 3rd (*tegul neša / tegul neš*). Particle *lai* = dialectal (p. 239 note 73).
+- 3rd person (wish/permission/greeting): prefix *te-* + 3rd pers. present (*temato, tebūna*; relic *tebūnie*) OR particle *tegu / tegul* + present or future 3rd (*tegul neša / tegul neš*). The source cited on p. 239 n. 73 calls *lai* dialectal. On p. 295 n. 96 the authors describe its wide use and suggest treating it as a secondary variant of *tegu(l)*.
 - 1pl = exhortation, not command: *Būkime idealistai; Mylėkime vieni kitus*. 3rd = wish/permission/greeting: *Tegul ateina rytoj; Kristaus gimimo šventė teneša sveikatą ir viltį*.
 - 2nd person covers command (*Nustok rėkti!*), invitation (*Ateikite į katedrą*), request (*Būk gera, padėk man; Labai prašau, atleiskite*), wish (*Būkite sveiki*).
 - Compound imperatives (*būkit palaimintos, būk numiręs*) rare.
@@ -132,7 +132,7 @@ Simple tenses: present, future (būsimasis), simple past (būtasis kartinis), fr
 | 1pl | *nešame; nešamės*; *verčiame; verčiamės* | *tikime; tikimės*; *sėdime* | *tvarkome; tvarkomės* |
 | 2pl | *nešate; nešatės*; *verčiate; verčiatės* | *tikite; tikitės*; *sėdite* | *tvarkote; tvarkotės* [+] (book misprints *tvarkomės*) |
 - Verbs like *sėdėti* have no reflexive (shown "–").
-- Palatalising stems: *-ia* verbs soften the stem consonant: *kentėti, kenčia*; *versti, verčia*; 1sg *-čiu*, *-džiu* (*sėdžiu*).
+- The *-ia* series retains the soft stem before *-iu, -ia, -iame, -iate*. With *versti*, the stem alternates between *č* in *verčiu, verčia, verčiame, verčiate* and *t* in *verti* (2sg). The *-i* verb *sėdėti* has *sėdžiu* (1sg) and *sėdi* (2sg, 3rd).
 
 ### Simple past (table 54, verified)
 Two types by 3rd-person ending: o-stem (3rd *-o*) and ė-stem (3rd *-ė*).
@@ -197,6 +197,6 @@ Table 59 (passive, verified): present *esu / esi / yra matomas, -a* (pl *esame /
 - Future 3rd-person root-vowel shortening is partial: *ris, grius* but *vys, siūs* (p. 244).
 - Shortened future 1/2 (*tvarkysiuos*) and shortened imperative pl (*neškim, neškit*) are mostly spoken; long sg imperative (*neški*) very rare (p. 240, 244).
 - Present for imperative (*Einame į kiną*) is informal spoken (p. 241).
-- Particle *lai* for imperative 3rd person is dialectal; use *te-* / *tegu(l)* (p. 239 n. 73).
+- For a third-person wish, *tegu(l)* is the main particle. The authors consider *lai* a secondary variant (p. 239 n. 73, p. 295 n. 96).
 - *Pirkausi* marked * (especially rare) (p. 243); frequentative cannot replace simple past with a counted number of repetitions (p. 243).
 - Future passive participle *dirbsimas*: fading, only *būsimas* common (p. 224).

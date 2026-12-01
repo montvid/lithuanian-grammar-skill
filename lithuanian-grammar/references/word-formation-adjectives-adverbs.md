@@ -21,7 +21,7 @@ About 130 suffixes; the most productive: -inis/-ė, -ingas/-a, -iškas/-a, -uota
 - Diminutive adjectives can be made from almost any qualitative non-derived adjective (rarely from derived or relational ones). Often also intensifying, sometimes pejorative.
 - Most productive: -utis/-ė; same meaning: -ytis, -(i)ukas, -(i)ulis, -ėlis, -ylis, -elis, -intelis (-intelis is usually intensifying).
   *gražutis* (: gražus), *linksmutis*, *plonytis* (: plonas), *retukas*, *apskritulis*, *auksinėlis* (: auksinis), *mažylis*, *maželis*, *naujintelis*.
-- Same-root diminutives with different suffixes are synonyms: *mažutis – mažiukas – mažytis – mažylis – mažėlis – mažintelis*.
+- Same-root diminutives with different suffixes are synonyms: *mažutis – mažiukas – mažytis – mažylis – maželis – mažintelis*.
 - Two or three diminutive suffixes in a row are common: *siaurutėlis*, *naujutėlaitis*, *sveikutukas*.
 - -okas/-a: not quite the full degree ("somewhat"): *baikštokas* (: baikštus), *duslokas* (: duslus), *ilgokas* (: ilgas).
 - -svas/-švas, -zganas: intensity of the quality (weak colour): *gelsvas* (: geltas/geltonas), *pilkšvas* (: pilkas), *balzganas* (: baltas).
@@ -33,24 +33,24 @@ About 130 suffixes; the most productive: -inis/-ė, -ingas/-a, -iškas/-a, -uota
 - From adjectives: intensifying/emphatic, or nearly same meaning: *bailingas* (: bailus), *baisingas*, *didingas* (: didis), *raiškingas*, *sumaningas*. Either noun or adjective as base: *taikingas* (: taikus / taika), *vaizdingas* (: vaizdus / vaizdas).
 - Fewer from verbs (tendency, abundance of the action): *gėringas*, *supratingas*, *valdingas*, *atsakingas*; also *vieningas* (: vienas), *aidingas*.
 - Some -ingas adjectives are not recommended in standard language (listed in KB, not in this slice) (p. 429 fn 322).
-- -us/-i (ending) also gives inner quality/abundance: *kalbus* (: kalba), *atsparus*, *išlaidus*, *priekabus*, *nuobodus*. Note vowel change in *atsparus*, *išlaidus*.
-- Other rarer suffixes: *laikinas* (: laikas), *liguistas* (: liga), *varganas* (: vargas), *akylas* (: akis), *ankstyvas* (: ankstus), *pečiuitas* (: pečiai/petys).
+- -us/-i (ending) also gives inner quality/abundance: *kalbus* (: kalba, kalbėti), *atsparus*, *išlaidus*, *priekabus*, *nuobodus*. Note vowel change in *atsparus*, *išlaidus*.
+- Other suffixes can express inner quality or abundance: *piniguotas* (: pinigas), *speiguotas* (: speigas), *audrotas, dievotas, kalvotas, pagiriotas*, *kreivotas* (: kreivas), *skubotas* (: skubus), *upėtas, uolėtas*, *purėtas* (: purus). Rarer suffixes occur in *laikinas* (: laikas), *liguistas* (: liga), *varganas* (: vargas), *akylas* (: akis), *ankstyvas* (: ankstus), *pečiuitas* (: pečiai/petys).
 
 ### 1.3 External (surface) quality (p. 430–431)
 Mostly from nouns: "having X on/in the surface, covered with, protruding".
 | Suffix | Base noun type | Examples |
 |---|---|---|
-| -(i)uotas/-a | mostly (i)a-stem nouns | *akiniuotas* (: akiniai), *akmenuotas*, *batuotas*, *brūkšniuotas*, *ginkluotas*, *kreiduotas*, *miltuotas*, *spuoguotas*, *taškuotas*, *vingiuotas*, *piniguotas* (: pinigas), *speiguotas* (: speigas) |
-| -(i)otas/-a | mostly (i)o-stem nouns, also adjectives | *ašarotas*, *kuprotas*, *strazdanotas*, *žaizdotas*, *darganotas*, *miglotas*, *audrotas*, *dievotas*, *kalvotas*, *pagiriotas*, *kreivotas* (: kreivas), *skubotas* (: skubus), *dramblotas* (: dramblys) |
-| -ėtas/-a | mostly ė-stem and other nouns, adjectives | *dėmėtas*, *duobėtas*, *gėlėtas*, *smėlėtas*, *rievėtas*, *žemėtas*, *žymėtas*, *upėtas*, *uolėtas*, *purėtas* (: purus), *grūdėtas* |
+| -(i)uotas/-a | mostly (i)a-stem nouns | *akiniuotas* (: akiniai), *akmenuotas*, *batuotas*, *brūkšniuotas*, *ginkluotas*, *kreiduotas*, *miltuotas*, *spuoguotas*, *taškuotas*, *vingiuotas* |
+| -(i)otas/-a | mostly (i)o-stem nouns, also adjectives | *ašarotas*, *kuprotas*, *strazdanotas*, *žaizdotas*, *darganotas*, *miglotas* |
+| -ėtas/-a | mostly ė-stem and other nouns, adjectives | *dėmėtas*, *duobėtas*, *gėlėtas*, *smėlėtas*, *rievėtas*, *žemėtas*, *žymėtas* |
 | -ytas/-a | i-stem nouns | *akytas* (: akis), *dantytas* (: dantis), *rantytas* (: rantas) |
 - Other suffixes of the same meaning: *dumblinas*, *purvinas*, *suodinas*, *vienodas*.
-- Synonym pairs: *dulkėtas – dulkinas*, *kirmėlėtas – kirmėliuotas*, *korėtas – korytas*, *molėtas – molinas – moliuotas*, *rantytas – rantuotas*, *riebaluotas – riebalinuotas* (the latter two types not in DLKŽ/BLKŽ, only LKŽ).
+- Synonym pairs: *dulkėtas – dulkinas*, *kirmėlėtas – kirmėliuotas*, *korėtas – korytas*, *molėtas – molinas – moliuotas*, *rantytas – rantuotas*, *riebaluotas – riebalinuotas*. The book records *kalkiniuotas, minklinuotas, riebalinuotas* in LKŽ only (p. 431 n. 327).
 - -uotas/-otas/-ėtas can also mean inner quality/abundance (fn 323).
 
 ### 1.4 Similar / characteristic: -iškas (p. 431–432)
 - Meaning: "like X", "typical of / belonging to X, related to X": *angeliškas*, *azijietiškas*, *broliškas*, *dangiškas*, *draugiškas*, *gyvuliškas*, *kaimiškas*, *lietuviškas*, *šuniškas*, *kariškas*, *karališkas*, *klajokliškas*, *moteriškas*, *pagoniškas*, *pragariškas*, *šventiškas*, *vyriškas*, *žmoniškas*.
-- Variants -oniškas, -otiškas: *kitoniškas* (: kitas), *savotiškas* (: savo).
+- Variants -oniškas, -otiškas: *kitoniškas* (: kitas), *savotiškas* (: savo). Other suffixes also express resemblance, as in *dramblotas* (: dramblys) and *grūdėtas* (: grūdas).
 - From international nouns in -ij-/-ik-: the formant is dropped: *alegoriškas* (: alegorija), *simetriškas*, *fonetiškas* (: fonetika).
 - From adjectives (fewer; bases are derivatives/compounds in -is): *dviprasmiškas*, *lygiateisiškas*, *vienašališkas*. Rare from participles/pronouns: *pasiutiškas*, *jūsiškas*, *saviškas*, *visiškas*.
 - Some -iškas not recommended for standard language (see KB, p. 432 fn 330).
@@ -87,7 +87,7 @@ From verbs with suffixes (-klus, -lus, -slus, -las, -nas, -dus, -rus, -tas) or e
 | Pair | Rule from the book |
 |---|---|
 | -inis vs -iškas | -iškas: similarity/characteristic ("like X", "typical of X"); -inis: relational, general distinguishing. In the characteristic/essential sense they can be synonyms: *senoviškos* ≈ *senovinės dainos*, *stichiškas* ≈ *stichinis judėjimas*. Many pairs differ in meaning: *ekologinis* ("related to ecology": *ekologinis ūkininkavimas*, *ekologinis turizmas*) vs *ekologiškas* ("not harming nature; natural": *ekologiškas automobilis*, *ekologiškas maistas*) (p. 432 fn 329). |
-| -ingas vs -us | both inner quality/abundance; -ingas is far more productive; -us derived from verbs/nouns with stem changes (*atsparus*, *kalbus*). -ingas from an adjective = intensified (*bailus → bailingas*). |
+| -ingas vs -us | both inner quality/abundance; -ingas is far more productive; the cited -us forms come from verbs. *Kalbus* keeps the root of *kalbėti*, while *atsparus* changes the root vowel of *at(si)spirti*. -ingas from an adjective = intensified (*bailus → bailingas*). |
 | -uotas vs -otas vs -ėtas vs -ytas | by base stem (usually): (i)a-nouns → -(i)uotas; (i)o-nouns (and adjectives) → -(i)otas; ė-nouns and others, adjectives → -ėtas; i-nouns → -ytas. Several can coexist (*kirmėlėtas – kirmėliuotas*). |
 | -ingas vs -uotas/-otas/-ėtas | same kind of meaning (possessing), but -uotas/-otas/-ėtas mostly external, surface features; -ingas inner quality. |
 | -inis vs -is | often synonyms (*samaninis – samanis*). |
@@ -98,8 +98,8 @@ From verbs with suffixes (-klus, -lus, -slus, -las, -nas, -dus, -rus, -tas) or e
 - Ending rule: adjectives with prefixes from prepositions usually take ending -is/-ė (*apybrangis*, *poaukštis*, *beasmenis*). Prefixes from particles (ne-, nebe-, tebe-) and international prefixes keep the base's ending.
 ### 3.1 apy-, po-, (prie-, pro-, pa-): "not quite, rather, almost" (from qualitative adjectives)
 - *apybrangis* (: brangus), *apynaujis*, *apykreivis*, *apyminkštis*, *poaukštis*, *pokreivis*, *porūgštis*.
-- Synonyms with -okas: *apyankstis – poankstis – ankstokas*; *apydidis – podidis – didokas*; *apykreivis – pokreivis – kreivokas*; *apyretis – poretis – proretis – retokas*; *apykvailis – pokvailis – priekvailis – kvailokas – puskvailis*.
-- Rare, from nouns: *apyamžis*, *apygriozdis*, *pomelagis*, *priekaulis*. Rare/not standard: prie-, pro-, pa- adjectives (*priekurtis*, *proretis*, *pajuodas*) (fn 340).
+- Synonyms with -okas: *apyankstis – poankstis* (LKŽe) *– ankstokas*; *apydidis – podidis – didokas*; *apykreivis – pokreivis – kreivokas*; *apyretis – poretis – proretis* (LKŽe) *– retokas*; *apykvailis – pokvailis – priekvailis – kvailokas – puskvailis* (LKŽe).
+- The noun-based *apyamžis, apygriozdis, pomelagis, priekaulis* are rare (n. 342). Among adjective-based forms, *prie-* and *pro-* are rare (*priekurtis*, *proretis*). The book calls *pa-* formations such as *pajuodas* uncharacteristic of standard Lithuanian (n. 340).
 - Verbal: *apygriuvis*, *apysirgis*, *apyšutis* are unusual in current language (only LKŽe).
 - *prie-* + -okas: *priemargokas* ("somewhat variegated") is mixed formation (p. 447).
 ### 3.2 be- "without X" (from nouns; ending -is/-ė)
@@ -131,7 +131,7 @@ From verbs with suffixes (-klus, -lus, -slus, -las, -nas, -dus, -rus, -tas) or e
 | numeral + verb | *dvivėris*, *trikinkis*, *vienasėdis* |
 | pronoun + verb | *visažinis*, *visagalis* |
 | adverb + verb | *greitakalbis*, *pusaugis* |
-- Verbal second element may rest on any principal verb form, a verbless stem, or an active/passive participle.
+- Verbal second element may rest on any principal verb form, a verb stem without a suffix, or an active/passive participle.
 - Linking vowels (the book gives no rule; this pattern is read off its examples): -a- after hard stems (*ilgakaklis*, *sidabralapis*), -ia- after soft stems / "-ia-" type (*gražiabalsis*, *daugiadienis*, *brūkšniakodis*), -i- after numerals dv-/tr- (*dvikalbis*, *trispalvis*), -a- after numerals ending in a (*dvylikametis*: dvylika, metai; *šimtadarbis*). Numeral first elements: *dv-i-*, *tr-i-* (*dvikalbis*, *trišalis*), no vowel (*keturlapis*, *devyngalvis*), -ia- (*penkiametis*, *šešiastygis*).
 - Ordinal numeral + noun (year/class/kind): *antrametis*, *ketvirtaklasis*, *trečiarūšis*.
 - Pronoun first elements: *keli, savas, kitas, vienas, visas, abu* (usually with linking vowel).
@@ -152,7 +152,7 @@ From verbs with suffixes (-klus, -lus, -slus, -las, -nas, -dus, -rus, -tas) or e
 
 ## 6. Numerals (skaitvardžių daryba) (p. 449–450)
 Suffixes, endings, compounding; no prefixes.
-- Plural numerals (dauginiai) in -eji/-eri: *dveji, treji, penkeri, devyneri*; collective numerals (kuopiniai) in *-etas*: *trejetas, aštuonetas, ketvertas*.
+- Plural numerals (dauginiai) in -eji/-eri: *dveji, treji, penkeri, devyneri*; collective numerals (kuopiniai) take *-etas* in *trej-etas, aštuon-etas* and *-tas* in *ketver-tas*.
 - Ordinals in -tas: *penktas, šeštas, vienuoliktas*; changed stem: *ketvirtas* (: keturi), *aštuntas* (: aštuoni). *trečias* (: trys) is a separate formation (Pakerys: suffix -ečias). Ordinals by ending: *dešimtas, devyniasdešimtas, tūkstantas, milijonas, šimtas* (context shows ordinal vs. cardinal; also definite forms *milijonasis, šimtasis*).
 - *vienuolika, dvylika... devyniolika*: compounds with *likti*: *trylika, keturiolika, aštuoniolika* (the book: usually treated as compounds with *likti* as second element; fn 368 notes other views: -lika as a suffixoid, or fused words).
 - *dvidešimt, trisdešimt, keturiasdešimt, penkiasdešimt ... devyniasdešimt*: fused words (sąaugos), not true compounds: the middle -(i)as- is a former ending kept as a linking element (book p. 449–450). Written as ONE word [+].
@@ -166,7 +166,7 @@ Suffixes, endings, compounding; no prefixes.
 - The author treats *kažkas* (from *kas žino kas*) and *keliasdešimt* (from *kelios dešimtys*) as fused words (sąaugos), and *kitkas*, *viskas* as compounds (fn 371). The book gives no spelling rules for *kas nors*, *bet kas*, *kai kas*, *niekas* here.
 
 ## 8. Adverbs (prieveiksmių daryba) (p. 452–456)
-Mainly suffixed and prefixed, plus mixed; no endings (adverbs have none). Bases: adjectives, adjectival participles, rarely nouns. Words traditionally called compounds (*amžindie, anapus, daugsyk, kitądien, porąkart, visuomet, iš tikrųjų*) are really fused words (sąaugos), not compounds (p. 452 fn 373).
+Mainly suffixed and prefixed, plus mixed; no endings (adverbs have none). Bases: adjectives, adjectival participles, rarely nouns. Words traditionally called compounds (*amžindie, anapus, daugsyk, kitądien, porąkart, visuomet*) are really fused words (sąaugos), not compounds (p. 452 fn 373).
 
 ### 8.1 -(i)ai (most productive) (p. 452–454)
 - Meanings: quality (*begėdiškai, godžiai, įdomiai, miglotai*), degree/intensity (*nepaprastai, mažai, menkai, keleriopai*), time/space/place (*amžinai, dažnai, apydažniai, greitai, seniai; aukštai, artutėliai, nuošaliai, tolokai, žemai*).
@@ -212,7 +212,7 @@ Spelling of fixed phrases (*iš karto*, *be galo*, *per daug*, *kas nors*, *bet 
 - p. 434 fn 337: -inis not made from adjectives with apy-, po- and ending -is/-ė.
 - p. 435 fn 338: *-iškis* is today mostly a noun (resident of a place); adjective *vilniškis* less usual.
 - p. 437: apy-/po- adjectives and -okas adjectives mean the same in standard language (usage nuances in living speech).
-- p. 437 fn 340, 342, 343: prie-, pro-, pa- adjectives (*priekurtis, proretis, pajuodas*) and *apyamžis, apygriozdis, pomelagis, priekaulis, apygriuvis* etc. are rare/only in LKŽe, not in DLKŽ/BLKŽ.
+- p. 437 nn. 340, 342–343: The book marks *proretis* and *pajuodas* as LKŽe forms. It also reports that LKŽe alone among the dictionaries compared lists *apyamžis, apygriozdis, pomelagis, priekaulis* and the verb-based *apygriuvis, apysirgis, apyšutis*.
 - p. 436: adjectives from prepositional prefixes take -is/-ė; ne-, nebe-, tebe- and foreign prefixes keep the base ending.
 - p. 446 fn 357: compounds that keep the second adjective's ending are in standard language only a few (*šėmmargis / šėmmargas*, *žalmargis / žalmargas*); others are not typical of the standard.
 - p. 448 fn 362: BLKŽ includes only compounds *gamtamokslis, daugiafunkcis, daugiakultūris*, not redundant -inis forms (*daugiakultūrinis, daugiafunkcinis* – see KB).

@@ -18,7 +18,7 @@ Contents
 - Typical forms: subject/object = noun; nominative usually = subject; oblique cases (gen, dat, acc, ins) usually = object; prepositional constructions typical of adverbials (p. 669).
 - Words that are NOT sentence parts: vocatives (kreipiniai), parentheticals (įterpiniai), modal words, particles, conjunctions, prepositions (p. 667).
 - Question tests are unreliable: *ko?* may be object (*ieško, laukia – ko?*; gen after negation *nemato – ko?*) or purpose adverbial (*nuėjau vandens*, *sugrįžau telefono*). *Išėjo medžioti* – the infinitive is a purpose adverbial, not place (p. 670).
-- Homogeneous parts joined by a coordinating conjunction (here *ir*) and containing emphasising words are not marked off by intonation or signs (book states); but any part may be added as an afterthought (priduriamai) and then set off, examples show: *Kasdieninės ir ypač šventadieninės paklodes audė* → with afterthought: *Kasdieninės, ir ypač šventadieninės, paklodes audė*; *Svarbu ir net įdomu aiškintis* → *Svarbu, ir net įdomu, aiškintis* (p. 667).
+- Homogeneous parts joined by a coordinating conjunction (here *ir*) and containing emphasising words are not marked off by intonation or signs (book states); but any part may be added as an afterthought (priduriamai) and then set off, examples show: *Kasdienines ir ypač šventadienines paklodes audė* → with afterthought: *Kasdienines, ir ypač šventadienines, paklodes audė*; *Svarbu ir net įdomu aiškintis* → *Svarbu, ir net įdomu, aiškintis* (p. 667).
 
 ## Subject (veiksnys) (pp. 675–678)
 Usual form: nominative of a noun (rarer: other nominal words). Subject can also be expressed by:
@@ -29,7 +29,7 @@ Usual form: nominative of a noun (rarer: other nominal words). Subject can also 
 | title in quotes + nom | *„Nemunas“ – įdomus žurnalas.* |
 | pronoun | *Tai yra aukštasis pilotažas.* *Gali kas išgirsti.* |
 | neuter of adjective-like word | *Malonu ne visada yra naudinga.* |
-| infinitive | *Liežuvauti – ne jos būdui.* *Tvarkyti knygų lentyną ne pats maloniausias užsiėmimas.* |
+| infinitive | *Liežuvauti – ne jos būdui.* *Tvarkyti knygų lentynas ne pats maloniausias užsiėmimas.* |
 | converb (padalyvis) | *Jau girdėti griaudžiant.* *Netoliese girdėti šunys lojant.* (rare "suvestinis veiksnys") |
 | substantivised past active participle (definite form) | *Pavėlavusieji į salę nebus įleidžiami.* |
 | gen of indefinite quantity | *pasirodydavo grybų* (= *grybai*) |
@@ -43,9 +43,9 @@ Usual form: nominative of a noun (rarer: other nominal words). Subject can also 
 - Cardinal numeral + noun: they agree, numeral is an ordinary attribute: *Trys medžiai buvo jau visai supuvę ir šalintini.*
 - Compound names with agreeing component: *Didysis apuokas yra ...*, *Uokse apsigyveno juodoji meleta.*, *Gulbės giesmininkės yra dažno ežero gyventojos*. Definite (pronominal) adjective form shows a term: *Neganomoji diena buvo sunkesnė ir už ganomąją.* Idiom with non-agreeing attribute: *Darbo rankos visur reikalingos.*
 - Nom + *su* + ins (joint doers): *Mes su draugu išvykome iš miesto gerokai anksčiau* — plural predicate; *su*-phrase is part of the subject, not an adverbial. *Aš su draugu pasiekėme upę pirmieji.* (p. 677)
-- Quoted titles/phrases as subject: *„Įdomioji istorija“ buvo skaitomas žurnalas.* *„Neštikudašių“ nereiškia ko nors nešiojimo.* *„Pagyvensime – pamatysime“ buvo dažniausia jo pasakoma frazė.*
+- Quoted titles/phrases as subject: *„Įdomioji istorija“ buvo skaitomas žurnalas.* *„Nešti kudašių“ nereiškia ko nors nešiojimo.* *„Pagyvensime – pamatysime“ buvo dažniausia jo pasakoma frazė.*
 - Incomplete subject (nepilnasis veiksnys), predicate form shows the missing part: *Dabar gal direktoriai tarsit žodį* (2nd person pl. predicate, no *jūs*); *Keletas grįžo atgal į stovyklą* (missing gen content) (p. 678).
-- Omitted subject pronoun: the book has no separate rule; its examples show subject pronouns present when emphasised (*Aš pats moku; Mes abu esame ...*) and absent when the personal ending carries the person (*Visi išvažiavo; Imsiu ir nueisiu pas juos; Vaikai, sėskite ratu*). Not stated as a rule.
+- The subject is often omitted when the predicate supplies its person (p. 726). Compare *Imsiu ir nueisiu pas juos* and *Vaikai, sėskite ratu* with the explicit, emphatic subject in *Aš pats moku*.
 
 ## Predicate (tarinys) (pp. 678–683)
 Predicate types: simple (paprastasis) / compound: verbal (suvestinis) and nominal (sudurtinis).
@@ -68,19 +68,19 @@ Pure copula: *būti* (no existence meaning). Nominal part: adjective-like word, 
 
 | Nominal part | Examples |
 |---|---|
-| nom adjective | *Lietuvių poezija dabar tikrai yra laisva.* *Kėdės nežymėtos.* |
-| nom noun/pronoun | *svarbiausia teatro ašis yra režisierius.* *Vietovardžiai yra vieni seniausių ... objektų* (nom *vieni* + gen). *Negi tas ... žmogus buvo te Jūs?* *Medis yra aukštas.* *Onutė yra mano teta.* |
-| present participle | *Išsilaipinimas Mėnulyje esanti sena jų svajonė* (clause-like, participle *esanti*). |
-| gen noun phrase (quality) | *Ankstesnė barokinė bažnyčia buvo kompaktiškų apimčių.* *Naujasis pažįstamas buvo vidutinio ūgio žmogus, visada plačios šypsenos ir paslaugus.* (p. 688) |
+| nom adjective | *Lietuvių poezija dabar tikrai yra laisva.* *Kėdės nežymėtos.* *Medis yra aukštas.* *Mokslas ... darosi pavojingas* (nom after *darytis*). |
+| nom noun/pronoun | *svarbiausia teatro ašis yra režisierius.* *Vietovardžiai yra vieni seniausių ... objektų* (nom *vieni* + gen). *Negi tas ... žmogus buvote Jūs?* *Onutė yra mano teta.* |
+| nominative noun with participial copula | *Išsilaipinimas Mėnulyje esanti sena jų svajonė.* The copula is *esanti*, the nominal part *sena jų svajonė* (pp. 516, 681). |
+| gen noun phrase (quality) | *Ankstesnė barokinė bažnyčia buvo kompaktiškų apimčių.* (p. 681) |
 | *kaip* + nom | *Jis buvo kaip gyva žaizda.* *Agotėlė – kaip guvi ir darbšti skruzdėlytė.* |
-| neuter adjective/adverb (impersonal) | *Tai natūralu.* *Svarbu yra ir intuicija.* *yra daug geriau negu buvusi cenzūra.* *Buvo smagu dalyvauti ...* *Atnaujintoje aikštėje viskas buvo gražu.* |
-| ins (after non-pure copula) | *Po metų kitų jis taps tvirtu vyru.* *Mokslas ... darosi pavojingas* (nom after *darytis*). *Derėtų būti svečiu* (ins after infinitive *būti*, p. 684). |
+| neuter adjective or adverb; can occur with an overt subject | *Tai natūralu.* *Svarbu yra ir intuicija.* *yra daug geriau negu buvusi cenzūra.* *Buvo smagu dalyvauti ...* *Atnaujintoje aikštėje viskas buvo gražu.* Here *viskas* is the subject (p. 671). |
+| instrumental noun | *Po metų kitų jis taps tvirtu vyru.* *Derėtų būti svečiu* (ins after infinitive *būti*, p. 684). |
 
 - Non-pure copula (negrynoji jungtis), verb that could be replaced by *būti*: *atrodė atsigavęs, šviesus*; *pasijusdavo įkvėptas ir dvasiškai pakylėtas*; *darosi pavojingas*; *jaučiamės nelaimingi, netgi – kenčiantys*; *taps tvirtu vyru*; *ar vaikas užaugs aukštas* (nom adjective; borderline between copula and independent verb). Test: the verb alone cannot be a predicate → copula. *Kitą rytą atsikėliau žvalus; tėvas iš darbo grįžo susikrimtęs* — independent verb + separate adjective (predicative attribute), not nominal predicate (p. 681).
 - Compound copula: *Jis kiekvienam norėjo būti geras. Jie ne kartą bandė pasirodyti drąsūs. Ji jau buvo ketinusi tapti savarankiška ir išeiti gyventi atskirai.* (nom after infinitive here in examples)
-- Zero copula in the present: examples show omission of *yra* with adjective nominal part, esp. neuter/adjectival: *Kėdės nežymėtos. Tai natūralu. Kalbėti, bendrauti paprasta, su kitais – sunkiau.* In examples the missing copula is often replaced by a dash between two parts when subject and nominal part are both nominative nouns or after infinitives: *„Nemunas“ – įdomus žurnalas.* *Karnavalas – ne tik elegancijos, bet ir pilvo šventė.* *Liežuvauti – ne jos būdui.* *Su kitais – sunkiau.* *Tiesą į akis jam pasakyti – vis tiek kas susipykti.* *Rašyti ... – tikra dievo dovana.* (examples show: dash between subject and predicate with omitted copula; no dash where the adjective follows a simple noun subject: *Kėdės nežymėtos.*). The book does not state the dash rule.
-- Instrumental vs nominative with *būti* (*buvo mokytojas* / *mokytoju*), *tapo gydytoju*, *yra aukšto ūgio*: the book does NOT discuss the choice of case of the nominal part. Only attested: gen of quality (*buvo kompaktiškų apimčių*, *vidutinio ūgio*), ins after *tapti* (*taps tvirtu vyru*) and infinitive *būti svečiu*, nom after *būti/atrodyti/darytis/jaustis*.
-- Infinitive as nominal part: *pirmas darbas man bus prikalti tą nukritusią kryžmą*; *Vienas iš svarbiausių nurodymų ... – mylėti, tausoti ir lepinti save*; *Jau ir gimtieji namai matyti; Kažkokie keisti garsai girdėti* (p. 682).
+- Zero copula in the present: examples show omission of *yra* with adjective nominal part, esp. neuter/adjectival: *Kėdės nežymėtos. Tai natūralu. Kalbėti, bendrauti paprasta, su kitais – sunkiau.* In examples the missing copula is often replaced by a dash between two parts when subject and nominal part are both nominative nouns or after infinitives: *„Nemunas“ – įdomus žurnalas.* *Karnavalas – ne tik elegancijos, bet ir pilvo šventė.* *Liežuvauti – ne jos būdui.* *Su kitais – sunkiau.* *Tiesą į akis jam pasakyti – vis tiek kas susipykti.* *Miegoti palapinių miesteliuose, vakarais džiaugtis pokalbiais ... – tikra dievo dovana.* (examples show: dash between subject and predicate with omitted copula; no dash where the adjective follows a simple noun subject: *Kėdės nežymėtos.*). The book does not state the dash rule.
+- A noun predicate with *būti* normally agrees in case with the subject. The instrumental can mark a temporary role: *Susirgus žmonai, jis visą mėnesį turėjo būti ir šeimininke, ir aukle* (p. 515; see `agreement.md`, §6.1). For *tapti*, see *taps tvirtu vyru* above (p. 681).
+- Infinitive as nominal part: *pirmas darbas man bus prikalti tą nukritusią kryžmą*; *Vienas iš svarbiausių nurodymų ... – mylėti, tausoti ir lepinti save*. By contrast, the possibility of seeing or hearing in *Jau ir gimtieji namai matyti* and *Kažkokie keisti garsai girdėti* makes these closer to compound verbal predicates (p. 682).
 - Participle after speech/feeling verbs counted as compound nominal: *Jie sakosi dirbę ten visus metus; skundžiasi sirguliuojąs; džiaugiasi turinti; gailisi nenuvažiavęs; nesiduoda pamokomas; kenčia baramas*.
 - Mixed predicate (mišrusis tarinys): not distinguished by this book (treated as compound verbal/nominal) (pp. 680, 682–683).
 
@@ -90,7 +90,7 @@ Form: oblique cases (gen, dat, acc, ins), rarer prepositional constructions.
 - Addressee (adresatinis): dat *pasakoti draugams, atiduoti sesei*.
 - Instrumental: ins *važiuoti dviračiu, rašyti pieštuku, žaisti šachmatais*.
 - With adverbial shade: *išeiti su vaikais* (company), *sudaryti iš detalių* (composition), *kovoti dėl turto, aukotis dėl artimųjų* (cause/purpose), *spirti į kamuolį* (object+place). Ins object with qualifiers approaches manner: *tvirtai sugniaužtais kumščiais*.
-- Gen of partitive object: *Šalnų pakramtyti lapeliai krinta; Žmonių stotyje buvo daug* (gen = object/subject of existence; negation: *Šeimininko namuose nebuvo*); *Čia žvėries vaikščiota* (impersonal past).
+- Genitive objects have different meanings. With passive participles the genitive can name the agent: *Šalnų pakramtyti lapeliai krinta žemyn; Čia žvėries vaikščiota*. In *Žmonių stotyje buvo daug* it names the people counted; in *Šeimininko namuose nebuvo* it marks absence (p. 684).
 - Object can be infinitive/converb (padalyvis): *Nunešiau vaikams gerti. Išgirdau skudučiuojant.* *Atneškite ką nors užkąsti.*
 - Reciprocal: *vienas kitu nepasitikėjo; vienas antram palinkėjo; vienas su kitu pykdavosi* — case of second member decides (p. 684).
 - Compound object (quantity + content) in oblique cases: *Davė melagiui daugybę pinigų.* *Miniai žmonių nebeliko nieko kito, kaip tik skirstytis.* *Kažką iš artimųjų reikės pasiųsti pasitikti.* *Kuriuo iš jų galėčiau pasitikėti?* *Su vienu jų kadaise jau buvo susitikęs.* *Pasodino svečius už stalo, mudviem su broliu davė po gabalą pyrago.* *Pilkąją varną galėjau lesinti.* *Jos vyras turi auksines rankas.* *... suvaidino „Tris paršiukus“* (quoted title in the case required by the verb).
@@ -100,8 +100,8 @@ Form: oblique cases (gen, dat, acc, ins), rarer prepositional constructions.
 
 ### Agreeing attribute (derinamasis)
 Adjective, adjectival pronoun, numeral, participle, agreeing in gender/number/case with the noun.
-- Placed before the noun (single words) and after it (expanded ones). Book: "after the head noun usually stand expanded attributes; they are set off from the noun by intonation, in writing by signs (ženklais)" (p. 685). Examples: *Mano močiutė buvo lietuvė, ištremta į Sibirą.* *Namas, surėstas iš įmirkytų rąstų, atrodė patikimai.* *Anksčiau nekėlęs jokio pasitikėjimo asmuo, adekvačiai sureagavęs į dramatiškus filmo įvykius, ūmai tampa artimas.* *Žaislinėms kolekcijoms idealiai tinkantis kareivėlis prisikabino ...* (group before noun, no commas). *Karabinieriai įsakė palikti jų saugomą teritoriją.* *Iš nuotraukos žvelgė labai nuoširdi individualybė.* *Gabūs matematikai moksleiviai paprastai pasirenka šį universitetą.*
-- Examples show: participial phrase AFTER noun is set off by commas (*..., ištremta į Sibirą*; *Namas, surėstas iš ..., atrodė*; *asmuo, adekvačiai sureagavęs ..., ūmai tampa artimas*); BEFORE noun, no commas.
+- A modifier can precede or follow its noun. Book: "after the head noun usually stand expanded attributes; they are set off from the noun by intonation, in writing by signs (ženklais)" (p. 685). Examples: *Mano močiutė buvo lietuvė, ištremta į Sibirą.* *Namas, suręstas iš įmirkytų rąstų, atrodė patikimai.* *Anksčiau nekėlęs jokio pasitikėjimo asmuo, adekvačiai sureagavęs į dramatiškus filmo įvykius, ūmai tampa artimas.* *Žaislinėms kolekcijoms idealiai tinkantis kareivėlis prisikabino ...* (group before noun, no commas). *Karabinieriai įsakė palikti jų saugomą teritoriją.* *Iš nuotraukos žvelgė labai nuoširdi individualybė.* *Gabūs matematikai moksleiviai paprastai pasirenka šį universitetą.*
+- Examples show: participial phrase AFTER noun is set off by commas (*..., ištremta į Sibirą*; *Namas, suręstas iš ..., atrodė*; *asmuo, adekvačiai sureagavęs ..., ūmai tampa artimas*); before the noun, an ordinary attributive phrase takes no comma. A detached phrase giving a reason can precede its pronoun with a comma: *Išgąsdinti laisvės, mes dar nesuprantame ...* (p. 747).
 - Compound agreeing attributes: adjective of quantity + gen content: *Skausmo kupina širdimi, Ašarų pilnos akys, Uogų pilnais krepšeliais*.
 - NOT attributes (emphatic/in pairs): *Tai pats aukščiausias komandos narys; Praeis metai kiti* (p. 688).
 - Numeral and pronoun as agreeing attribute: *Knygų mugėje nusipirkome penkias knygas.* *Kitą kartą būkite apdairesni.*
@@ -109,13 +109,13 @@ Adjective, adjectival pronoun, numeral, participle, agreeing in gender/number/ca
 ### Non-agreeing attribute (nederinamasis)
 Forms: gen, ins, prepositional phrases, rarer dat, infinitive, converb (*padalyvis*).
 - **Genitive attribute usually BEFORE the noun**: *visa poezijos įvairovė; ne tik elegancijos, bet ir pilvo šventė; Keliauninko pasas ... savininko charakterį* (p. 686).
-- **Other forms (prepositional, ins, etc.) usually AFTER the noun**: *Diena be lietaus; krūmą su išsirpusiom uogom; metų ratą su darbų rūpesčiais ir džiaugsmais; noras išteketi; Kalbėjimas valgant; Pasitikėjimas draugais; Apgyvendinimas viešbutyje; Žygis į kalnus; Pokalbis apie keliones; Dvaras ant ežero kranto; Šarvuočiai iš Australijos; Takas papėdėje*.
+- **Other forms (prepositional, ins, etc.) usually AFTER the noun**: *Diena be lietaus; krūmą su išsirpusiom uogom; metų ratą su darbų rūpesčiais ir džiaugsmais; noras ištekėti; Kalbėjimas valgant; Pasitikėjimas draugais; Apgyvendinimas viešbutyje; Žygis į kalnus; Pokalbis apie keliones; Dvaras ant ežero kranto; Šarvuočiai iš Australijos; Takas papėdėje*.
 - Gen + prepositional on one noun are not coordinated: *Grikių košė su prieskoniais ...* (no comma between them).
 - Prepositional attribute BEFORE the noun or gen AFTER it (atypical position) is used as a coordinated series, usually with agreeing attributes: *įsuka žmogų į bekryptį, be tikslo, be pabaigos judėjimą*; *skepetėlę, žalią, plono šilko, margintą baltais žirneliais* (commas between coordinated attributes).
 - Deverbal nouns keep valency: *Pasitikėjimas draugais; Siekis suderinti šalių santykius; Nuotykis grįžtant iš kelionės Afrikoje; Ketinimus pailsėti vasarą Palangoje teko atidėti*.
 - Compound non-agreeing (ins/*su* + obligatory agreeing part): *Moterys margomis skarelėmis; vyras plačia skrybėle; Mergytė raudonais batukais; Vyrus ilgais plaukais; gyvulys su didele galva ir ilgais ragais* — attribute stands after noun without commas.
 - Compound gen/other: *vidutinio ūgio žmogus; trijų aukštų namą; Senyvo amžiaus žmonėms; Kokių penkerių metų berniukas; Praėjusių metų derlius; Iš kraštotyros ekspedicijos Raudėnų apylinkėse įspūdžių ...*
-- Quoted names as attribute: *dainos „Augo sodo klevelis“; automobilių servisą „Padangos tau“* — quotation marks, name in the case the construction requires.
+- Quoted names as attribute: *dainos „Augo sodo klevelis“; automobilių servisą „Padangos tau“* — the generic noun carries the external case (*dainos*, *servisą*) and the quoted name keeps its citation form (p. 688). Compare the standalone title *suvaidino „Tris paršiukus“* (p. 685).
 
 ### Apposition (priedėlis)
 Noun agreeing in case (and number) with the head noun, usually placed BEFORE it (p. 689). Semantics: kinship, profession, occupation, nationality, age, trait, emotional evaluation.
@@ -126,27 +126,27 @@ Noun agreeing in case (and number) with the head noun, usually placed BEFORE it 
 - NOT apposition: emphasising pronouns *tas, ta, jis, ji* — *Kaimynas, jis tikrai padės, jei galės. Petras, tas nieko nebijo. Darius, ir tas negalėjo nieko padaryti.*
 
 ### Predicative attribute (predikatinis pažyminys) (pp. 690–691)
-Temporary attribute at the time of the action; links to noun and to the verb: *Mama iš kelionės grįžo kiek sunerimusi. Brolis pas draugą ėjo supykęs ir pasiryžęs ...*. *Lenteles kalė tik nuobliuotas ir impregnuotas. Duris palikdavo nerakintas. Jis į darbą atėjo jau bebarzdos, net ūsų. Ne vienas lėktuvas grįždavo su peršautais sparnais ir skylėtais šonais.* No commas in the examples except *bebarzdos, net ūsų*.
+Temporary attribute at the time of the action; links to noun and to the verb: *Mama iš kelionės grįžo kiek sunerimusi. Brolis pas draugą ėjo supykęs ir pasiryžęs ...*. *Lenteles kalė tik nuobliuotas ir impregnuotas. Duris palikdavo nerakintas. Jis į darbą atėjo jau be barzdos, net ūsų. Ne vienas lėktuvas grįždavo su peršautais sparnais ir skylėtais šonais.* No commas in the examples except *be barzdos, net ūsų*.
 
 ## Adverbials (aplinkybės) (pp. 691–697)
 Main types: place, time, manner (kokybė), quantity, cause, purpose, condition (+ concession). Base form: adverb; also prepositional phrases, cases, participle/half-participle/gerund (dalyvis, pusdalyvis, padalyvis) groups. Meanings blend (*staiga* = manner or time).
 
 | Type | Typical forms and examples (p.) |
 |---|---|
-| Place, location | adverbs *netoli, toli, čia, namie, ten, priešais*; loc *Miške*, *Namie*; prepositions *Palei akmeninę tvorą, ant skrynios, šalia vairuotojo, tarp mūsų*; ins rarely *Vietomis, Pakeliu*; compound *Per porą kilometrų nuo plento; Kambaryje ant palangių; Aukštai viršūnėje* (p. 692) |
+| Place, location | adverbs *netoli, toli, čia, namie, ten, priešais*; loc *Miške*; prepositions *Palei akmeninę tvorą, ant skrynios, šalia vairuotojo, tarp mūsų*; ins rarely *Vietomis, Pakeliu*; compound *Per porą kilometrų nuo plento; Kambaryje ant palangių; Aukštai viršūnėje* (p. 692) |
 | Direction/path | *Iš namų; į urvus; pro langą; per mišką; miško keliuku* (ins = path) (p. 693) |
 | Time: moment | adverbs *dabar, pernai, anksčiau, greitai*; acc *pavasarį, žiemą*; ins *Penkiasdešimtaisiais metais*; loc *Vakare*; prep *Per rinkimus; Prieš mėnesį; už dviejų valandų* (p. 693) |
 | Time: duration | acc *pusę metų, tris valandas*; *po keturias valandas*; *nuo devintos iki šešioliktos valandos* |
 | Time: frequency | adverbs *dažnai, retai*; *Per naktis; Kiekvieną dieną; tris kartus per dieną; Kas mėnesį*; *kur kas dažniau negu kiti vaikai* (p. 694) |
-| Manner | adverbs *Plačiai, puikiai, Sunkiai*; ins *atbulomis rankomis*; *per didelius vargus*; half-participle *Gręžiodamasis skubėjo; džiaugdamasis sėkmingu sandoriu*; *Abiem kojomis įsirėmęs ... gaisrininkas*; comparative group *kaip per patalus* (p. 694) |
-| Quantity | adverbs *daug*; nouns *truputį, antratiek, kokias tris tonas, šešis šimtus eurų, šimtais* (p. 694) |
+| Manner | adverbs *Plačiai, puikiai, Sunkiai*; ins *atbulomis rankomis*; *per didelius vargus*; half-participle *Gręžiodamasi skubėjo ji; džiaugdamasis sėkmingu sandoriu*; *Abiem kojomis įsirėmęs ... gaisrininkas*; comparative group *kaip per patalus* (p. 694) |
+| Quantity | adverbial quantity expressions *daug*, *antra tiek*; measures and other quantity expressions *truputį, kokias tris tonas, šešis šimtus eurų, šimtais* (p. 694) |
 | Cause | prep *Dėl susiklosčiusios padėties; Dėl ko tau ...?; iš didelio vargo; Nuo lietaus; Per tuos kurmius; Be rimto reikalo*; ins *tryško džiaugsmu*; *Todėl*; postposition *Talkininkų dėka*; participles: *Jis apsidžiaugė skruzdėlyno paviršiuje pamatęs kiaušinį; Gyvendamas plačiai ir išlaidžiai ... neteko* (p. 695) |
-| Purpose | infinitive *išėjo ūmėdžiauti; švęsti švenčių; naujienų pasiteirauti; nuo šunų apsiginti*; gen of abstract noun *pokalbio, nakvynės, skolos, pirštinių*; half-participle/gerund *Žymint precedentą ... nukaldintos monetos; Gindamasis nuo gaisro, savininkas ... įtaisė*; rarely prep *į vaišes*, old loc *Talkon*; dat of purpose *Nakvynei ieškoti; statybai; išgyvenimui; mėsai; trąšai; pašarui; kiaušiniams dažyti; bulvėms sodinti* (pp. 695–696) |
+| Purpose | infinitive *išėjo ūmėdžiauti; švęsti švenčių; naujienų pasiteirauti; nuo šunų apsiginti*; purpose genitive of an abstract noun (*pokalbio, nakvynės*) or a concrete noun with the infinitive understood (*grįžau atgal pirštinių*); half-participle/gerund *Pažymint precedento neturintį karalienės valdymo 70-metį, nukaldintos proginės monetos; Gindamasis nuo gaisro, savininkas ... įtaisė*; rarely prep *į vaišes*, old loc *Talkon*; dat of purpose *Nakvynei ieškoti; statybai; išgyvenimui; mėsai; trąšai; pašarui; kiaušiniams dažyti; bulvėms sodinti* (pp. 695–696) |
 | Condition | participle/half-participle/gerund *Pašalus reikia atsargiai važiuoti; Susipažinus su šalies kultūra, ... lengviau; Esant ankstyvam ir šiltam pavasariui; Nelankęs paskaitų, ...; Miegodamas didelių darbų nepadarysi; Bendraudamas su žmonėmis, įgyji ...*; prep *Be kruopštaus darbo; Be žalių miškų ... nykus*; ins *Šaltu ar lietingu oru*; loc of abstract nouns *Vienumoje pakelti ... neįmanoma* (p. 696) |
 | Concession | *kad ir, nors ir, ir* + half-participle/gerund/participle/adjective: *Atėjo į darbą kad ir sirgdamas; Dirbi žmogus ir negalėdamas; Nors ir vėluojant darbai buvo atlikti; Kaimynas padėdavo ir neprašytas; Smalsioji draugė atėjo pavakaroti, nors ir nekviesta; Nors ir nemiegojęs likau; Ir neskubri ji padarydavo; ... geriausiai kad ir aukštas; Skruzdė daug pajėgia, kad ir maža* (p. 696) |
 
 - Concession also by *ir + ...*; book notes it can be interpreted as a reduced clause or not (p. 697).
-- Comma pattern shown for adverbial groups: examples show participle/half-participle/gerund groups with dependents are set off at the start of the sentence by a comma (*Aptaręs kelionės maršrutą, sėdome į automobilius. Žiūrėdamas televizijos laidą „Panorama“, išgirdau ...; Einant iš kambario, pasigirdo ...; Susipažinus su šalies kultūra, kur kas lengviau...; Žymint precedentą ..., nukaldintos proginės monetos; Gindamasis nuo gaisro, savininkas ...*); a single gerund/participle mid-clause (*Gręžiodamasis skubėjo ji; Miegodamas didelių darbų nepadarysi*) and *Bendraudamas su žmonėmis, įgyji* (comma after a longer group). Gerund phrase after predicate: *Jis apsidžiaugė skruzdėlyno paviršiuje pamatęs kiaušinį* (no comma); *Atėjo į darbą kad ir sirgdamas* (no comma). Book states no rule.
+- Opening adverbial groups can be set off: *Aptarę kelionės maršrutą, sėdome į automobilius* (p. 693); *Bendraudamas su žmonėmis, įgyji įvairiausių patirčių* (p. 696). A group with dependents can also appear without a comma: *Gyvendamas plačiai ir išlaidžiai greitai visų turtų neteko* (p. 695). Other opening groups with commas include *Žiūrėdamas televizijos laidą „Panorama“, išgirdau ...* and *Einant iš kambario, pasigirdo lango girgždesys* (p. 693). After the verb, the past active participle *pamatęs* introduces a group without a comma in *Jis apsidžiaugė skruzdėlyno paviršiuje pamatęs kiaušinį* (p. 695).
 - Afterthought/clarifying place adverbial set off: *Kambaryje, ant palangių, buvo pristatyta gėlių* (vs. unbroken *Kambaryje ant palangių buvo pristatyta gėlių*) (p. 693).
 
 ## Comparative constructions (lyginamosios konstrukcijos) (pp. 697–698)
@@ -166,4 +166,4 @@ Comparison construction is not a separate syntactic relation; it fills a role. B
 - p. 680: with many verbs a noun object cannot replace the objective infinitive: `*liepė grįžimą`, `*įsakė pasitraukimą`, `*paprašė padavimą` (marked with * in the book); other verbs allow it (*paprašė dar duonos*).
 - p. 667: afterthought (priduriamai) parts may be set off by commas (*Svarbu, ir net įdomu, aiškintis*).
 - pp. 675–688: the book formulates no punctuation rules; punctuation patterns above are inferred from examples.
-- No remarks on *buvo mokytojas / mokytoju*, *tapo gydytoju*, zero-copula dash, apposition hyphen, or pronoun omission are made by the book in this slice.
+- The examples here illustrate zero-copula dashes, apposition and subject-pronoun omission. For the case of a noun predicate, see p. 515.
