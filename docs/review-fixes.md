@@ -319,7 +319,7 @@ The item numbers below refer to the follow-up report.
 
 All 36 distinct excerpts that the old checker accepted without an exact finder match were inspected on their 27 printed pages. Another 96 distinct excerpts flagged by the layout check were also compared with page images. These confirmed *Petrai, Kazlauskai* in one vocative cell (p. 180), *būdavau matytas* wrapped within one verb cell (p. 249), and lists of forms within individual participle cells (pp. 255, 261). The nouns reference now presents *mama* and *ponia* as separate examples from adjacent columns and explains the stress shift (pp. 181–182). [Nouns](../lithuanian-grammar/references/nouns.md)
 
-For means and vehicles, the skill gives the bare instrumental first. The book illustrates it on p. 537 and also gives *su pieštuku* and *su visuomeniniu transportu* on p. 580. The skill accepts both constructions when proofreading.
+The book illustrates the bare instrumental for a means on p. 537 and gives *su pieštuku* and *su visuomeniniu transportu* on p. 580. The cross-reference at the end of that paragraph marks the two constructions as synonymous for this use (p. 590). The skill marks only the register advice with `[+]`. It comes from VLKK, which says the construction with *su* is better suited to informal styles. [VLKK consultation 7596](https://www.vlkk.lt/konsultacijos/7596-dirbti-kompiuteriu)
 
 ### Follow-up verification
 
