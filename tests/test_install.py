@@ -23,7 +23,11 @@ class InstallerTests(unittest.TestCase):
         self.skill = self.source / 'SKILL.md'
         self.skill.write_text(f'---\nname: {NAME}\n---\nOriginal text\n')
         shutil.copy2(INSTALLER, self.checkout / 'install.sh')
-        self.targets = [self.home / '.claude/skills' / NAME, self.home / '.pi/agent/skills' / NAME]
+        self.targets = [
+            self.home / '.claude/skills' / NAME,
+            self.home / '.pi/agent/skills' / NAME,
+            self.home / '.agents/skills' / NAME,
+        ]
 
     def run_installer(self, *args, checkout=None, check=True):
         return subprocess.run(
@@ -33,7 +37,7 @@ class InstallerTests(unittest.TestCase):
         )
 
     def test_foreign_directory_and_symlink_survive_all_modes(self):
-        directory, link = self.targets
+        directory, link = self.targets[:2]
         directory.mkdir(parents=True)
         shutil.copy2(self.skill, directory / 'SKILL.md')
         (directory / 'notes').write_text('private')
@@ -46,7 +50,7 @@ class InstallerTests(unittest.TestCase):
             self.assertEqual(link.readlink(), self.root / 'other-checkout' / NAME)
 
     def test_unmarked_legacy_copy_and_unrelated_regular_file_survive(self):
-        directory, file = self.targets
+        directory, file = self.targets[:2]
         directory.parent.mkdir(parents=True)
         shutil.copytree(self.source, directory)
         file.parent.mkdir(parents=True)
@@ -57,7 +61,7 @@ class InstallerTests(unittest.TestCase):
 
     def test_modified_owned_copies_survive_every_mode(self):
         self.run_installer('--copy')
-        edited, extended = self.targets
+        edited, extended = self.targets[:2]
         (edited / 'SKILL.md').write_text('my changes')
         (extended / 'new file').write_text('private')
         self.skill.write_text('upstream change')
@@ -101,6 +105,35 @@ class InstallerTests(unittest.TestCase):
         self.run_installer('--uninstall')
         self.assertTrue(all(not os.path.lexists(target) for target in self.targets))
 
+    def test_target_codex_only_manages_its_user_skill(self):
+        claude, pi, codex = self.targets
+        self.run_installer('--target', 'codex')
+        self.assertTrue(codex.is_symlink())
+        self.assertEqual(codex.resolve(strict=True), self.source)
+        self.assertFalse(claude.parent.exists())
+        self.assertFalse(pi.parent.exists())
+
+        self.run_installer()  # All three now have managed links.
+        self.run_installer('--copy', '--target', 'codex')
+        self.assertFalse(codex.is_symlink())
+        self.assertEqual((codex / 'SKILL.md').read_bytes(), self.skill.read_bytes())
+        for target in (claude, pi):
+            self.assertTrue(target.is_symlink())
+        self.run_installer('--target', 'codex', '--uninstall')
+        self.assertFalse(os.path.lexists(codex))
+        for target in (claude, pi):
+            self.assertEqual(target.readlink(), self.source)
+
+    def test_target_codex_preserves_an_unrelated_user_skill(self):
+        codex = self.targets[2]
+        codex.mkdir(parents=True)
+        marker = codex / 'SKILL.md'
+        marker.write_text('an independently installed skill')
+        for mode in ('--link', '--copy', '--uninstall'):
+            self.run_installer('--target', 'codex', mode)
+            self.assertEqual(marker.read_text(), 'an independently installed skill')
+            self.assertTrue(all(not target.parent.exists() for target in self.targets[:2]))
+
     def test_other_checkout_cannot_claim_owned_copy_or_link(self):
         self.run_installer('--copy')
         self.targets[1].rename(self.root / 'unused-copy')
@@ -141,7 +174,7 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(os.readlink(target), spelling)
 
     def test_direct_relative_link_and_partial_conflict(self):
-        owned, foreign = self.targets
+        owned, foreign = self.targets[:2]
         for target in self.targets:
             target.parent.mkdir(parents=True)
         owned.symlink_to(os.path.relpath(self.source, owned.parent))

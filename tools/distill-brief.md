@@ -2,8 +2,8 @@
 
 ## What is being built
 
-A skill called `lithuanian-grammar` for coding agents (Claude Code, and the `pi` agent running a local
-open-weights model). When such an agent has to write, translate into, edit or proofread Lithuanian, it loads
+A skill called `lithuanian-grammar` for Codex, Claude Code, and the `pi` agent running a local
+open-weights model. When an agent has to write, translate into, edit or proofread Lithuanian, it loads
 the skill and looks things up in reference files so that forms and constructions come out right.
 
 The reference files are distilled from one authoritative source: *Praktinė bendrinės lietuvių kalbos

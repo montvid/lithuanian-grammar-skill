@@ -2,7 +2,7 @@
 
 ## Project Structure
 
-`lithuanian-grammar/SKILL.md` holds the six quick checks, core rules, and topic index for the Claude Code and pi skill. Put detailed rules and tables in `lithuanian-grammar/references/`. Update the index when adding or renaming a topic.
+`lithuanian-grammar/SKILL.md` holds the six quick checks, core rules, and topic index shared by Claude Code, pi, and Codex. Put detailed rules and tables in `lithuanian-grammar/references/`. Update the index when adding or renaming a topic.
 
 Follow `tools/distill-brief.md` when writing a reference and `tools/verify-brief.md` when checking it against the book. Keep the source PDF in `source/` and generated text and page images in `build/`. Git ignores both directories.
 
@@ -10,7 +10,7 @@ Follow `tools/distill-brief.md` when writing a reference and `tools/verify-brief
 
 Run these commands from the repository root.
 
-- `./install.sh` symlinks the skill into Claude Code and pi so edits take effect immediately. In pi, invoke it with `/skill:lithuanian-grammar <request>`.
+- `./install.sh` links the skill for all three agents. Use `./install.sh --target codex` for a Codex-only install, then invoke it with `$lithuanian-grammar` in your prompt. In pi, use `/skill:lithuanian-grammar <request>`.
 - `tools/fetch-source.sh` downloads the grammar PDF using `curl`.
 - `tools/extract.sh` rebuilds the text used by the checkers in `build/book/plain.txt` using Poppler’s `pdftotext` and Python 3.
 

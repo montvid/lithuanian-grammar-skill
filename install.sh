@@ -1,16 +1,10 @@
 #!/usr/bin/env bash
-# Install the lithuanian-grammar skill for Claude Code and pi.
-# Usage: ./install.sh [--link|--copy|--uninstall]
+# Install the lithuanian-grammar skill for Claude Code, pi, and Codex.
+# Usage: ./install.sh [--link|--copy|--uninstall] [--target {claude,pi,codex}]
 set -euo pipefail
 
-case "$#:${1:-}" in
-  0:|1:--link) mode=link ;;
-  1:--copy) mode=copy ;;
-  1:--uninstall) mode=uninstall ;;
-  *) echo "usage: $0 [--link|--copy|--uninstall]" >&2; exit 2 ;;
-esac
-
-exec python3 -I - "$mode" "${BASH_SOURCE[0]}" <<'PY'
+exec python3 -I - "${BASH_SOURCE[0]}" "$@" <<'PY'
+import argparse
 import fcntl
 import hashlib
 import json
@@ -21,7 +15,25 @@ import stat
 import sys
 import tempfile
 
-mode, script = sys.argv[1:]
+script, *arguments = sys.argv[1:]
+skill_dirs = {
+    'claude': '.claude/skills',
+    'pi': '.pi/agent/skills',
+    'codex': '.agents/skills',
+}
+parser = argparse.ArgumentParser(prog=Path(script).name, allow_abbrev=False)
+actions = parser.add_mutually_exclusive_group()
+actions.add_argument('--link', dest='mode', action='store_const', const='link',
+                     help='link the skill to this checkout (default)')
+actions.add_argument('--copy', dest='mode', action='store_const', const='copy',
+                     help='install an independent copy')
+actions.add_argument('--uninstall', dest='mode', action='store_const', const='uninstall',
+                     help='remove a managed installation')
+parser.set_defaults(mode='link')
+parser.add_argument('--target', choices=skill_dirs, help='manage one agent (default: all three)')
+args = parser.parse_args(arguments)
+mode = args.mode
+destinations = (skill_dirs[args.target],) if args.target else skill_dirs.values()
 name = 'lithuanian-grammar'
 source = Path(script).resolve().parent / name
 home = Path(os.environ['HOME'])
@@ -116,9 +128,9 @@ def install():
     changed = []
     complete = False
     try:
-        # Prepare both destinations before changing either active installation.
-        for parent in (home / '.claude/skills', home / '.pi/agent/skills'):
-            target = parent.resolve() / name
+        # Prepare all selected destinations before changing any active installation.
+        for directory in destinations:
+            target = (home / directory).resolve() / name
             if target == source or source in target.parents or target in source.parents:
                 raise ValueError(f'install destination overlaps the source: {target}')
             if target in stages:
