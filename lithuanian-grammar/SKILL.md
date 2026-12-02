@@ -71,7 +71,7 @@ Check in this order; it follows how often each thing goes wrong.
 - **Verbs that take the instrumental** include *domėtis, džiaugtis, didžiuotis, žavėtis, stebėtis, rūpintis, pasitikėti, abejoti, naudotis, remtis, vadovautis, skųstis, sirgti, prekiauti*. Use the instrumental also for what one becomes or works as (*tapo mokytoju, dirba vadybininku*).
 - **With *tikėti***, use the accusative for an object of faith (*Tikiu Dievą*, p. 535) and the instrumental for words or stories one believes (*Negalima tikėti jo žodžiais*, p. 537).
 - **With *trukdyti***, use the accusative for the person whose time one takes up (*trukdyti direktorių*) and the dative for the person one hinders (*Garsi muzika trukdo man knygą skaityti*, p. 598).
-- **Tool or vehicle.** Both the bare instrumental (*skristi lėktuvu*, p. 537) and *su* + instrumental (*su pieštuku*, *su visuomeniniu transportu*, p. 580) can express the means. Prefer the bare instrumental in formal prose because the construction with *su* is better suited to informal styles [+]. [VLKK consultation 7596](https://www.vlkk.lt/konsultacijos/7596-dirbti-kompiuteriu)
+- **Tool or vehicle.** Both the bare instrumental (*skristi lėktuvu*, p. 537) and *su* + instrumental (*su pieštuku*, *su visuomeniniu transportu*, p. 580) can express the means. Prefer the bare instrumental in formal prose because the construction with *su* is better suited to free styles [+]. [VLKK consultation 7596](https://www.vlkk.lt/konsultacijos/7596-dirbti-kompiuteriu)
 - **Time.** Use accusative for a point (*pirmadienį, trečią valandą, kitą savaitę, vasarą*) or duration (*visą dieną*). For recurrence, *kas* occurs with accusative (*kas rytą*) and nominative (*Kas metai atvažiuodavo*, p. 522). A part of the day or period can take locative (*ryte, vakare, jaunystėje, devynioliktame amžiuje*). For “during”, use *pamokos metu*.
 - **Place**: where — locative (*mieste, namuose*); where to — *į* + accusative (*į miestą*).
 - **Purpose, "for X"**: dative (*vaistai vaikams, medžiagos namui statyti*); with verbs of motion a genitive (*atėjau knygos*).
@@ -130,7 +130,7 @@ Special cases (quantity words, indeclinable nouns, titles of women): `references
 - Reflexive *-si*: at the end of an unprefixed form (*mokausi, mokaisi, mokosi, mokomės, mokotės; mokytis*); right after the prefix or *ne-* otherwise (*nesimoko, pasimokyti, neprisimenu*).
 - When an outside agent performs the action, use the passive, not the reflexive: *Parduotuvė uždaroma 19 val.*
 - Subjectless sentences take no dummy subject: *Lyja. Šalta. Man šalta. Reikia eiti. Galima pradėti.*
-- A subject pronoun can be omitted when the verb ending identifies the person (p. 726), as in *Imsiu ir nueisiu* (p. 678). An explicit pronoun can carry emphasis, as in *Aš pats moku* (p. 676).
+- A subject pronoun can be omitted when the verb ending identifies the person (p. 726), as in *Imsiu ir nueisiu* (p. 678). The pronoun *pats* adds emphasis (p. 211), as in *Aš pats moku* (p. 676).
 
 Tables: `references/verbs.md`.
 

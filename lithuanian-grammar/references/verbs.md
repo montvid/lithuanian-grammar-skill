@@ -111,7 +111,7 @@ Infinitive stem + -k- + ending; no 1sg.
 | 1 | – | *neškime (neškim); neškimės* / *matykime (matykim); matykimės* / *tikėkime (tikėkim); tikėkimės* |
 | 2 | *nešk (neški); neškis* / *matyk (matyki); matykis* / *tikėk (tikėki); tikėkis* | *neškite (neškit); neškitės* / *matykite (matykit); matykitės* / *tikėkite (tikėkit); tikėkitės* |
 | 3 | *teneša / tegu(l) neša(si); tegu(l) neš(is)*; *temato / tegu(l) mato(si); tegu(l) matys(is)*; *tetiki / tegu(l) tiki(si) / tegu(l) tikės(is)*; relic -ie forms: *teeinie, tenešie, tebūnie* | |
-- Long sg 2 (*neški, matyki*) very rare (corpus has no *matyki*); shortened pl (*-im, -it*) common, especially spoken.
+- Long sg 2 (*neški, matyki*) very rare (corpus has no *matyki*); shortened pl (*-im*, *-it*) common, especially spoken.
 - 3rd person (wish/permission/greeting): prefix *te-* + 3rd pers. present (*temato, tebūna*; relic *tebūnie*) OR particle *tegu / tegul* + present or future 3rd (*tegul neša / tegul neš*). The source cited on p. 239 n. 73 calls *lai* dialectal. On p. 295 n. 96 the authors describe its wide use and suggest treating it as a secondary variant of *tegu(l)*.
 - 1pl = exhortation, not command: *Būkime idealistai; Mylėkime vieni kitus*. 3rd = wish/permission/greeting: *Tegul ateina rytoj; Kristaus gimimo šventė teneša sveikatą ir viltį*.
 - 2nd person covers command (*Nustok rėkti!*), invitation (*Ateikite į katedrą*), request (*Būk gera, padėk man; Labai prašau, atleiskite*), wish (*Būkite sveiki*).

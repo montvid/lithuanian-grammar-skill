@@ -16,9 +16,9 @@ from book_text import italic_spans, phrase_pages, phrase_words, reference_text
 
 
 # These common English words count towards recognizing an English gloss.
-# Forms such as "be", "to" and the letter "a" also occur independently in
+# Forms such as "be", "to", "it" and the letter "a" also occur independently in
 # Lithuanian, so they cannot by themselves identify the language of a span.
-ENGLISH = set('the an of in on at for with and or not is are as by from that this which it its only also but no yes if when than then both each other same after before between into over under about more most less noun verb word form case ending stem adjective pronoun singular plural infinitive person book read write careful'.split())
+ENGLISH = set('the an of in on at for with and or not is are as by from that this which its only also but no yes if when than then both each other same after before between into over under about more most less noun verb word form case ending stem adjective pronoun singular plural infinitive person book read write careful'.split())
 
 
 def examples(text):

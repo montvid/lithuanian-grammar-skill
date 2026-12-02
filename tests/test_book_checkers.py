@@ -237,14 +237,15 @@ class BookCheckerTests(unittest.TestCase):
         self.assertIn("NOT FOUND", self.cli("find_in_book", "būdavau matytas", 6, 6))
 
     def test_lithuanian_homographs_do_not_mark_two_word_phrases_as_english(self):
-        self.plain.write_text("be galo.\n", encoding="utf-8")
-        self.reference.write_text("*be galo*; *be slieko*; *iki to*; *raidė a*; *be to*; *the book*; *to read*; *a noun*; *be careful*.\n",
-                                  encoding="utf-8")
+        self.plain.write_text("be galo.\nit buldogas.\n", encoding="utf-8")
+        self.reference.write_text(
+            "*be galo*; *be slieko*; *iki to*; *raidė a*; *be to*; *it vėjas*; *it buldogas*.\n"
+            "*the book*; *to read*; *a noun*; *be careful*; *it is*.\n",
+            encoding="utf-8",
+        )
         result = self.cli("check_phrases", self.reference)
-        for phrase in ("be slieko", "iki to", "raidė a", "be to"):
-            self.assertIn(phrase, result)
-        for phrase in ("be galo", "the book", "to read", "a noun", "be careful"):
-            self.assertNotIn(phrase, "\n".join(result.splitlines()[1:]))
+        flagged = [line.split(": ", 1)[1] for line in result.splitlines()[1:]]
+        self.assertCountEqual(flagged, ["be slieko", "iki to", "raidė a", "be to", "it vėjas"])
 
     def test_unmatched_backticks_are_literal(self):
         self.plain.write_text("vienas kitam\n", encoding="utf-8")

@@ -45,7 +45,7 @@ Usual form: nominative of a noun (rarer: other nominal words). Subject can also 
 - Nom + *su* + ins (joint doers): *Mes su draugu išvykome iš miesto gerokai anksčiau* — plural predicate; *su*-phrase is part of the subject, not an adverbial. *Aš su draugu pasiekėme upę pirmieji.* (p. 677)
 - Quoted titles/phrases as subject: *„Įdomioji istorija“ buvo skaitomas žurnalas.* *„Nešti kudašių“ nereiškia ko nors nešiojimo.* *„Pagyvensime – pamatysime“ buvo dažniausia jo pasakoma frazė.*
 - Incomplete subject (nepilnasis veiksnys), predicate form shows the missing part: *Dabar gal direktoriai tarsit žodį* (2nd person pl. predicate, no *jūs*); *Keletas grįžo atgal į stovyklą* (missing gen content) (p. 678).
-- The subject is often omitted when the predicate supplies its person (p. 726), as in *Imsiu ir nueisiu pas juos* and *Vaikai, sėskite ratu* (p. 678). The explicit subject in *Aš pats moku* adds emphasis (p. 676).
+- The subject is often omitted when the predicate supplies its person (p. 726), as in *Imsiu ir nueisiu pas juos* and *Vaikai, sėskite ratu* (p. 678). The pronoun *pats* adds emphasis (p. 211), as in *Aš pats moku* (p. 676).
 
 ## Predicate (tarinys) (pp. 678–683)
 Predicate types: simple (paprastasis) / compound: verbal (suvestinis) and nominal (sudurtinis).
