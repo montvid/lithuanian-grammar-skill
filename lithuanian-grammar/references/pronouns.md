@@ -31,7 +31,7 @@ Answers: pronoun classes and members, paradigms (aš, tu, jis/ji, savęs, dual, 
 
 ## 3. Number; dual (p. 216, 218)
 - Dual (dviskaita) forms, for exactly two persons/things: *mudu, mudvi* (we two); *judu, judvi* (you two); *juodu (jiedu), jiedvi, jodvi* (they two). Declined much like *du, dvi*. Plural forms may replace them (dual is vanishing; free-style texts use it most, scholarly texts mostly plural): *Pirmą kartą mudu susitikome 1906 metais.*
-- Preferred dual (main norm): *juodu, jiedvi; tuodu, tiedvi; šiuodu, šiedvi.* Secondary variants: *jiedu, jodvi (juodvi); tiedu, tiedvi (tuodvi); šiedu, šiedvi (šiodvi).* (The book notes secondary forms are gradually displacing main ones in masc nom.)
+- Preferred dual (main norm): *juodu, jiedvi; tuodu, tiedvi; šiuodu, šiedvi.* Secondary variants: *jiedu, jodvi (juodvi); tiedu, tiedvi (tuodvi); šiedu, šiedvi (šiodvi).* The book lists *tiedvi* and *šiedvi* in both groups. (The book notes secondary forms are gradually displacing main ones in masc nom.)
 - With plural-only nouns, or nouns used as plural-only, use only the plural forms *abeji, abejos; keleri, kelerios*, not *abu, keli*: *Stebėjau kelerias varžybas. Nusipirkau abejus marškinius.*
 
 ### Dual personal pronouns (33 lentelė, p. 218; verified)

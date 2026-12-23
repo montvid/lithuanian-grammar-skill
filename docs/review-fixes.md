@@ -398,15 +398,16 @@ The references keep the book’s statement and add a short note where a printed 
 | 187 | *o kamieno* for the a-stem | [Noun forms](../lithuanian-grammar/references/nouns.md) |
 | 193, 197 | *šlapiuose* in the row of *didesnis*; *elemantaresnis* | [Adjectives](../lithuanian-grammar/references/adjectives.md) |
 | 209; 449 n. 367 | *milijonasis* is called very rare, then quite frequent. | [Adjective and adverb formation](../lithuanian-grammar/references/word-formation-adjectives-adverbs.md) |
+| 216 | *tiedvi* and *šiedvi* are listed both as preferred and as secondary forms. | [Pronouns](../lithuanian-grammar/references/pronouns.md) |
 | 239 n. 73; 295 n. 96 | *lai* is called dialectal, then a secondary variant. | [Verb forms](../lithuanian-grammar/references/verbs.md) |
 | 243 | *kartinio* for *dažninio* | [Verb forms](../lithuanian-grammar/references/verbs.md) |
-| 282 | *aplink* “in meaning 3”, which is not defined | [Preposition forms and cases](../lithuanian-grammar/references/prepositions.md) |
-| 300 | the neuter adjective *Džiugu* among interjections | [Adverbs, particles and conjunctions](../lithuanian-grammar/references/adverbs-particles-conjunctions.md) |
+| 282 | *aplink* “in meaning 3”, although the table does not number its meanings | [Preposition forms and cases](../lithuanian-grammar/references/prepositions.md) |
 | 383, 402 n. 235, 404 | *ia kamieno* for nouns in *-tis*; *estas* among forms in *-is*; *dėdžiuvienė* under nouns in *-(i)us* | [Noun formation](../lithuanian-grammar/references/word-formation-nouns.md) |
 | 480 n. 449 | *nužmogėti* is defined from LKŽe, then said to be missing there. | [Verb formation](../lithuanian-grammar/references/word-formation-verbs.md) |
 | 503; 517 | Agreement with a personal pronoun is allowed, then limited to nouns. | [Agreement](../lithuanian-grammar/references/agreement.md) |
 | 511 | *Visai tai* for *Visa tai* | [Agreement](../lithuanian-grammar/references/agreement.md) |
 | 522, 525, 528 | cross-references to instrumental 15 and 16; *atsisakyto* for *atsisakyti* | [Case usage](../lithuanian-grammar/references/case-usage.md) |
+| 541, 549 | a cross-reference to *apie* 1 (place) for a topic; the last meaning of *apie* numbered 1 instead of 5 | [Case usage](../lithuanian-grammar/references/case-usage.md), [Prepositions from anot to paskui](../lithuanian-grammar/references/preposition-usage-1.md) |
 | 551 | the number 1.2 used twice under *dėka* | [Prepositions from anot to paskui](../lithuanian-grammar/references/preposition-usage-1.md) |
 | 595 | *skardžiai* for *skradžiai* | [Special cases of government](../lithuanian-grammar/references/government-special.md) |
 | 630 | *Darželio gėlės, kad gausiai žydėtų…* listed under cause | [Sentence types](../lithuanian-grammar/references/sentence-types.md) |

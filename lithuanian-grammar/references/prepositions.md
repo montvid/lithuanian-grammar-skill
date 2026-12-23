@@ -116,7 +116,7 @@ In quantity expressions *apie* (approximation) and *per* (excess) allow either t
 - p. 280: *pusiau* (time) not typical of official styles.
 - p. 280: *šalia* more widespread than *greta*, especially in free styles.
 - p. 281: *viršuj* (as preposition) rare; *viršum* usually fiction and dialects.
-- p. 282: *aplink* "in meaning 3" is only a secondary norm variant in free styles. The book does not say which meaning that is; its table on pp. 549–550 numbers only 1.1–1.3.
+- p. 282: *aplink* "in meaning 3" is only a secondary norm variant in free styles. The meanings in that table are not numbered; the third one listed for *apie* (p. 281), approximate time or quantity, may be meant.
 - p. 283: *palei* more typical of free styles.
 - p. 287: the accepted prepositions *arčiau, aukščiau, žemiau* have only a place meaning (J. Šukys).
 - These morphology pages (272–287) list no calqued or overused prepositions (no ✗ examples). For the numbered meanings see `preposition-usage-1.md` and `preposition-usage-2.md`.

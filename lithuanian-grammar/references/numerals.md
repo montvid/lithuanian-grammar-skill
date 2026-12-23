@@ -52,7 +52,7 @@ Declined like adjectives but with own forms. Gender: masc / fem differ.
 ### 2.2 Numerals that govern the genitive (nederinamieji) (p. 205)
 The numeral itself is the head; the counted noun stands in **genitive plural** (this is the book's "valdo kilmininką"; examples: *devyniolika gulbių, tūkstantį eurų, du tūkstančius eurų*).
 - **11–19** (*vienuolika…devyniolika*): no gender; declined like fem. *mama* (o-stem: gen *-os*, dat *-ai*, ins *-a*, loc *-oje*, e.g. gen *keturiolikos*, dat *vienuolikai*), but acc ends in **-a**: *Pamačiau devyniolika gulbių.* Their stress stays on the same syllable in every case form (p. 205 n. 60).
-- **Tens** (*dešimt, dvidešimt…devyniasdešimt*): the book calls them uninflected (*nekaitomi*), although it also prints gen *keturiasdešimties* (example below, p. 205) and *iki šešiasdešimties laipsnių* (p. 556). Leaving them unchanged follows its rule. *dešimtis* ('a ten') declines like *akis* (3rd decl. fem.: *dešimties, dešimčiai, dešimtį, dešimtimi*; pl *dešimtys, dešimčių*).
+- **Tens** (*dešimt, dvidešimt…devyniasdešimt*): the book calls them uninflected (*nekaitomi*), although it also prints gen *keturiasdešimties* (example below, p. 205) and *iki šešiasdešimties laipsnių* (p. 556; also pp. 540, 550, 655, 729). Leaving them unchanged follows its rule. *dešimtis* ('a ten') declines like *akis* (3rd decl. fem.: *dešimties, dešimčiai, dešimtį, dešimtimi*; pl *dešimtys, dešimčių*).
 - ***nulis, šimtas, tūkstantis, milijonas, milijardas, bilijonas, trilijonas***: masculine, declined as 1st-declension nouns (like *vyras*): *sumokėjau tūkstantį eurų; jis skolingas du tūkstančius eurų* (*du tūkstančiai* / acc *du tūkstančius* + gen pl).
 
 ### 2.3 Compound numerals (samplaikiniai) (p. 203, 205)

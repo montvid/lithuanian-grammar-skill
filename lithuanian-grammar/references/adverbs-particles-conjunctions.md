@@ -106,7 +106,7 @@ Contents: 1 Adverbs · 2 Particles · 3 Conjunctions · 4 Interjections · 5 Iš
 
 ## 4. Interjections (jaustukas) (p. 300–301)
 - Uninflected; express emotion/will: *a, ak, ai, ei, oi, brr, ot, ach, ech, ojė, ajajai, ojoj, ohoho*; urging: *žiū, še, te, šekit, tekit, valio*; animal calls: *ciū ciū ciū, kac kac kac, štiš, škac*; etiquette: *ačiū, dėkui, prašom, sudie, labas, sveiki gyvi*; swear words: *rupūže, velniai, eik velniop*; from phrases: *dievaži, dievaž, dievažin, po šimts kalakutų, po šimts pypkių, velniai rautų, Dieve gink*; loanwords: *bravo, bis*.
-- Can be a full sentence (*Ačiū. Valio.*; the book also prints *Džiugu*, which is a neuter adjective) or adjunct: *Brr, kaip šalta.* (comma after interjection in book example).
+- Can be a full sentence (*Ačiū. Valio. Džiugu*) or adjunct: *Brr, kaip šalta.* (comma after interjection in book example).
 - Repetition forms exist: *ajaj, ojoj, ohoho, kac kac kac*.
 - Register: frequent in free styles, fiction, emotional communication; politeness interjections (*ačiū, prašom, sudie*) are characteristic of official styles.
 - Source forms: *die < Dieve, brol < broli, pala < palauk, žiū < žiūrėk*; *amžinatilsį < amžiną atilsį* (written as one word).

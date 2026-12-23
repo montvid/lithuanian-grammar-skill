@@ -100,7 +100,7 @@ Formed from infinitive stem + -t-/-č- + ending. 1sg and (only) 1sg use -č-; al
 | 1 | *neščiau; neščiausi* / *matyčiau; matyčiausi* / *tikėčiau; tikėčiausi* | *neštume (neštumėme); neštu(mė)mės* / *matytume (matytumėme); matytu(mė)mės* / *tikėtume (tikėtumėme); tikėtumė(mė)s* |
 | 2 | *neštum; neštumeisi* / *matytum; matytumeisi* / *tikėtum; tikėtumeisi* | *neštumėte; neštumėtės* / *matytumėte; matytumėtės* / *tikėtumėte; tikėtumėtės* |
 | 3 (sg = pl) | *neštų; neštųsi* / *matytų; matytųsi* / *tikėtų; tikėtųsi* | |
-- Variants: 1pl *-tume* = *-tumėme* (long form); 2pl *-tumėte* (table 51 has no shorter form, though examples on p. 506 use *būtumėt*); reflexive 1pl *-tumės/-tumėmės* (the book's table prints *tikėtumė(mė)s*, an apparent typo for *tikėtu(mė)mės*).
+- Variants: 1pl *-tume* = *-tumėme* (long form); 2pl *-tumėte* (table 51 has no shorter form, though examples on p. 506 use *būtumėt*); reflexive 1pl *-tumės/-tumėmės* (table 51 writes the pair as *neštu(mė)mės* and as *tikėtumė(mė)s*).
 - Meanings: unreal condition (*Atiduočiau viską, jei tik galėčiau*); supposed comparison (*lyg būtų vyresnis*); doubt (*Gal ir būtų susitikęs*); softened command (*Kad daugiau taip nedarytum!*); wish/politeness (*Norėčiau jus aplankyti*).
 - Unreal PAST action only with compound forms: *Nemanau, kad susitikimas būtų kažką pakeitęs*; *Jei kolegė būtų sutikusi..., būtume parengusios...* (p. 247)
 

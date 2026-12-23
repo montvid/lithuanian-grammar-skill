@@ -42,7 +42,7 @@ Main:
 - 3 Approximate time (the phrase after *apie* keeps the case the sentence needs; nom and acc both shown): *Kelionės trukmė – apie keturios valandos / apie keturias valandas*; *apie dviejų šimtų metų pastatas*; *apie pusvalandžio mums reikės*; *atvažiuosiu apie antrą valandą*; *užtruksime apie pusvalandį*; *apie pusę metų*; *apie pietus*
 - 4 Approximate quantity (the quantity can be nominative or accusative, or retain a case required by the sentence): *apie du šimtai / apie du šimtus žiūrovų*, *apie trys kilometrai / apie tris kilometrus*, *apie du kubai / apie du kubus*, *apie tona / apie toną*, *apie tūkstantis / apie tūkstantį eurų*, *apie šimtas / apie šimtą kilometrų*, *apie kilogramą*; *Apie šimto darbuotojų įmonė atsisakė* (genitive governed by *atsisakė*)
 Not government-related:
-- 1 Subject matter as content: *mokslas apie gyvybės formas*
+- 1 Subject matter as content: *mokslas apie gyvybės formas* (the book starts again at 1 here; its numbering is otherwise continuous, p. 589, so 5 is expected)
 (See also 1.1.4.2.4 of the book for approximate time/quantity.)
 
 ## aplink + acc (pp. 549–550)
