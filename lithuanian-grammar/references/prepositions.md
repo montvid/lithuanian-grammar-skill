@@ -15,7 +15,7 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 ## 2. Postpositions (polinksniai) and position (pp. 272–273, 277, 279–281)
 | Word | Governs | Position | Notes |
 |---|---|---|---|
-| dėka | gen | normally AFTER the noun | cause of a favourable action/state, with persons: *Tų žmogelių dėka…; Energingo vado dėka…* |
+| dėka | gen | normally AFTER the noun | cause of a favourable action/state, with persons: *Tų žmogelių dėka…; Energingo vado dėka…*; also groups and a person's activity: *Kapitono sumanumo dėka* (p. 552) |
 | dėlei | gen | usually after (more often), also before | *Čia tik tikslumo dėlei. Dėlei to ir atkeliavau.* (book: after the noun more often) |
 | dėl | gen | before the noun | *Dėl balsavimo motyvų…*; cause, aim, concession, subject of documents (not a postposition) |
 | link(ui) | gen | usually after, also before | *Kryžkalnio link; jų linkui; link galaktikos centro*; *linkui* rare in official language |
@@ -27,7 +27,7 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 ### dėka (p. 272)
 - Standard: AFTER the noun, with gen of persons: *Prancūzų mokslininkų dėka apgynėme daug disertacijų*.
 - Non-official discourse: *dėka* BEFORE the noun is accepted as a secondary variant: *Dėka tėvų įgijau puikų išsilavinimą. Dėka mokytojų pasirinkau žurnalistikos studijas.* (Source flagged: not for official discourse.)
-- Meaning only favourable cause (cause of a good outcome); for other causes use *dėl*.
+- Meaning: only the cause of a favourable action or state. For an unfavourable cause use another construction, e.g. *dėl* [+].
 
 ## 3. Primary vs secondary (p. 273–275)
 - **Primary (senybiniai, pirminiai)**: cannot be derived from other words; most coincide with verb prefixes: *apie* ap-, *į* į-, *iš* iš-, *nuo* nu-, *per* per-, *po* pa-, *prie* pri-, *pro* pra-, *su* su-, *už* už-; *ant* matches a noun prefix (*antpirštis*). No prefix counterpart in BK: *anot, iki, lig(i), dėl, pas*.
@@ -53,20 +53,20 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 | nuo | direction/source; place; time; purpose | *nuo kopėčių; apie 50 kilometrų nuo mūsų; nuo seno; vaistų nuo kosulio; kremu nuo saulės* |
 | pirma (variants pirm, pirmiau) | place; time | *pirma tavęs; pirma jūsų sugrįžo*. Variants *pirm, pirmiau* occur in writing/fiction but are more typical of informal sphere |
 | prie | place; direction; belonging/subordination of an institution; time | *prie jūros; Nacionalinis visuomenės sveikatos centras prie Sveikatos apsaugos ministerijos; prie pabaigos* |
-| pusiau | time | *pusiau nakties* (šnek.); folklore, fiction, journalism; not official |
+| pusiau | time | *pusiau nakties* (šnek.); usually folklore, fiction, journalism; not typical of official styles |
 | šalia | place near the side (= greta, arti, prie) | *Sėsk šalia manęs.* (šnek.); more common than *greta*, esp. free styles |
 | tarp | place; time; quantity; mutual relations | *tarp sodo ir daržo; tarp vienuoliktos ir dvyliktos valandos; tarp 50 ir 100 eurų; Tarp darbuotojų* |
 | vidury, viduryje | place; time | *Vidury gatvės; Vidury žiemos* |
 | vietoj / vietoje | replacement | *vietoj bandelės; vietoj Petro* |
-| virš (viršuj rare; viršum fiction, dialects) | place above; limit + comparison | *virš tiltų; Vandens buvo virš tiltelio* |
+| virš (viršuj rare; viršum usually fiction and dialects) | place above; limit + comparison | *virš tiltų; Vandens buvo virš tiltelio* |
 | iš po, iš už, iš tarp, iš anapus; į anapus, už anapus | movement direction (iš = away; į = toward) | *lindo iš už krūmų; iš po pagalvio* |
 | išilgai, įstrižai, įkypai, skersai, kiaurai, skradžiai | space relations; ALSO acc, no meaning difference | see 4.4 |
-- Not covered by the book (not in standard): *viduj, vidur, abigaliai* (folklore, fiction, official-unused, dialect) (p. 275 fn 84).
+- Not discussed by the book: *viduj, vidur, abigaliai*. They are used only in folklore or fiction, unofficial discourse or dialects. In the standard language, especially in official styles, they are no longer used or very rare (p. 275 fn 84).
 
 ### 4.2 Accusative (galininkas) (p. 281–284, table 73)
 | Preposition | Main meanings | Example |
 |---|---|---|
-| apie | place around; topic; approx. time/quantity | *apie stalą; kalbėti apie balsavimą; apie dvyliktą valandą; apie kilogramą braškių* |
+| apie | place around; topic; approx. time/quantity | *apie stalą; Kalbėkit apie balsavimą; apie dvyliktą valandą; apie kilogramą braškių* |
 | aplink(ui) | place around which something happens | *aplink namą; aplink ją* |
 | į | direction; time; aim, result | *į namus; į gydytoją; į senatvę; išversta į 469 kalbas* |
 | pagal | place along; direction; basis (in accordance with) | *pagal srovę; pagal įstatymą; Evangelija pagal Luką; ne pagal jėgas* |
@@ -77,7 +77,7 @@ Contents: 1 Basics · 2 Position (postpositions) · 3 Primary vs secondary · 4 
 | prieš (*priešais* can replace it for place, direction, manner) | place in front; opposite direction; time | *Prieš / priešais jį stovėjo šuo; prieš Kristaus gimimą; prieš vestuves* |
 | pro | movement past/through; manner | *pro langą; pro mane; pro sukąstus dantis* |
 
-In quantity expressions *apie* and *per* can also mark approximation or excess while the phrase keeps the case required by the sentence (pp. 549, 568, 594).
+In quantity expressions *apie* (approximation) and *per* (excess) allow either the case required by the sentence or the accusative: *apie du šimtai / apie du šimtus žiūrovų*, *per tūkstantis / per tūkstantį eurų* (pp. 549, 568, 594).
 
 ### 4.3 Instrumental (įnagininkas) (p. 284–285, table 74)
 | Preposition | Meaning | Example |
@@ -85,7 +85,7 @@ In quantity expressions *apie* and *per* can also mark approximation or excess w
 | su | together; time; aim; object | *su dukra; kovojo su kryžiuočiais; su oficialiu vizitu; dirbti su vaikais* |
 | sulig | place, height (cf. iki); time | *sulig tėvu; sulig keliais; Sulig kiekviena diena* |
 | ties | concrete place | *ties senuoju ąžuolu; ties Nida* |
-- *su* is by far the commonest of the three.
+- *su* is the commonest of the three (p. 284).
 
 ### 4.4 Several cases (p. 275, 285–286, table 75)
 - **išilgai, įstrižai, įkypai, skersai, kiaurai, skradžiai**: gen OR acc, NO difference: *Guli įstrižai lovos / lovą. išilgai kambario / kambarį. išilgai / skersai baseino / baseiną.*
@@ -102,21 +102,21 @@ In quantity expressions *apie* and *per* can also mark approximation or excess w
 
 ## 6. Borderlines with other word classes (p. 287)
 - *greta* = preposition / adverb / noun (*gretas* "ranks"). Preposition has a case form: *Sėsk greta manęs* (near the side, close). Adverb stands alone with verb: *plaukė greta* (a little farther). Noun inflects: *Karių gretas papildė*.
-- *arti*: preposition (*arti namų*, next to) vs adverb (*Būti arti, bet ne per arti*, opposite of *toli*).
-- Comparative adverbs *arčiau, aukščiau, anksčiausiai, toliau, žemiau* sometimes counted as prepositions (DLKG), but J. Šukys doubts this: they are used only in place meaning and are not usual in constructions with distance measure nouns (p. 287).
+- *arti*: preposition (*arti namų*, p. 276, next to) vs adverb (*Būti arti, bet ne per arti*, opposite of *toli*).
+- Comparative (sometimes also superlative) adverb forms *arčiau, aukščiau, anksčiausiai, toliau, žemiau* are counted as prepositions by DLKG and other works. J. Šukys doubts that such use is always correct: even the accepted *arčiau, aukščiau, žemiau* are used only in place meaning and are not very usual in quantity constructions with distance-measure nouns (p. 287).
 - Higher-degree adverb vs neuter adjective: see adverb file.
 
 ## 7. Norm notes
 - p. 272: *dėka* normally goes after the noun in standard language (gen of persons); before the noun it can be used as a secondary variant outside official discourse.
 - pp. 273, 280: *dėlei, link(ui), vietoj(e)* occur more often after the genitive. Table 72 restricts the long form *vietoje* to that position; the prose on p. 273 also records *vietoje jo*.
 - p. 274 fn 83: some prepositions take the dative in dialects and folklore. For fixed expressions with *po* + dat, see pp. 570–571.
-- p. 275 fn 84: *viduj, vidur, abigaliai* not in BK / very rare.
+- p. 275 fn 84: *viduj, vidur, abigaliai* no longer used or very rare in the standard language, especially in official styles.
 - p. 279: *linkui* rare in official language.
 - p. 279: *pirm, pirmiau* more typical of informal sphere (found in writing and fiction).
-- p. 280: *pusiau* (time) not for official styles.
+- p. 280: *pusiau* (time) not typical of official styles.
 - p. 280: *šalia* more widespread than *greta*, especially in free styles.
-- p. 281: *viršuj* (as preposition) rare; *viršum* fiction and dialects.
-- p. 282: *aplink* in a third (approximate / "about") meaning only a secondary norm variant in free styles.
+- p. 281: *viršuj* (as preposition) rare; *viršum* usually fiction and dialects.
+- p. 282: *aplink* "in meaning 3" is only a secondary norm variant in free styles. The book does not say which meaning that is; its table on pp. 549–550 numbers only 1.1–1.3.
 - p. 283: *palei* more typical of free styles.
-- p. 287: arčiau/aukščiau/žemiau as prepositions only with place meaning.
-- The book does NOT list calqued or overused prepositions (no ✗ examples); that is in the syntax part.
+- p. 287: the accepted prepositions *arčiau, aukščiau, žemiau* have only a place meaning (J. Šukys).
+- These morphology pages (272–287) list no calqued or overused prepositions (no ✗ examples). For the numbered meanings see `preposition-usage-1.md` and `preposition-usage-2.md`.

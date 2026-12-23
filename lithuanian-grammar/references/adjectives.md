@@ -12,16 +12,16 @@ Contents: 1 Types · 2 Gender · 3 Number/case/declension tables · 4 Stem mixin
 ## 2. Gender (giminė) (p. 190–192)
 - Forms: m *geras*, f *gera*, neuter (bevardė giminė) *gera* / *-u* type: *geras, gera, -a; puikus, -i, -u*. Neuter of -as/-ias adjectives is *-a* (same as f nom sg); of -us adjectives *-u*: *stiprus, stipri, stipru*; *šlapias, šlapia, šlapia*.
 - Neuter exists only for qualitative adjectives, singular only (no plural, no case change); used mostly in nom/acc function.
-- A neuter predicate can express an impersonal state or a general assessment of something named in the sentence: *Mums čia gera. Tai puiku. Visa tai įdomu. Medus – skanu. Megztos suknelės – gražu.* *Neapsakomai gera nuo tos gyvasties.*
+- A neuter predicate can express an impersonal state or a general assessment of something named in the sentence: *Mums čia gera. Tai puiku. Visa tai įdomu. Medus – skanu. Megztos suknelės – gražu.*
 - Neuter = generalised quality, usually predicate; m/f forms = quality of a particular noun, usually attributive: *šį įdomų žmogų*; *ta įdomi moteris*.
-- Neuter is rarer than m/f. The book also gives the independent neuter pronoun phrase *visa kita* in *Visa kita aptarsime per kitą paskaitą* (p. 191 n. 57).
+- Neuter is rarer than m/f. It is used when the sentence has no noun: *Visa kita aptarsime per kitą paskaitą. Neapsakomai gera nuo tos gyvasties.* (p. 191 n. 57).
 - Plural: m *puikūs studentai*, f *geros studentės*.
 - Vocative = nominative for most: *Paskubėk, miela dukrele!* Exception: m -is/-ys and f -ė types: *mažuti sūneli; gintarine ledi!*
 
 ## 3. Declension (linksniavimas) (p. 192–195)
 Book treats three declensions: I = m -as/-ias/-is/-ys types (tables 20); II = m -us (table 21); III = f -a/-ia/-i/-ė types (table 22). Comparatives (*didesnis, geresnė*) and superlatives decline as the same stems.
 
-Adjectives decline as pronouns (*tam geram vyrui*) but some endings are noun-like (*tuo geru vyru*). Differences from nouns: m dat sg *-am* (*geram*), loc sg *-ame* (*gerame*), dat pl *-iems* (*geriems*), nom pl *-i* (*geri*).
+Adjectives decline as pronouns (*tam geram vyrui*) but some endings are noun-like (*tuo geru vyru*). Differences from nouns: m dat sg *-am* (*geram*), loc sg *-ame* (*gerame*), dat pl *-iems* (*geriems*), nom pl *-i* (*geri*) [+].
 Feminine adjectives decline as the corresponding f nouns (book p. 195).
 
 ### Table 20. I declension, masculine (V. K. N. G. Įn. Vt. Š.) (p. 193, checked against image)
@@ -47,7 +47,7 @@ Plural:
 | loc | geruose / naujuose | šlapiuose | geriausiuose | dideliuose | didesniuose | *dešiniuose |
 | voc | geri / nauji | šlapi | geriausi | dideli | didesni | *dešiniai |
 
-(`*` = especially rare form, as marked by the book; *dešinys* is a noun-like -ys adjective.)
+(`*` = especially rare form, as marked by the book. The book prints *šlapiuose* a second time in the loc pl cell of *didesnis*, an apparent misprint for *didesniuose* [+].)
 
 ### Table 21. II declension, masculine -us (*stiprus*) (p. 193)
 | | sg | pl |
@@ -89,8 +89,8 @@ Plural:
 
 ## 4. Stem mixing (kamienų mišimas) (p. 200)
 Some adjectives waver between the *-as/-ias* type and the *-us* type. The book's rulings:
-- *šviežias, tyras*: standard language has only m *šviežias, tyras* and f *šviežia, -ios; tyra, -os* (*Tyras šaltinio vanduo. Nusipirkau šviežios duonos. Tyra širdis.*). ✗ m sg *šviežus*, ✗ f nom sg *švieži* (u-type forms) → ✓ *šviežias, šviežia*. (Plural m *švieži* is the regular plural of *šviežias*: *Kepiniai išliks švieži ilgiau.*)
-- *blaivas, -o; smailas, -o* (a-stem m): free styles only. Official standard: prefer u-stem ✓ *blaivus, smailus; smailusis* (*Vairuotojas buvo blaivus.*). F: official ✓ *blaivi, -ios; smaili, -ios; smailioji, -iosios*; free styles also *blaiva, -os; smaila, -os*.
+- *šviežias, tyras*: standard language has only m *šviežias, tyras* and f *šviežia, -ios; tyra, -os* (*Tyras šaltinio vanduo. Nusipirkau šviežios duonos. Tyra širdis.*). ✗ m sg *šviežus* (taken from the u-stem), ✗ f nom sg *švieži* ((i)/io-type nominative) → ✓ *šviežias, šviežia*. (Plural m *švieži* is the regular plural of *šviežias*: *Kepiniai išliks švieži ilgiau.*)
+- *blaivas, -o; smailas, -o* (a-stem m) may be used in free styles. In the official standard language the u-stem is preferred: *blaivus, smailus; smailusis* (*Vairuotojas buvo blaivus.*). F: official language prefers *blaivi, -ios; smaili, -ios; smailioji, -iosios*; free styles may also use *blaiva, -os; smaila, -os*.
 
 ## 5. Degrees (laipsnis) (p. 195–197)
 Positive (nelyginamasis) → comparative (aukštesnysis) → superlative (aukščiausiasis).
@@ -102,10 +102,10 @@ Positive (nelyginamasis) → comparative (aukštesnysis) → superlative (aukš�
 | neuter superl | neuter stem + *-iausia* | *geriausia, šlapiausia, stipriausia* |
 - Use: *Gal jis geresnis mokinys už mane?* (comp + *už* + acc); *Ji buvo geriausia mūrininkė.* *Šis kompiuteris pigesnis. Gražiausia lietuviška pasaka.*
 - Periphrastic superlatives: *pats geriausias, pati geriausia*; *visų gražiausias, -ia*; neuter *visų geriausia*.
-- Peripheral (not counted as regular degrees; irregular, rare): diminutive comparative *gerėlesnis, -ė* (from comp + *-ėl-*, or positive + *-ėlesn-*), neuter *gerėliau*; intensified superlative = *pats* / *visų* + superlative (above).
+- Peripheral (not counted as regular degrees; irregular, rare): *aukštėlesnysis* degree *gerėlesnis, -ė* = a somewhat smaller amount than the comparative (from comp + *-ėl-*, or positive + *-ėlesn-*), neuter *gerėliau*; intensified superlative = *pats* / *visų* + superlative (above).
 - Comparatives/superlatives decline like table 20–22 (*didesnis, geresnė*).
 - Not graded: derivatives with *-okas* (*didokas*), *apy-/po-* (*apysunkis; posunkis*), diminutives (*mažiukas, -ė*); state/position adjectives (*basas, mieguistas, nėščia*); animal-colour adjectives (*žalas, širmas, bėras*). Only qualitative adjectives have degrees.
-- Official standard: use ungraded *elementarus, optimalus, minimalus, maksimalus*; graded *elementaresnis, optimalesnis* acceptable in free styles.
+- Official standard: use ungraded *elementarus, optimalus, minimalus, maksimalus*; graded *elementaresnis, optimalesnis* may be used in free styles (p. 197 prints *elemantaresnis*, an apparent misprint).
 - Analytic *labiau* + adj (spoken/publicistic): ✗ *Gyvenimas tampa vis labiau modernus* → ✓ *Gyvenimas tampa modernesnis* (book: "vengtina"; recommend the one-word form). Non-derived adjectives have only one-word forms in standard language.
 
 ## 6. Definite forms (apibrėžtumas; įvardžiuotinės formos) (p. 197–200)
@@ -145,12 +145,12 @@ Examples *gerasis, naujasis, šlapiasis, didysis, stiprusis*:
 | loc | gerojoje, naujojoje, šlapiojoje, didžiojoje, stipriojoje | gerosiose, naujosiose, šlapiosiose, didžiosiose, stipriosiose |
 | voc | = nom | = nom |
 - Gen pl m and f are identical: *gerųjų, naujųjų, šlapiųjų, didžiųjų, stipriųjų*.
-- Pattern: definite = plain form + *-j-*/-*s-* element: m sg nom *-asis/-ysis/-usis*, f nom *-oji*; pl nom m *-ieji*, f *-osios*.
+- Pattern: definite = plain form + *-j-*/-*s-* element: m sg nom *-asis/-ysis/-usis*, f nom *-oji*; pl nom m *-ieji*, f *-osios* [+].
 
 ## Norm notes
 - p. 197: *labiau* + positive instead of comparative: "vengtina" in standard language; use *modernesnis*.
 - p. 197: ungraded *elementarus, optimalus, minimalus, maksimalus* recommended in official language; graded forms in free styles.
-- p. 200: *blaivas, smailas; blaiva, smaila* (a-stem) only in free styles; official: *blaivus, smailus, blaivi, smaili, smailioji*.
+- p. 200: *blaivas, smailas; blaiva, smaila* (a-stem) may be used in free styles; official language prefers *blaivus, smailus, blaivi, smaili, smailioji*.
 - p. 200: standard has only *šviežias, tyras* (m) and *šviežia, tyra* (f); ✗ m sg *šviežus*, f nom sg *švieži*.
 - p. 195: *aukštėlesnysis, visų aukščiausiasis* are peripheral, irregular, rarer.
 - p. 191–192: neuter is rarer than m/f; no plural.

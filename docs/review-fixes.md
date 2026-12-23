@@ -1,6 +1,6 @@
 # Corrections from the grammar review
 
-The first review of *Praktinė bendrinės lietuvių kalbos gramatika* (2024) covered 166 findings. IDs follow the original review order. Page numbers refer to the printed book, with the cover at page 0. The follow-up review is recorded below.
+The first review of *Praktinė bendrinės lietuvių kalbos gramatika* (2024) covered 166 findings. IDs follow the original review order. Page numbers refer to the printed book, with the cover at page 0. The follow-up review and the fidelity review are recorded below.
 
 ## Installer and source tools
 
@@ -326,3 +326,97 @@ The book illustrates the bare instrumental for a means on p. 537 and gives *su p
 All 61 offline regression tests passed. The five rebuilt extracts span 758 physical pages each and match their manifest. Both checkers ran on all 24 references. Every reference had zero stress marks. The phrase checker reported 1,161 excerpts without a contiguous match, including shortened quotations and groups of morphemes. It separately reported 142 occurrences of the 131 distinct excerpts checked against page images.
 
 With pi 1.6.0 and Codex 0.172.0, a Codex-only copy appeared solely in Codex. Installing all three copies gave pi one skill with zero collision warnings. A pi-only uninstall then removed the skill from pi while Codex still loaded its copy.
+
+## Fidelity review
+
+This review compared the core skill and all 24 references with the printed pages. The standard: each rule, its strength, its example and its page must match the book. The review recorded 343 findings, 11 of them high severity. The tables below list the corrections by file.
+
+Three kinds of change run through all the files:
+
+- Quotations have the book’s words and word order again. `...` marks an omission.
+- Rules have the book’s own strength, such as “usually”, “often”, “sometimes” or “may be used”.
+- Statements and examples that the book does not print are marked `[+]` or replaced by printed ones.
+
+### High-severity findings
+
+| File | Printed pages | Fix |
+|---|---|---|
+| [Noun forms](../lithuanian-grammar/references/nouns.md) | 164–165 | Separated a person of unknown sex, for whom both forms can be given, from a post named in the generic sense, which takes the masculine. |
+| [Case usage](../lithuanian-grammar/references/case-usage.md) | 176 | Added the rule for the illative. It can serve vividness or precision in public communication and occurs in fixed phrases. Official documents use *į* plus accusative in free combinations (*į universitetą*). |
+| [Prepositions from anot to paskui](../lithuanian-grammar/references/preposition-usage-1.md) | 558 | Restored *iš keliasdešimt savanorių*. |
+| [Prepositions from per to virš](../lithuanian-grammar/references/preposition-usage-2.md) | 568, 572 | Restored *nė per aguonos grūdelį* and *po keliasdešimt centimetrų*. |
+| [Sentence parts](../lithuanian-grammar/references/sentence-parts.md) | 746 | Added the book’s rule for the dash that marks an omitted copula. The file had said that the book gives no such rule. |
+| [Address, parentheticals and lists](../lithuanian-grammar/references/address-parentheticals-lists.md) | 666 | Restored *proteguojame*. |
+| [Direct speech, quotations and text](../lithuanian-grammar/references/direct-speech-and-text.md) | 731 | Limited the rule of no punctuation to parts joined by a connective conjunction. |
+| [Word order](../lithuanian-grammar/references/word-order.md) | 743, 747 | Restored *neseniai atsikėlusį kaimyną* and *Be kepurės, lengvu švarku*. |
+| [Adjective and adverb formation](../lithuanian-grammar/references/word-formation-adjectives-adverbs.md) | 354 | Replaced a supposed pattern of linking vowels with the book’s statement that this is a tendency, not a rule. |
+
+### Other corrections
+
+| File | Printed pages | Fix |
+|---|---|---|
+| [Core skill](../lithuanian-grammar/SKILL.md) | 175–182, 546, 643 | Replaced invented greetings and names with printed vocatives, such as *Pone Petrauskai* and *Mielas drauge*. |
+| [Core skill](../lithuanian-grammar/SKILL.md) | 202–210, 501, 520–524, 532, 587, 685 | Replaced the invented numeral examples. Gave *pusantro* and decimal fractions separate rows, worded as in the numeral reference. |
+| [Core skill](../lithuanian-grammar/SKILL.md) | 234 | Limited the passive in place of a reflexive verb to an action that cannot happen by itself and that only others can perform. |
+| [Core skill](../lithuanian-grammar/SKILL.md) | 511 | Listed *tai, visa, visa tai, viskas* as the subjects that take a neuter predicate. The book does not list *kas*. |
+| [Core skill](../lithuanian-grammar/SKILL.md) | 526–527, 536 | Added the peripheral accusative beside the genitive when an infinitive depends on a negated auxiliary verb. |
+| [Core skill](../lithuanian-grammar/SKILL.md) | 649–650, 736 | Stated that commas around modal words are optional and that a sentence of existence typically puts the verb first. |
+| [Noun forms](../lithuanian-grammar/references/nouns.md) | 163, 166, 168, 171, 179 | Made paired nouns agree with the noun they refer to. Described where dual relics occur and when inanimate nouns take a vocative. Restored the accusative *nedidelę ateljė*. |
+| [Noun forms](../lithuanian-grammar/references/nouns.md) | 183–188 | Described the mixed nouns in *-is*, the recommended older genitive and instrumental forms, and the difference between the genders in the dative singular. |
+| [Adjectives](../lithuanian-grammar/references/adjectives.md) | 191 n. 57, 195, 200 | Stated when the neuter is used. Allowed *blaivas* and *smailas* in free styles, with the u-stem forms preferred in official language. Named the *aukštėlesnysis* degree. |
+| [Numerals](../lithuanian-grammar/references/numerals.md) | 173, 203–209, 216, 501, 523, 556 | Separated the book’s agreement rule for 1–9 from the supplied rule for compounds. Limited plural numerals to countable units and added the pronoun forms *keleri* and *abeji*. |
+| [Pronouns](../lithuanian-grammar/references/pronouns.md) | 211–219, 511, 671, 692 | Completed the list of indefinite pronouns. Corrected the notes on *tamsta*, *pats* and *manas*. Replaced the relative-clause examples with printed ones. |
+| [Verb forms](../lithuanian-grammar/references/verbs.md) | 224, 232–239, 244, 247, 250, 506 | Added the condition for avoiding a reflexive verb and the reported mood that some studies describe. Corrected the notes on *lai*, *tebūnie*, *būtumėt* and *dirbsimas*. |
+| [Participles](../lithuanian-grammar/references/participles.md) | 156, 224, 250–254, 267, 531, 705 | Added the case of the subject of a *padalyvis*. Limited the *-ius-* suffix to the *sakyti* type. Described shortened endings as a tendency of speech. |
+| [Stems and affixes](../lithuanian-grammar/references/stems-and-affixes.md) | 128–129, 135–138, 141, 148 n. 38, 150–152, 157–158 | Corrected the labels for metathesis, suppletion and the present-tense markers. Replaced the examples of adjectives in *-tin-* with printed ones. |
+| [Spelling](../lithuanian-grammar/references/spelling.md) | 43, 66, 83–87, 135, 177 | Added the consonant changes that are written. Corrected the notes on nasal letters, contracted forms and shortened locatives. |
+| [Case usage](../lithuanian-grammar/references/case-usage.md) | 518, 522–546, 589 | Restored the quotations. Placed each cross-reference with the example or meaning it belongs to. Stated what the book counts as peripheral. |
+| [Preposition forms and cases](../lithuanian-grammar/references/prepositions.md) | 272, 275 n. 84, 276, 280–287, 549, 552, 568 | Corrected the conditions for *dėka*, *pusiau*, *viršum*, *arčiau* and quantity phrases with *apie* and *per*. Stated where *viduj, vidur, abigaliai* still occur. |
+| [Prepositions from anot to paskui](../lithuanian-grammar/references/preposition-usage-1.md), [from per to virš](../lithuanian-grammar/references/preposition-usage-2.md) | 548–590 | Restored the quotations, headings and cross-references. Removed advice to consult usage notes that the table does not have. |
+| [Special cases of government](../lithuanian-grammar/references/government-special.md) | 535, 594–606 | Corrected *apie* before a number, verbs of wearing, reciprocal pairs after *prašyti*, the government of international words, and adjunction (*noras tobulėti*). |
+| [Agreement](../lithuanian-grammar/references/agreement.md) | 503–519 | Corrected the strength of agreement with the nearest noun, with quantity words and with polite *jūs*. Separated what the book calls systemic from what it leaves open for the instrumental. |
+| [Sentence types](../lithuanian-grammar/references/sentence-types.md) | 611–614, 618–626, 630–637 | Corrected the accounts of incomplete commands, impersonal and nominative sentences, and comparative, attributive and added clauses with *kuris*. |
+| [Sentence parts](../lithuanian-grammar/references/sentence-parts.md) | 670, 677–697, 747 | Corrected the accounts of the objective infinitive, participle predicates, appositions after the noun, concessive *kad ir* and *nors ir*, and detached phrases of reason or condition. |
+| [Address, parentheticals and lists](../lithuanian-grammar/references/address-parentheticals-lists.md) | 643–661 | Separated inserted remarks (*įspraudai*) from other parentheticals. Tied the punctuation of explanatory parts to the type of introducing word. Restored the optional commas as printed. |
+| [Direct speech, quotations and text](../lithuanian-grammar/references/direct-speech-and-text.md) | 702–718, 726–731, 748 | Corrected the accounts of a separate author sentence, quotations without an introductory verb, and the two layouts for a phrase that can be a parenthetical. |
+| [Word order](../lithuanian-grammar/references/word-order.md) | 733–748 | Marked which positions are only partly fixed. Corrected the accounts of adverbials, appositions, moved explanatory parts and dashes. |
+| [Adverbs, particles and conjunctions](../lithuanian-grammar/references/adverbs-particles-conjunctions.md) | 289–303 | Completed the conjunction pairs. Corrected the notes on *gi*, *nei*, *vos ne vos*, fillers, swear words and onomatopoeic words. |
+| [Word formation](../lithuanian-grammar/references/word-formation-basics.md) | 338, 341–342, 349, 372–378 | Moved unlabelled variants out of the table of standard forms and marked forms cited from LKŽe. |
+| [Noun formation](../lithuanian-grammar/references/word-formation-nouns.md) | 385–388, 395–406, 416–426 | Corrected the status of *-iškis*, *-iena*, *-(i)ukas*, *-(i)uvienė* and *brolėnas*, and the notes on compounds and foreign first elements. |
+| [Adjective and adverb formation](../lithuanian-grammar/references/word-formation-adjectives-adverbs.md) | 428–438, 445–452 | Corrected the bases of *-ėtas*, *-iškas* and *-ingas*, the endings after prefixes, and the list of foreign prefixes. |
+| [Verb formation](../lithuanian-grammar/references/word-formation-verbs.md) | 151, 290, 457–480 | Stated the position of *-si-* after a prefix. Corrected the accounts of prefixes that mark only a limit and of verbs missing from the dictionaries. |
+
+### Misprints and contradictions in the book
+
+The references keep the book’s statement and add a short note where a printed form is an apparent misprint or two pages disagree.
+
+| Printed pages | In the book | Noted in |
+|---|---|---|
+| 66; 177, 188 | Word-final *-ns* is called impossible, yet *vandens* and *šuns* end in it. | [Spelling](../lithuanian-grammar/references/spelling.md) |
+| 151; 437–438 | A prefix is said to make words only within one part of speech, yet *bespalvis* comes from *spalva*. | [Stems and affixes](../lithuanian-grammar/references/stems-and-affixes.md) |
+| 183; 188 | The genders differ only in the dative singular, or in the genitive plural too. | [Noun forms](../lithuanian-grammar/references/nouns.md) |
+| 187 | *o kamieno* for the a-stem | [Noun forms](../lithuanian-grammar/references/nouns.md) |
+| 193, 197 | *šlapiuose* in the row of *didesnis*; *elemantaresnis* | [Adjectives](../lithuanian-grammar/references/adjectives.md) |
+| 209; 449 n. 367 | *milijonasis* is called very rare, then quite frequent. | [Adjective and adverb formation](../lithuanian-grammar/references/word-formation-adjectives-adverbs.md) |
+| 239 n. 73; 295 n. 96 | *lai* is called dialectal, then a secondary variant. | [Verb forms](../lithuanian-grammar/references/verbs.md) |
+| 243 | *kartinio* for *dažninio* | [Verb forms](../lithuanian-grammar/references/verbs.md) |
+| 282 | *aplink* “in meaning 3”, which is not defined | [Preposition forms and cases](../lithuanian-grammar/references/prepositions.md) |
+| 300 | the neuter adjective *Džiugu* among interjections | [Adverbs, particles and conjunctions](../lithuanian-grammar/references/adverbs-particles-conjunctions.md) |
+| 383, 402 n. 235, 404 | *ia kamieno* for nouns in *-tis*; *estas* among forms in *-is*; *dėdžiuvienė* under nouns in *-(i)us* | [Noun formation](../lithuanian-grammar/references/word-formation-nouns.md) |
+| 480 n. 449 | *nužmogėti* is defined from LKŽe, then said to be missing there. | [Verb formation](../lithuanian-grammar/references/word-formation-verbs.md) |
+| 503; 517 | Agreement with a personal pronoun is allowed, then limited to nouns. | [Agreement](../lithuanian-grammar/references/agreement.md) |
+| 511 | *Visai tai* for *Visa tai* | [Agreement](../lithuanian-grammar/references/agreement.md) |
+| 522, 525, 528 | cross-references to instrumental 15 and 16; *atsisakyto* for *atsisakyti* | [Case usage](../lithuanian-grammar/references/case-usage.md) |
+| 551 | the number 1.2 used twice under *dėka* | [Prepositions from anot to paskui](../lithuanian-grammar/references/preposition-usage-1.md) |
+| 595 | *skardžiai* for *skradžiai* | [Special cases of government](../lithuanian-grammar/references/government-special.md) |
+| 630 | *Darželio gėlės, kad gausiai žydėtų…* listed under cause | [Sentence types](../lithuanian-grammar/references/sentence-types.md) |
+| 656 | *priešingai negu / ne* for *negu / nei* | [Address, parentheticals and lists](../lithuanian-grammar/references/address-parentheticals-lists.md) |
+| 677 | All cardinal numerals are said to agree with their nouns. | [Sentence parts](../lithuanian-grammar/references/sentence-parts.md) |
+
+### Verification of the fidelity review
+
+All 61 tests passed. Both checkers ran on the core skill and all 24 references. Every reference had zero stress marks. Excerpts without a contiguous match in the book fell from 1,161 to 875 in the references and from 136 to 81 in the core skill. The rest are mostly lists of forms, endings and shortened quotations. Newly flagged sentences were looked up on their pages.
+
+A script compared each finding, altered quotation and invented example with the corrected files. The word-level diff was then read in full. Two forms, *šaukiantis* and *šaukianti*, lost their `[+]` because p. 252 prints them. The other earlier additions keep the mark.
+
+Low-severity findings had one reader. The long tables of case and preposition meanings (pp. 522–590) were compared with the extracted text, and only a few of their pages were viewed as images.

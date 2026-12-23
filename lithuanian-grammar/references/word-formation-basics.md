@@ -42,7 +42,7 @@ Derivation (vedyba, one base word + affixes) vs compounding (dūryba, two base w
 - Sg vs pl base: *žmogus* → *žmog-elis, žmog-iena, žmog-iškas, žmog-ėti, žmog-inti*; pl *žmonės* → *žmon-ija, žmon-iškas, žmon-inti*.
 - Degree forms are not usually bases, but exist: *vyresn-ėlis, vyresn-ybė, vyresn-umas, vyresn-iauti* (: vyresnis).
 - Sometimes the base is an oblique case with consonant change: *jauč-iukas* (: *jaučio*, not nom *jautis*); adverb *blizganč-iai* (: *blizgančio*, participle -ant- → -anč-).
-- Loanword nouns: derivatives often drop the foreign suffix -ij-/-ik-: *akc-ininkas* (: akcija), *avar-ingas* (: avarija), *revoliuc-ingas*, *fonet-iškas* (: fonetika), *akadem-inis* (: akademija), *techn-inis* (: technika).
+- Loanword nouns: sometimes a suffix derivative is formed from a shorter stem, without the foreign suffix -ij-/-ik-: *akc-ininkas* (: akcija), *avar-ingas* (: avarija), *revoliuc-ingas*, *fonet-iškas* (: fonetika), *akadem-inis* (: akademija), *techn-inis* (: technika).
 
 ### 2.2 Which verb stem (p. 338–341)
 Three stems: infinitive, present, simple past. Rule of thumb:
@@ -57,17 +57,17 @@ Three stems: infinitive, present, simple past. Rule of thumb:
   - present + past: *abejoj-imas*, *ėd-alas*, *raš-eiva*, *raš-muo*, *siuv-ykla*, *žarst-eklis*
   - infinitive + past: *vir-alas*, *kirp-ykla*, *lik-utis*; infinitive + present: *užpil-as*, *trin-alas*
 - Verb suffix is often DROPPED in derivatives (base = shorter, unsuffixed stem). Dropped: -inti (*aišk-alas*, *gam-yba*, *vaid-yba*, *paniek-a*, *kab-lys*), -(i)uoti (*mel-agis*, *dej-onė*), -(i)oti (*žvej-yba*, *saug-iklis*, *klaj-ūnas*), -yti (*liud-ininkas*, *kerš-tas*, *įskiep-is*), -enti (*kut-ulys*), -(i)auti (*kel-ionė*, *žiovulys*, *pataik-ūnas*), -ėti (*pel-ėsis*, *pagalb-a*, *sąsiaur-is*), -inėti (*krap-aila*, *čiup-eklis*).
-- Suffix KEPT in other derivatives: *gesin-imas*, *gesin-tuvas*, *valkioj-imasis*, *tauzij-imas*, *žiovav-imas*, *pagelbėj-imas*. (no rule predicts dropping vs keeping; follow the model word.)
-- Grammars and word-formation works cite the infinitive as base regardless of the actual stem.
+- Suffix KEPT in other derivatives: *gesin-imas*, *gesin-tuvas*, *valkioj-imasis*, *tauzij-imas*, *žiovav-imas*, *pagelbėj-imas*. (No rule predicts dropping vs keeping; follow the model word.[+])
+- Grammars and word-formation works usually cite the infinitive as base regardless of the actual stem (this book tries to show the actual form, p. 341 fn. 68).
 
 ## 3. Reflexive affix in derivatives (sangrąžos afiksas) (p. 341–342)
 - Often carries over: *apsiblaus-ėlis* (: apsiblausti), *elg-imasis* (: elgtis), *įsikūr-imas* (: įsikurti), *pasimat-ymas* (: pasimatyti).
-- Often dropped (derivative from a reflexive verb, no -si-): *elg-sena* (: elgtis), *įkur-tuvės* (: įsikurti), *atžvilg-is* (: atsižvelgti), *sąmok-slas* (: susimokyti), *ilg-esys* (: ilgėtis), *paraš-as* (: pasirašyti), *pagyr-ūnas* (: pasigirti), *pastang-os* (: pasistengti), *sužadė-tuvės* (: susižadėti).
-- No rule predicts which; follow the model word. Base can be ambiguous: *posūk-is* (: pa(si)sukti), *perver-smas*, *apav-as*, *atram-a*, *atloš-as*, *poslink-is*, *nuopeln-as*, *pašnek-ovas*, *suokalb-is*.
+- Sometimes dropped (derivative from a reflexive verb, no -si-): *elg-sena* (: elgtis), *įkur-tuvės* (: įsikurti), *atžvilg-is* (: atsižvelgti), *sąmok-slas* (: susimokyti), *ilg-esys* (: ilgėtis), *paraš-as* (: pasirašyti), *pagyr-ūnas* (: pasigirti), *pastang-os* (: pasistengti), *sužadė-tuvės* (: susižadėti).
+- No rule predicts which; follow the model word.[+] Base can be ambiguous: *posūk-is* (: pa(si)sukti), *perver-smas*, *apav-as*, *atram-a*, *atloš-as*, *poslink-is*, *nuopeln-as*, *pašnek-ovas*, *suokalb-is*.
 - In prefixed reflexive verbs -si- sits after the prefix (*per-si-valgyti*, *už-si-žiopsoti*), see 5.
 
 ## 4. Prefix variants in derivatives (priešdėlių pakitimai) (p. 342–344)
-Noun/adjective derivatives from prefixed verbs often use a different variant of the SAME prefix than the verb has (verb form in brackets):
+Suffix and ending derivatives are often made from prefixed verbs; sometimes the derivative then has a different variant of the SAME prefix than the verb (verb form in brackets):
 
 | Prefix family | Examples (derivative : base verb) |
 |---|---|
@@ -97,12 +97,12 @@ Noun/adjective derivatives from prefixed verbs often use a different variant of 
 - Adjectives with *apy-* and *po-* expressing "somewhat" take ending -is, -ė, NOT the base adjective's ending: *apy-aukštis, -ė* (: aukštas), *po-bjauris, -ė* (: bjaurus), *apy-baltis, apy-blogis, apy-brangis, apy-dailis, apy-didis, po-bukis, po-didis, po-geris, po-gilis, po-ilgis, po-kvailis, po-mažis, po-minkštis, po-piktis*. Variants keeping the base ending (*po-karštas, po-brangus*) occur in dialects (p. 333).
 
 ## 6. Sound changes in derivation (p. 349–355)
-Apply to all ways of derivation; frequent but not predictable from the base; copy an existing model.
+Apply to all ways of derivation; frequent, but not predictable from the base; copy an existing model.[+]
 ### 6.1 Root vowel alternation (šaknies balsių kaita) (p. 349–351)
 The vowel pairs run from base to derivative. Each word example gives the derivative first, with its base in parentheses.
 - i : y — *ryšulys, ryšys* (: rišti), *gymis* (: gimti), *skrydis* (: skristi), *gylė* (: gilus); y : i — *septintas* (: septyni)
 - i : ie — *lieptas* (: lipti), *sniegas* (: snigti); ie : i — *nemiga* (: nemiegoti)
-- i : ė / ė : i — *kėbė* (: kibti) / *surikti* (: rėkti)
+- i : ė / ė : i — *kėbė* (: kibti; only in LKŽe, not usual in the standard language) / *surikti* (: rėkti)
 - i : e / e : i — *nertėti* / *kilnoti* (: kelti), *girdyti* (: gerti), *virkdyti* (: verkti)
 - i : a — *darbas* (: dirbti), *ardyti* (: irti); a : i — *miltai* (: malti)
 - i : ai — *kaišioti* (: kišti), *laipioti* (: lipti)
@@ -110,7 +110,7 @@ The vowel pairs run from base to derivative. Each word example gives the derivat
 - y : ai — *klaida, klaidžioti, klaidinti* (: klysti); ie : ai — *pašaipa* (: pašiepti), *graibyti* (: griebti), *vaišinti* (: viešėti), *raida* (: riedėti)
 - ė : y — *rykauti* (: rėkti), *slypėti* (: slėpti); e : ė — *tėkmė* (: tekėti), *nuotėkis* (: nutekėti); ė : ai — *braižyti, braižas, apybraiža* (: brėžti)
 - ė : o — *sodinti, sostas* (: sėsti); ė : u — *sriuba* (: srėbti); ė : uo — *uodas* (: ėsti)
-- e : a (very common) — *saga, sagtis* (: segti), *našta* (: nešti), *vartai* (: verti), *varžtas* (: veržti), *pastaba* (: pastebėti), *pažanga* (: pažengti), *pašaras* (: pašerti), *talka* (: telkti), *trąša* (: tręšti), *lankas* (: lenkti), *naras* (: nerti), *vadas* (: vesti), *garbė* (: gerbti)
+- e : a — *saga, sagtis* (: segti), *našta* (: nešti), *vartai* (: verti), *varžtas* (: veržti), *pastaba* (: pastebėti), *pažanga* (: pažengti), *pašaras* (: pašerti), *talka* (: telkti), *trąša* (: tręšti), *lankas* (: lenkti), *naras* (: nerti), *vadas* (: vesti), *garbė* (: gerbti)
 - ei : ai — *pakaitalas* (: pakeisti), *laidas* (: leisti), *išlaidus* (: išleisti)
 - a : o — *grožis, grožybė* (: gražus), *įprotis* (: įprasti), *išmonė* (: išmanyti), *naktigonė* (: ganyti); o : a — *skabyti* (: skobti)
 - au : ū — *šūkis* (: šaukti), *pjūtis* (: pjauti), *spūstis* (: spaustis); au : u — *niekdžiugys* (: džiaugtis); u : au — *kiauras* (: kiurti)
@@ -144,7 +144,7 @@ The vowel pairs run from base to derivative. Each word example gives the derivat
 ## 8. Competing formations (darybiniai sinonimai ir variantai) (p. 371–379)
 Terms: synonyms = same root, DIFFERENT derivation types; variants = same type, differ only in an auxiliary feature (ending, linking vowel, prefix variant, root vowel). The standard language normally uses only some members of a series (those in DLKŽ/BLKŽ); others are only in LKŽe/dialects/old texts (periphery, "not typical of the standard language"). Where the book gives no judgement, none is implied.
 
-### 8.1 Standard variants and synonyms, with exceptions noted
+### 8.1 Variants and synonyms listed by the book (standard status only where the note says so)
 | Pair / series | Note |
 |---|---|
 | *rud-a-barzdis / rud-barzdis*; *rud-a-plaukis / rud-plaukis*; *juod-a-kasis / juod-kasis*; *stor-a-lūpis / stor-lūpis* | adjective+noun compounds with/without -a-: "both variants usual today and acceptable" (p. 373) |
@@ -154,15 +154,17 @@ Terms: synonyms = same root, DIFFERENT derivation types; variants = same type, d
 | *dotnuv-iškis / dotnuv-ietis*; *jonav-iškis / jonav-ietis*; *jurbark-iškis / jurbark-ietis*; *zaras-iškis / zaras-ietis*; *lazdij-ietis / lazdij-iškis*; *kupišk-ėnas / kupišk-ietis* | place-origin: mostly -ietis, -iškis; other suffixes (-okas, -onas, -inis, -ionis) only in LKŽe |
 | *seg-ė / sag-ė* (: segti) | root-vowel variants |
 | *agit-acija / agitav-imas*; *ador-acija / adorav-imas*; *rusifik-acija / rusifikav-imas* | native -imas vs foreign -(i)acija: synonyms, but meanings often differ (*administravimas / administracija*, *registravimas / registracija*); -imas often pure action in terminology, -acija more concrete |
-| *automobil-ininkas / automobil-istas*; *feljeton-ininkas / feljeton-istas*; *final-ininkas / final-istas*; *traktor-ininkas / traktor-istas*; *stipend-ininkas / stipend-iatas* | -ininkas vs foreign -istas/-iatas |
+| *automobil-ininkas / automobil-istas*; *feljeton-ininkas / feljeton-istas*; *final-ininkas / final-istas*; *traktor-ininkas / traktor-istas*; *stipend-ininkas / stipend-iatas* | -ininkas vs foreign -istas/-iatas; the entries *finalistas, traktoristas, stipendiatas* only refer (žr.) to *finalininkas, traktorininkas, stipendininkas* (p. 376) |
 | *latv-ybė / latv-izmas*; *slav-ybė / slav-izmas* | |
 | *aktyv-inti / aktyv-uoti*; *aktual-inti / aktual-izuoti*; *vitamin-inti / vitamin-izuoti*; *struktūr-inti / struktūr-izuoti* | -inti vs -uoti/-izuoti; BLKŽ lists only *struktūrinti*; *aktyvinti* and *aktyvuoti* also have other meanings where they are not synonyms; DLKT also has *aktyvizuoti* |
 | *iš-dailinti / nu-dailinti*; *ap-auksuoti / nu-auksuoti / pa-auksuoti*; *iš-austi / nu-austi*; *nu-nokti / su-nokti*; *nu-samdyti / pa-samdyti*; *nu-nykti / su-nykti* | verbs with different prefixes, same sense |
 | *seil-ėti / seil-ioti*; *šūk-auti / šūk-aloti*; *peš-ioti / peš-inėti*; *akl-ioti / akl-inėti*; *kvark-sėti / kvark-čioti* | verb suffix pairs |
 | *bėg-imas / bėg-smas*; *žiūrėj-imas / žiūr-a*; *juod-umas / juod-ybė / juod-is*; *ram-umas / ram-ybė / ram-uma*; *vard-inės / vard-uvės*; *velėn-ija / velėn-ynė*; *aklumas / aklybė* | abstract/other nouns: synonym series |
-| *erškėt-ingas / erškėč-iuotas*; *fakt-inis / fakt-iškas*; *purvinas / purv-uotas*; *apgaul-ingas / apgaul-us*; *vakar-inis / vakar-is* | adjective suffix pairs |
+| *erškėt-ingas / erškėč-iuotas*; *fakt-inis / fakt-iškas*; *purvinas / purv-uotas*; *apgaul-ingas / apgaul-us*; *vakar-inis / vakar-is* | adjective suffix pairs; the entry *purvuotas* only refers (žr.) to *purvinas* (p. 377) |
 | *apy-pigis / pig-okas*; *apy-kreivis / po-kreivis / kreiv-okas*; *apy-trumpis / trump-okas / po-trumpis / prie-trumpis*; *apy-kvailis / po-kvailis / prie-kvailis / kvail-okas* / *pus-kvailis* (LKŽe); *apy-žilis / žil-okas / žil-svas* / *pus-žilis* (LKŽe); *apy-piktis / po-piktis / pikt-okas* | "somewhat X" adjectives: prefix apy-/po- (+ending -is, -ė) vs suffix -okas |
 | *did-akis / didž-ia-akis* | |
+| *egl-i-šakė / egl-i-šaka / egl-i-šakis / egl-ė-šakė / egl-ė-šakis / egl-a-šakė / egl-a-šakis* | variants differing in linking vowel and/or ending; the book does not mark which is standard (p. 372) |
+| *apyvaras / apvaras / apivaras* (: apverti) | prefix variants cited from LKŽe; *apyvaras* is marked ethnographic, *apvaras* only refers to it (p. 372 fn. 140) |
 
 ### 8.2 One member standard, others not (periphery, LKŽe / dialect only)
 | Standard (DLKŽ/BLKŽ) | Not typical of standard language |
@@ -171,11 +173,9 @@ Terms: synonyms = same root, DIFFERENT derivation types; variants = same type, d
 | *užraistė* | *užu-raistis*, *užu-raistė* |
 | *užausis* | *užuausis, ažuausis, užausys* |
 | *palovė / palovis* (both in the text) | *palova* (not typical) |
-| -telėti verbs: *barkš-telėti*, *kepš-telėti* (DLKŽ/BLKŽ list only -telėti) | variants *-telti*, *-terėti*, *-terti* (but *lukterėti*, *žvilgterėti* are quite usual today) |
-| *po-aukštis, po-brangis, po-geris, po-jaunis* etc. (ending -is, -ė) | *pobrangus, pogeras, pojaunas, platokus, skalsokus, šviesokus, tankokus* (LKŽe only) |
+| verbs with the suffix *-telėti* (DLKŽ/BLKŽ list only this variant; the examples *barkš-telėti*, *kepš-telėti* are cited from LKŽe) | variants *-telti*, *-terėti*, *-terti* (but *lukterėti*, *žvilgterėti* are quite usual today) |
+| *po-aukštis, po-brangis, po-geris, po-jaunis* etc. (ending -is, -ė); suffix *-okas*: *ankstokas, šviesokas, tankokas* | *pobrangus, pogeras, pojaunas*; *platokus, skalsokus, šviesokus, tankokus* (LKŽe only) |
 | *pakrūmė*; *knygrišys* | *pa-krūmis*; *knyg-rišis* (LKŽe) |
-| *apyvaras* | *apvaras, apivaras* (LKŽe) |
-| *egl-i-šakė*-type series (7 variants) | the book gives them as variants differing in linking vowel and/or ending; it does not mark which is standard |
 | *apy-tamsis / apy-tamsa* (both in DLKŽ) | *apytamsė* (LKŽe) |
 
 ### 8.3 Non-standard (netaisyklingos darybos / nenorminiai variantai)

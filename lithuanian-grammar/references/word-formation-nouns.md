@@ -30,17 +30,17 @@ The book DESCRIBES productivity; it gives few prohibitions. Where it only descri
 ### Other suffixes (in order of productivity after -imas/-ymas; p. 383–385)
 | suffix | base / stem | examples |
 |---|---|---|
-| **-tis** (f, i-stem, gen. *-ties*, as in *užduoties*; see p. 182, Table 14) | infinitive stem; new coinages exist | *apsup-tis, baig-tis, išpažin-tis, netek-tis, užduo-tis*; new: *atpažintis, išvestis, įtrauktis* |
+| **-tis** (f, i-stem, gen. *-ties*, as in *užduoties*; see p. 182, Table 14; p. 383 prints "ia kamieno", an apparent slip) | infinitive stem; new coinages exist | *apsup-tis, baig-tis, išpažin-tis, netek-tis, užduo-tis*; new: *atpažintis, išvestis, įtrauktis* |
 | -esys | sound verbs in -ėti, present stem | *baršk-esys, čiulb-esys, skamb-esys, elg-esys* |
 | -ulys | physiological/mental states, non-suffixal stem | *čiaud-ulys, kos-ulys, sop-ulys, dus-ulys, žiov-ulys* |
 | **-yba (-ybos)** | specialised actions/fields; non-suffixal stem | *gav-yba, gyn-yba, dar-yba, stat-yba, tap-yba, vad-yba, drož-yba, daug-yba*; plural-only: *ved-ybos, varž-ybos, prat-ybos* |
 | -smas | ~half acoustic; infinitive | *ei-smas, šėl-smas, kauk-smas, trenk-smas, verk-smas* |
 | **-sena** | >30 words; manner/peculiarity of action, not the act; infinitive stem | *bū-sena, ei-sena, mąsty-sena, rašy-sena, gyven-sena, jau/s/ena* |
-| -tynės, -ynė(s), -onė | | *grumtynės, kautynės, varžytynės; kraustynės, skerdynės; abejonė, klajonė, svajonė, kel-ionė* (-onė on verbs in -oti) |
+| -tynės, -ynė(s), -onė | | *grumtynės, kautynės, varžytynės; kraustynės, skerdynės; abejonė, klajonė, svajonė, kel-ionė* (-onė on verbs in -oti, rarely in another suffix: *kel-ionė* : keliauti) |
 - **-sena** names a manner (*mąstysena* = way of thinking), -yba a specialised activity (*statyba* construction), -imas the plain act. -s- of -sena/-smas may merge with the root: *gau/s/mas, siau/s/mas*.
 ### Endings (galūnės) (p. 385–386)
 - **-a (-ia)** most productive ending-type; narrower/specific action or resulting state; very often from prefixed verbs, often non-suffixal stem: *apklaus-a, ištuok-a, užmarš-a, apsaug-a, nuojaut-a, atgaiv-a, krat-a, skald-a, samd-a, trauk-a*; -ia: *kanč-ia*.
-- **-is (-ys)**: short single act or state, mostly from prefixed verbs, root vowel change common: *įnirš-is, įtūž-is, poelg-is, sąkand-is, skryd-is, spyr-is*; stressed -ys only a few (weather): *atlyd-ys, atšol-ys*.
+- **-is (-ys)**: short single act or state, mostly from prefixed verbs, root vowel change common: *įnirš-is, įtūž-is, poelg-is, sąkand-is, skryd-is, spyr-is*; stressed -ys only a few (usually weather changes): *atlyd-ys, atšol-ys*.
 - Few others: *juok-as, main-ai, nerim-as, skund-as, atsak-as; sop-ė, pergal-ė, išmon-ė; styg-ius, gyr-ius*.
 
 ## 9.1.2 Agents and verbal-quality bearers (veikėjai) (p. 386–390)
@@ -52,7 +52,7 @@ Order of productivity (suffix gives -as m / -a f unless noted):
 | **-ikas, -ė** | often occasional/one-time action, can be profession, some pejorative; mostly primary verbs; past/any stem | *ėj-ikas, skriaud-ikas, apgav-ikas, išdav-ikas, bėg-ikas, plėš-ikas, vež-ikas*; some one-gender plant/animal names: *lip-ikas, siurb-ikė* |
 | -ėlis, -ė | bearers of a verbal quality, mostly pejorative; like active past participle | *apkiaut-ėlis, ištvirk-ėlis, išdyk-ėlis*; non-pejorative: *pražuv-ėlis, pabėg-ėlis, pasiryž-ėlis* |
 | -lys, -ė; -ūnas, -ė; -tinis, -ė | | *cyp-lys, spieg-lys; ėd-ūnas, lak-ūnas, perėj-ūnas; auklė-tinis, globo-tinis, įgalio-tinis, ugdy-tinis* |
-- **-tojas and -ėjas are both only for PERSONS** (both genders). Rare/other: *čiaušk-utis, plep-alas, iešk-ovas, žiūr-ovas, kal-inys, mok-inys, krapšt-ukas*.
+- **-tojas and -ėjas are both only for PERSONS** (both genders). Other suffixes: *čiaušk-utis, plep-alas, iešk-ovas, žiūr-ovas, kal-inys, mok-inys, krapšt-ukas*.
 - Same base with -ėjas and -ikas: either synonyms (*dengėjas = dengikas*, *kaupėjas = kaupikas*) or different meanings (*draudėjas* / *draudikas*, see KB).
 - Ending-derived (-a mostly pejorative): *niurzg-a, išstyp-a, neūžaug-a, pamaiv-a*; -is/-ys,-ė both genders: *liurb-is, žliumb-is, plep-ys, nereg-ys*; others *krapšt-as, saug-as, snudž-ius, žiedž-ius*.
 - ✗ norm: -tojas/-ėjas for non-persons, see 9.1.4.
@@ -66,13 +66,13 @@ Order of productivity (suffix gives -as m / -a f unless noted):
 - **-iklis** (smaller things, devices): *jung-iklis, perjung-iklis, rink-iklis, skait-iklis, var-iklis, minkšt-iklis*.
 - Others: -tas (*gaub-tas, grąž-tas*), -tukas (*myg-tukas, tep-tukas*), -alas (*papuoš-alas, užsuk-alas, apdang-alas*), -yklė (*prausyklė, maišyklė, taupyklė*), *kep-tuvė, sėd-ynė, dang-tis, žym-eklis, padė-klas, grėb-lys, vėduo-klė*.
 - Endings: **-as** is the biggest (*apav-as, čiaup-as, spaud-as, pakab-as*); -a (*įmov-a, sag-a, atitvar-a*), -is/-ys (*uždor-is, stabd-ys*), -ė (*dild-ė, seg-ė*).
-- **✗ -tojas / -ėjas for instruments, devices, substances** are not suitable per the grammars and are not recommended (neteiktini) for the standard language; use -tuvas/-iklis. Book notes such non-standard coinages keep appearing (only masculine forms; instruments, chemicals); direction of usage unclear. Standard has -tojas/-ėjas only for persons with both gender forms. Personified exception: *raketa nešėja* is more common than *nešančioji raketa*.
+- **✗ -tojas / -ėjas for instruments, devices, substances** are not suitable per the grammars and are not recommended (neteiktini) for the standard language; use an instrument suffix such as -tuvas/-iklis.[+] Book notes such non-standard coinages keep appearing (only masculine forms; instruments, chemicals); direction of usage unclear. Standard has -tojas/-ėjas only for persons with both gender forms. Personified exception: *raketa nešėja* is now used much more often than the term *nešančioji raketa* (p. 388 fn. 181).
 
 ## 9.1.5 Diminutives (deminutyvai) (p. 394–395)
 - Suffixes only (never endings). Meaning: small, endearing, sometimes augmentative/pejorative or a specialised sense; can be made from almost any noun. Standard language uses 16 suffixes.
 - **-elis, -ė vs -ėlis, -ė (most productive)**: **-elis, -ė only from DISYLLABIC nouns**; **-ėlis, -ė from nouns of 3+ syllables**:
   *lap-elis* (lapas), *nam-elis*, *vaik-elis*, *pirk-elė* (pirkia); *angel-ėlis* (angelas), *rūpest-ėlis*, *šilum-ėlė*.
-- Others (examples only; book gives no syllable/gender rule for them): -(i)ukas/-ė (*garlaiv-iukas, akmen-ukas, kailin-(i)ukai*); -utis/-utė (*karv-utė, žin-utė*); -aitis/-aitė (*ąžuol-aitis, obel-aitė*); -ytis/-ytė (*brol-ytis, duon-ytė*); -ulis/-ulė (*dėd-ulė, ses-ulė*); -užis/-užė (*draug-užis, saul-užė*); -iūkštis (*vaik-iūkštis, vilk-iūkštis*); -okšnis (*ežer-okšnis*); -šė (*merg-šė*); -ušis (*tėt-ušis*); -ėzas (*vaik-ėzas*); -ikė (*kepur-ikė*); -iokas (*bern-iokas, merg-iotė*).
+- Others (examples only; book gives no syllable/gender rule for them): -(i)ukas/-ė (*garlaiv-iukas, akmen-ukas, kailin-(i)ukai*); -utis/-utė (*karv-utė, žin-utė*); -aitis/-aitė (*ąžuol-aitis, obel-aitė*); -ytis/-ytė (*brol-ytis, duon-ytė*); -ulis/-ulė (*dėd-ulė, ses-ulė*); -užis/-užė (*draug-užis, saul-užė*); -iūkštis (*vaik-iūkštis, vilk-iūkštis*); -okšnis (*ežer-okšnis*); -šė (*merg-šė*); -ušis (*tėt-ušis*); -ėzas (*vaik-ėzas*); -ikė (*kepur-ikė*); -iokas (*bern-iokas*); -iotė (*merg-iotė*).
 - Before -(i)ukas the consonant is mostly soft (*ančiukas, angeliukas, berniukas, balandžiukas*), more rarely hard (*akmenukas, dantukas*); both occur (*kailiniukai / kailinukai*).
 - Synonymous diminutives of one base exist: *eglė* → *eglaitė, eglelė, eglytė, eglutė, eglužė*.
 - **Stacking** is normal (two suffixes): *vaikutėlis, bernužėlis, sūnaitėlis, Dievuliukas, lašelytis, tėvulytis, senulytė*.
@@ -80,7 +80,7 @@ Order of productivity (suffix gives -as m / -a f unless noted):
 - Diminutives are potential derivatives: made on demand. Rarely listed in dictionaries.
 
 ## 9.1.6 Quality names (ypatybių pavadinimai) (p. 395–397)
-- **-umas** (by far the most productive): from ALL qualitative adjectives and participles: *graž-umas, juod-umas, pikt-umas, matom-umas, priklausom-umas, suprantam-umas, pirm-umas*; from other words rare (*daug-umas, virš-umas*). Many neologisms (*akimirksniškumas, daugiakultūriškumas*).
+- **-umas** (by far the most productive): from ALL qualitative adjectives and participles: *graž-umas, juod-umas, pikt-umas, matom-umas, priklausom-umas, suprantam-umas*; from other words rare (*daug-umas, virš-umas, pirm-umas*). Many neologisms (*akimirksniškumas, daugiakultūriškumas*).
 - **-ybė** (less): mostly adjectives, a vivid/strongly manifested quality; some from nouns/participles/other: *aišk-ybė, aukšt-ybė, nauj-ybė, nepriklausom-ybė, kok-ybė, daug-ybė, dvej-ybė*; from nouns *brol-ybė, šun-ybė*.
 - **-ystė** (most productive for NOUN bases; from adjectives very few): *bičiul-ystė, vag-ystė, vaik-ystė, kiaul-ystė, žemdirb-ystė*; adjectives: *jaun-ystė, kvail-ystė*.
 - Rarer: -enybė (*brang-enybė, gars-enybė*), -uma (*ram-uma, ankšt-uma*), -ovė (*dor-ovė, verg-ovė*), -ulys (*god-ulys*), -atvė (*sen-atvė*), -atis (*piln-atis*), -yba (*laiv-yba*), -astis (*sav-astis*), -ata (*lengv-ata, sveik-ata*), -(i)ava (*pain-iava*), -umė (*maž-umė*), -ra (*saus-ra*).
@@ -91,7 +91,7 @@ Order of productivity (suffix gives -as m / -a f unless noted):
 - **-ininkas, -ė** (most productive; from nouns, fewer adjectives/numerals/pronouns): *smurt-ininkas, talk-ininkas, atostog-ininkas, priz-ininkas, džiov-ininkas, virš-ininkas*; adj.: *blaiv-ininkas, pėst-ininkas, rait-ininkas*; num.: *pirm-ininkas, antr-ininkas*; *sav-ininkas*. From foreign nouns in -ija the -ij- is dropped: *akc-ininkas* (akcija), *kolekc-ininkas, polic-ininkas, selekc-ininkas, stipend-ininkas*. New: *antenininkas, kartelininkas*.
 - **-inė** (about as many; mostly from nouns; objects named by material/place/part): *aus-inė, krūm-inė, nos-inė, piršt-inė, skard-inė, dešimt-inė, šimt-inė*.
 - -inis/-inys (fewer): *milt-iniai, vat-inis, kamp-inis, kail-iniai, sult-inys; atbul-inis*.
-- Others (one line): -uolis (*gražuolis, darbštuolis*), -ainis (*sviestainis*), -ienė (*kopūstienė, vakarienė*), -ūnas (*baisūnas, plėšrūnas*), -utis (*margutis*), -ulis (*riebulis, storulis*), -očius (*gudročius, barzdočius*), -ukas (*apatinukas, kavinukas*), -iena (*naujiena*), -šis (*plikšis*), -onis (*ligonis*), -ymas, -mena, -ėsis.
+- Others (one line): -uolis (*gražuolis, darbštuolis*), -ainis (*sviestainis*), -ienė (*kopūstienė, vakarienė*), -ūnas (*baisūnas, plėšrūnas*), -utis (*margutis*), -ulis (*riebulis, storulis*), -očius (*gudročius, barzdočius*), -ukas (*apatinukas, kavinukas*), -iena (*naujiena*), -ovė (*daržovė*, p. 399), -šis (*plikšis*), -onis (*ligonis*), -ymas, -mena, -ėsis.
 - Endings: -is/-ys,-ė (*kuodis, kvail-ys, bail-ys, skyst-is*), -ius,-ė (*kupr-ius, kurč-ius*), -ė (*lėkštė, plikė*), -a (*žiopl-a*).
 - Synonyms: *agurk-ius – agurk-ininkas; paik-ius – paik-šis – paik-šas; piktuolis – piktėlė – piktūnas*.
 
@@ -105,27 +105,27 @@ Productivity order; no formal rule of choice is given, only lists:
 | suffix | base | examples |
 |---|---|---|
 | **-ietis, -ė** (standard, productive, keeps being formed) | towns, villages, countries, continents, regions; common place nouns | *kaun-ietis, šiaul-ietis, afganistan-ietis, amerik-ietis, čad-ietis, kaim-ietis, miest-ietis*; from multiword names: *kazlųrūdietis, bisaugvinėjietis, burkinafasietis, naujavilnietis, sieraleonietis, šrilankietis* |
-| **-iškis, -ė** | known all over Lithuania; Lithuanian place names (standard); a few common nouns | *alyt-iškis, biršton-iškis, kaun-iškis, klaipėd-iškis, plung-iškis; nam-iškis, kar-iškis* |
+| **-iškis, -ė** | known all over Lithuania; Lithuanian place names (these are mostly the ones recommended for the standard language, p. 401); a few common nouns | *alyt-iškis, biršton-iškis, kaun-iškis, klaipėd-iškis, plung-iškis; nam-iškis, kar-iškis* |
 | -ėnas, -ė; -inis, -ė | not many | *anykšt-ėnas, kupišk-ėnas, miestel-ėnas; tvereč-inis* |
 | -as, -ė (endings) | country names, nationalities; drop -ij- of the country | *etiop-as* (Etiopija), *brazil-as, boliv-as, kin-as, sir-as, slovėn-as* |
-| -is, -ė | few | *linkuv-is, šeduv-is, lietuv-is*; older: *latv-is* (Latvija), *est-as* (Estija), *suomis* (Suomija) |
-- **Country → -as/-is: drop the -ij- of the country name** (VLKK 2008 decision PN-6; applies to new -as formations and older -is ones). Also with -ietis: *indonez-ietis* (Indonezija), *jordan-ietis* (Jordanija).
+| -is, -ė | few | *linkuv-is, šeduv-is, lietuv-is*; older: *latv-is* (Latvija), *suomis* (Suomija); the book's note also lists *est-as* (Estija) here, although it ends in -as (p. 402 fn. 235) |
+- **Country → -as/-is: it is recommended to drop the -ij- of the country name** (VLKK 2008 decision PN-6; applies to new -as formations and older -is ones). -ietis nouns also often use the shorter stem without -ij- (p. 400): *indonez-ietis* (Indonezija), *jordan-ietis* (Jordanija).
 - Synonyms for one place: *dotnuv-is – dotnuv-iškis – dotnuv-ietis; kaln-ėnas – kaln-ietis – kaln-ius*.
 - -ietis also names members of a group/team/community: *ansambl-ietis, taut-ietis, šeimyn-ietis, žalgir-ietis*. Do not coin -ietis neologisms carelessly: the book says, when suitable alternatives exist, new -ietis formations should not be made without regard (*olimpietis* is VLKK-discussed).
 - **-(i)okas, -ė** for group membership: *grup-iokas, kambar-iokas, klas-iokas, kurs-iokas*: colloquial (šnekamoji), long established, allowed in free styles.
 - Rare/dialectal/not standard: *lazdij-okas, prien-iokas* (also slightly pejorative), *salak-onas, gir-inaitis*; but *aukšt-aitis, žem-aitis* are normal.
 ### Children by parents (p. 403)
-- **-aitis, -ė; -ėnas, -ė**: *dukr-aitė* (daughter's/son's daughter), *vaik-aitis, -ė*, *brol-ėnas* (brother's son), *seser-ėnas*. Synonyms for brother's son: *brolėnas – brolaitis – brolainis – brolikas*; only **brolėnas** is standard/in DLKŽ.
-- Children named from surnames with -(i)ukas, -ė (*Antanaič-iukė, Baltrašait-ukė, Barniškiukas*): free styles only, not in BLKŽ.
+- **-aitis, -ė; -ėnas, -ė**: *dukr-aitė* (daughter's/son's daughter), *vaik-aitis, -ė*, *brol-ėnas* (brother's son), *seser-ėnas*. Synonyms for brother's son: *brolėnas – brolaitis – brolainis – brolikas*; only **brolėnas** is usual in the standard language (DLKŽ, BLKŽ).
+- Children named from surnames with -(i)ukas, -ė (*Antanaič-iukė, Baltrašait-ukė, Barniškiukas*): characteristic of free styles; not in BLKŽ.
 ### Meat, hides, stalks, expressions (p. 403–405)
-- Meat **-iena**: *kiaul-iena, šern-iena, višt-iena*; material: *gryb-iena, uol-iena*; few adj/verb: *šalt-iena, šviež-iena, skerd-iena*. Coinages like *laikraštiena, pigiena, šlamštiena* are pejorative (cheap raw stuff), at the edge of the standard.
+- Meat **-iena**: *kiaul-iena, šern-iena, višt-iena*; material: *gryb-iena, uol-iena*; few adj/verb: *šalt-iena, šviež-iena, skerd-iena*. Coinages like *laikraštiena, pigiena, šlamštiena* are pejorative (cheap raw stuff) and lie outside the standard language (p. 403 fn. 239).
 - Hides/furs **-ena**: *arkl-ena, bebr-ena, eln-ena, verš-ena, zuik-ena*.
 - Plant stalks **-ienojas, -ojas (-ojys)**: *bulv-ienojas, rug-ienojas, uog-ienojas, pup-ojas, aviž-ojys*.
 - Words/expressions from a language/dialect **-ybė**: *angl-ybė, lenk-ybė, svetim-ybė, žemait-ybė*.
 
 ## 9.1.10 Female / male counterparts (pagal lyties skirtumą) (p. 404)
-- **Wives and female animals: -ienė from masculine nouns**: *baron-ienė, brol-ienė, direktor-ienė, karal-ienė, karinink-ienė, gandr-ienė, vilk-ienė*. Longer **-(i)uvienė** (after disyllabic nouns in -(i)us; for women with a usually negative trait) is mostly NOT standard: *dėdž-iuvienė, puodž-iuvienė, tupk-uvienė, sukč-iuvienė*.
-- **Female counterpart of a masculine noun: ending -ė** (only ending used): *bried-ė* (briedis), *kalakut-ė, koleg-ė* (kolega), *liūt-ė, vilk-ė*; new: *orakul-ė, viršil-ė* (viršila), *urėd-ė* (urėdas). Agent and profession nouns have paired forms. The feminine ends in *-a* in *-tojas/-toja* and *-ėjas/-ėja*, and in *-ė* in *-ikas/-ikė, -ininkas/-ininkė, -ietis/-ietė, -iškis/-iškė* (pp. 387–388).
+- **Wives and female animals: -ienė from masculine nouns**: *baron-ienė, brol-ienė, direktor-ienė, karal-ienė, karinink-ienė, gandr-ienė, vilk-ienė*. Longer **-(i)uvienė** (after disyllabic nouns in -(i)us; for wives, or for women with a certain, usually negative, trait) is mostly NOT standard: *dėdž-iuvienė, puodž-iuvienė, tupk-uvienė, sukč-iuvienė* (the book lists *dėdž-iuvienė* here although *dėdė* does not end in -(i)us).
+- **Female counterpart of a masculine noun: ending -ė** (only ending used): *bried-ė* (briedis), *kalakut-ė, koleg-ė* (kolega), *liūt-ė, vilk-ė*; new: *orakul-ė, viršil-ė* (viršila), *urėd-ė* (urėdas). Agent and profession nouns have paired forms. The feminine ends in *-a* in *-tojas/-toja* and *-ėjas/-ėja*, and in *-ė* in *-ikas/-ikė, -ininkas/-ininkė, -ietis/-ietė, -iškis/-iškė* (pp. 387–388, 397, 400–401).
 - Rare male from female: **-inas, -ėnas**: *av-inas* (avis), *bit-inas, kat-inas; tet-ėnas* (teta).
 
 ## 9.1.11 Collectives (kuopiniai) (p. 405)
@@ -139,13 +139,13 @@ Most productive in order: **-ynas, -ynė, -inė, -ykla, -uma**.
 | **-ynas** (most) | nouns (a few adj/verbs) | growing place, mass, abundance, place of beings | *ąžuol-ynas, dilgėl-ynas, knyg-ynas, šiukšl-ynas, vienuol-ynas; klamp-ynas, tank-ynas; aug-ynas, knibžd-ynas* |
 | -ynė | nouns, adj., verbs | | *akmen-ynė, usn-ynė; dyk-ynė, klaik-ynė; čiuož-ynė, land-ynė* |
 | **-inė** | nouns only | closed place/container/room for something | *cukr-inė, pelen-inė, pinig-inė, kortel-inė, vaist-inė, ligon-inė* |
-| **-ykla** | non-prefixed verbs | place of an action (room or open area) | *čiuož-ykla, kep-ykla, kirp-ykla, daž-ykla, mok-ykla, skait-ykla, valg-ykla, džiov-ykla* |
+| **-ykla** | usually non-prefixed verbs | place of an action (room or open area) | *čiuož-ykla, kep-ykla, kirp-ykla, daž-ykla, mok-ykla, skait-ykla, valg-ykla, džiov-ykla* |
 | -uma | adjectives | | *ankšt-uma, dyk-uma, klamp-uma, saus-uma, sekl-uma, žem-uma* |
 | -iena | usually cultivated plants | field where the crop grew | *bulv-iena, lin-iena*. Exception: *raž-iena* is a field where stubble remains after harvest (p. 407 n. 246). |
 | **-idė** | animals, birds | shelters | *avi-dė, bit-idė, karv-idė, kiaul-idė, višt-idė, mėšl-idė* |
 | **-tuvė** and others | verbs | | *dirb-tuvė, parduo-tuvė, slėp-tuvė; dė-klė; gim-tinė; sandė-lis; buv-einė; paplūd-imys; kal-vė* |
 - Endings: -a (*įland-a, prieglaud-a, prieplauk-a, perėj-a*), -os (*ėdžios*), -is (*guol-is, mig-is*), -ė (*gyl-ė, nuošal-ė, plyn-ė*), -as (*atabrad-as, nuotak-as, pervalk-as*).
-- **-ovė** can form nouns denoting places from adjectives: *ramovė, šventovė, tvirtovė* (p. 359). It also forms quality abstracts such as *dor-ovė, verg-ovė*. For *darž-ovė*, see 9.1.7.
+- **-ovė** can form nouns denoting places from adjectives: *ramovė, šventovė, tvirtovė* (p. 359). It also forms quality abstracts such as *dor-ovė, verg-ovė*. *Darž-ovė* is listed under 9.1.7 (p. 399).
 
 ## 9.1.13 Feasts and rites (p. 407–408)
 - Mostly plural. **-tuvės** (most): *pabaig-tuvės, sukak-tuvės, įkur-tuvės, sužadė-tuvės, ves-tuvės*. -inė(s): *geguž-inė, Petr-inės, Vėl-inės, Žolinė*. -ynos/-ynė/-tai: *pakas-ynos, gėr-ynė, sugrąž-tai*. Endings: *nuobaig-os, atlaid-ai, vaiš-ės*.
@@ -163,8 +163,8 @@ Most productive in order: **-ynas, -ynė, -inė, -ykla, -uma**.
 
 ## 9.3 Compounds (dūriniai) (p. 412–424)
 - Two bases. Most have ending **-is (rarely -ys)** and **-ė**. For beings, gender and ending follow the sex of the being (both gender forms or common gender). Compound ending usually differs from the second element's ending.
-- Linking vowel (jungiamasis balsis) or none: **-a- / -ia-** (most common; -ia- after soft stems), then -i-, -o-/-io-, -u-/-iu-, -ė-, -y-, -ū-/-iū-, -uo- (rare). Roughly half of noun+noun compounds have none. Variants exist: *rad-vietė / rad-a-vietė, basl-i-galis / basl-iu-galis*, *juod-a-rankis / juod-rankis, stor-a-pilvis / stor-pilvis*, *atgrub-nagis / atgrub-a-nagis, nutrūkt-galvis / nutrūkt-a-galvis*, *pien-vežis / pien-o-vežis*, *orpūtė / orapūtė*. Check each pair for meaning and standard usage (pp. 335–336, 373, 377).
-- Compounds are written as ONE word.
+- Linking vowel (jungiamasis balsis) or none: **-a- / -ia-** (most common; -ia- after soft stems), then -i-, -o-/-io-, -u-/-iu-, -ė-, -y-, -ū-/-iū-, -uo- (rare). Roughly half of noun+noun compounds have none. Variants exist: *rad-vietė / rad-a-vietė*, *basl-i-galis / basl-iu-galis* (*basliugalis* is not usual today, only in LKŽe, p. 416 fn. 274), *juod-a-rankis / juod-rankis, stor-a-pilvis / stor-pilvis*, *atgrub-nagis / atgrub-a-nagis, nutrūkt-galvis / nutrūkt-a-galvis*, *pien-vežis / pien-o-vežis*, *orpūtė / orapūtė*. Check each pair for meaning and standard usage (pp. 335–336, 373, 377).
+- Compounds are written as ONE word.[+]
 - The base's suffix often does not pass: *kiauš-ia-ląstė* (kiaušinėlis), *vainik-lapis*, *aplink-o-sauga*.
 ### 7 lentelė (checked against p. 413–414 image)
 | type | examples |
@@ -176,18 +176,18 @@ Most productive in order: **-ynas, -ynė, -inė, -ykla, -uma**.
 | adverb + noun | *daug-ia-kovė, gret-a-sienis* |
 | preposition + noun | *tarp-giris, tarp-u-šventė / tarp-u-šventis, virš-normis* |
 | pronoun + noun | *kit-a-tautis, sav-i-meilė* |
-| noun + verb | *benzin-vežis, kamin-krėtys, laik-rodis, med-kirtys, al-u-daris, angl-ia-kasys, kalbo-tyra, valdž-io-troška* |
+| noun + verb | *benzin-vežis, kamin-krėtys, laik-rodis, med-kirtys, al-u-daris, angl-ia-kasys, kalb-o-tyra, valdž-io-troška* |
 | adj + verb | *sen-buvis, aišk-ia-regys, jaun-a-vedys, pikt-a-darys* |
 | numeral + verb | *vien-sėdis, dv-i-kova* |
 | pronoun + verb | *sav-i-gyna, sav-i-žudis* |
 | adverb + verb | *čia-buvis, daug-nora* |
 ### 9.3.1 Second element a noun (~3/4 of all compounds)
 - First element: noun (largest), adjective (>1/5), numeral (<1/10), rarely verb/participle, adverb, preposition, pronoun.
-- Noun+noun (p. 417): mostly -is/-ė stems keeping the gender of the 2nd noun; first element says purpose, possession, place, likeness, material, time: *arbat-žolės, grėbl-ia-kotis, šil-baravykis, kard-žuvė, angl-ia-rūgštė, bažnyt-kaimis, nakti-piečiai*. Often built on *galas, pusė, vidus, vidurys, viršus*: *gal-u-sodė, pus-brolis, pus-kailiniai, vid-padis, vidur-naktis*. Copulative (few): *beždžion-žmogis, višt-gaidis*.
+- Noun+noun (p. 417): mostly -is/-ė stems keeping the gender of the 2nd noun; first element says purpose, possession, place, likeness, material, time: *arbat-žolės, grėbl-ia-kotis, šil-baravykis, kard-žuvė, angl-ia-rūgštė, bažnyt-kaimis, nakti-piečiai*. In some compounds the second element defines the first; that first element is often *galas, pusė, vidus, vidurys* or *viršus*: *gal-u-sodė, pus-brolis, pus-kailiniai, vid-padis, vidur-naktis*. Copulative (few): *beždžion-žmogis, višt-gaidis*.
   - No linking vowel: *bur-laivis, maist-pinigiai, gips-betonis, jūr-ligė, led-kalnis, ryt-metis / ryt-metys, šalt-krepšis, šun-daktaris*. With: *gandr-a-lizdis, varn-a-lizdis, veiksma-žodis, žied-a-dulkė, kel-ia-raištis, veržl-ia-raktis, dant-i-raštis, žand-i-kaulis, laik-o-tarpis, viet-o-vardis, peč-io-mentė, vid-u-giris, žem-ė-lapis, prek-y-stalis*.
   - Language-of-speaker compounds have both genders: *angl-a-kalbis, -ė, lietuv-ia-kalbis, -ė*.
 - Adjective+noun (p. 418): the first element always determines the second; frequently both genders: *bendr-a-nuomis, -ė, gudr-a-galvis, -ė*. >Half without link vowel (*dvilink-liežuvis, juod-žemis, menk-niekis, plik-ledis, raudon-ligė*), else mostly -a-/-ia- (*bendr-a-autoris, buk-a-galvis, nesveik-a-protis, sen-a-miestis, kair-ia-rankis*); *-y-* : *brang-y-metis*.
-- Numeral+noun (p. 419): link -a- (rarely -i-, very rarely -ia-): *tūkstant-metis, aštuon-dienis, šimt-a-lapis, dv-i-eilis*; ordinals with *dalis*: *treč-dalis, penkt-a-dalis, dešimt-a-dalis* (BLKŽ treats *ketvirtadalis, dešimtadalis, šeštadalis* as nouns); weekdays *pirm-a-dienis, antr-a-dienis, ketvirt-a-dienis*.
+- Numeral+noun (p. 419): no link vowel, or a link vowel, mostly -a- (rarely -i-, very rarely -ia-): *tūkstant-metis, aštuon-dienis, šimt-a-lapis, dv-i-eilis*; ordinals with *dalis*: *treč-dalis, penkt-a-dalis, dešimt-a-dalis* (BLKŽ treats *ketvirtadalis, dešimtadalis, šeštadalis* as nouns); weekdays *pirm-a-dienis, antr-a-dienis, ketvirt-a-dienis*.
 - Verb+noun (p. 420): first element is a participle (often figurative, pejorative persons: *išverst-a-gerklis* colloq., *nusmukt-kelnis* pejor., *pramušt-galvis*, *skelt-a-žiedis*) or a verb stem (usually literal: *draus-giris, dreb-a-rankis, pil-kapis, rūg-pienis*). Mostly no link vowel (*pasiut-polkė*); some -a- (*varv-a-nosis*).
 - Others (p. 421): *šiok-ia-dienis, sav-i-kaina, sav-i-izoliacija; aplink-kelis, šal-i-gatvis; virš-slėgis, tarp-u-kalnė, tarp-u-pirštis*.
 ### 9.3.2 Second element a verb (~1/4) (p. 421–423)
@@ -198,12 +198,12 @@ Most productive in order: **-ynas, -ynė, -inė, -ykla, -uma**.
 
 ## 9.3.4 Formations with foreign elements (p. 423–424)
 - Elements never standalone: *aero-, audio-, auto-, ekstra-, hiper-, kvazi-, makro-, mano-, mezo-, miko-, mikro-, mikso-, mono-, multi-, nano-, neo-, paleo-, pan-, poli-, video-* (some sources add *eks-, infra-, vice-*).
-- Elements replaceable by a native word: *agro-, avia-, bio-, eko-, etno-, euro-, foto-, geo-, hidro-, kiber-, kripto-, moto-, neuro-, pop-, porno-, psicho-, techno-, tele-, termo-*: *agroturizmas ~ agrarinis turizmas, ekoturizmas ~ ekologinis turizmas*.
+- Elements that can sometimes be replaced by an independent word of the same root: *agro-, avia-, bio-, eko-, etno-, euro-, foto-, geo-, hidro-, kiber-, kripto-, moto-, neuro-, pop-, porno-, psicho-, techno-, tele-, termo-*: *agroturizmas ~ agrarinis turizmas, ekoturizmas ~ ekologinis turizmas*.
 - *euro, elektro, mini, moto, retro* can be separate words (*euro zona, euro kursas; mini sijonas; knygos moto; retro baldai*) AND first elements of compounds (*euro-parlamentaras, mini-kompiuteris, moto-krosas*).
 - Final elements: *-manija, -manas*; also *-fobas, -fobija, -morfas, -planas, -teka* and others listed in TŽŽ; new: *-holikas* (*kavaholikas, kinoholikas*), *-geitas*.
-- Compounds with foreign first element appear in the book as words with a morpheme-boundary hyphen (*aero-klubas* etc.; the hyphen is analytic, not a spelling rule); the joined spellings are my rendering [+]: *aeroklubas, agrotechnika, audiokonferencija, eurooptimistas, europarlamentaras, elektroakustika, hiperrealizmas, mikroorganizmas, minikompiuteris, motokrosas, multimilijonierius, postmodernizmas, stereofilmas, videokamera* (hyphens in the book's text mark only morpheme boundaries). Book writes *Pan-amerika* with hyphen (proper name). The book gives no rule on hyphen vs separate spelling (see its spelling reference: Vladarskienė, Zemlevičiūtė 2022).
-- Foreign first element more formative when the second is native: *antigėjus, superkaina, transasmuo, ultrabėgimas*; when both are foreign, these are calques (sekiniai), hard to see as compounds.
-- Clipped compounds are not true compounds: *genplanas* (generalinis planas), *infolentelė, profsąjunga, specseminaras, specdrabužiai, socdraudimas, partkomas, orgtechnika, vyrgydytojas*.
+- Compounds with foreign first element appear in the book as words with a morpheme-boundary hyphen (*aero-klubas* etc.; the hyphen is analytic, not a spelling rule); the joined spellings are my rendering [+]: *aeroklubas, agrotechnika, audiokonferencija, eurooptimistas, europarlamentaras, elektroakustika, hiperrealizmas, mikroorganizmas, minikompiuteris, motokrosas, multimilijonierius, Panamerika, postmodernizmas, stereofilmas, videokamera* (hyphens in the book's text mark only morpheme boundaries). The book gives no rule on hyphen vs separate spelling (see its spelling reference: Vladarskienė, Zemlevičiūtė 2022).
+- The role of the foreign first element is clearer when the second is a native word or an old borrowing: *antigėjus, superkaina, transasmuo, ultrabėgimas* (examples p. 411 fn. 265); when both are foreign, these are calques (sekiniai), hard to see as compounds.
+- Clipped compounds are usually distinguished from true compounds: *genplanas* (generalinis planas), *infolentelė, profsąjunga, specseminaras, specdrabužiai, socdraudimas, partkomas, orgtechnika, vyrgydytojas*.
 
 ## 9.4 Mixed formation (p. 425)
 - Prefix+suffix: *į-pėd-inis, -ė* (pėda). Compound+suffix: *lin-a-rau-tis* (linas, rauti), *pel-ė-kau-tai, sūr-dė-tė, žuv-ėd-ra, žmog-ėd-ra*.
@@ -222,16 +222,16 @@ Three types (VLKK decision N-2 (87) "Dėl moterų pavardžių darymo"; the book 
 
 ## Norm notes
 - p. 383: -ymas only from -yti verbs of 3rd conjugation; all other verbs take -imas.
-- p. 387 fn 180/181, p. 393–394: -tojas/-ėjas only for persons (both genders); NOT suitable for instruments/devices/substances (non-standard coinages exist; usage unclear).
+- p. 387 fn 180, p. 388 fn 181, pp. 393–394: -tojas/-ėjas only for persons (both genders); NOT suitable for instruments/devices/substances (non-standard coinages exist; usage unclear).
 - p. 394: -elis only from disyllabic nouns, -ėlis from nouns with more than two syllables.
 - p. 401 fn 229: new -ietis formations should not be made without regard if suitable replacements exist.
 - p. 401: -(i)okas (*klasiokas, kambariokas*) colloquial but established, allowed in free styles.
 - p. 402: *lazdijokas, prieniokas* etc. dialectal/pejorative, not standard; *aukštaitis, žemaitis* standard.
-- p. 402 fn 235: drop -ij- from country names when forming -as/-is nouns (*kinas, brazilas; latvis, estas, suomis*).
-- p. 403: of *brolėnas, brolaitis, brolainis, brolikas* only *brolėnas* is standard.
+- p. 402 fn 235: it is recommended to drop -ij- from country names when forming -as/-is nouns (*kinas, brazilas; latvis, estas, suomis*).
+- p. 403: of *brolėnas, brolaitis, brolainis, brolikas* only *brolėnas* is usual in the standard language.
 - p. 404: -(i)uvienė (*dėdžiuvienė, puodžiuvienė, sukčiuvienė*) mostly not standard.
-- p. 403 fn 239: -iena coinages (*laikraštiena, šlamštiena*) pejorative, at the edge of standard.
-- p. 403 fn 237: children's names from surnames in -(i)ukas, -ė (*Baltrašaitukė*) only in free styles.
+- p. 403 fn 239: -iena coinages (*laikraštiena, šlamštiena*) pejorative, outside the standard language.
+- p. 403 fn 237: children's names from surnames in -(i)ukas, -ė (*Baltrašaitukė*) characteristic of free styles.
 - p. 418 fn 284: *bendranuomis, -ė* preferred in KB over *bendranuomininkis*.
 - p. 420: *išverstagerklis* colloquial; *nusmuktkelnis* pejorative.
-- p. 425 fn 311: -ienė is the only suffix showing a woman's marital status in surnames; others (e.g. -uvė) are not used; longer -(i)uvienė allowed from disyllabic -(i)us surnames.
+- p. 425 fn 311, p. 426: -ienė is the only suffix showing a woman's marital status in surnames; others (e.g. -uvė) are not used; longer -(i)uvienė allowed from disyllabic -(i)us surnames.

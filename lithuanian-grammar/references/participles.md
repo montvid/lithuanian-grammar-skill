@@ -16,16 +16,16 @@ Source: *Praktinė bendrinės lietuvių kalbos gramatika* 2024, Part II, 9.6–9
 | Situation | Form | Example |
 |---|---|---|
 | Same subject as the main verb, side action at the same time (circumstance, esp. manner) | pusdalyvis -damas / -dama / -dami / -damos, agrees with subject | *Užmiegu galvodamas apie moterį.* |
-| Side action of a DIFFERENT (or only partly the same) subject | padalyvis (uninflected), subject in dative | *Seseriai grįžus iš užsienio, jis pajuto palengvėjimą.* |
+| Side action of a DIFFERENT (or only partly the same) subject | padalyvis (uninflected), subject in dative (p. 531) | *Seseriai grįžus iš užsienio, jis pajuto palengvėjimą.* |
 | Impersonal construction (no personal subject) | padalyvis | *Prieš valgant reikia nusiplauti rankas.* |
-| Same subject, earlier action | past active participle (dalyvis) -ęs / -usi, agrees in gender and number | *Bičiulis įkūrė verslą, įdarbinęs tik kelis darbuotojus.* |
+| Same subject, earlier action | past active participle (dalyvis) -ęs / -usi, agrees in gender and number | *Bičiulis įkūrė verslą, įdarbinęs tik kelis darbuotojus.* (p. 254) |
 | Attribute of a noun (a quality arising from an action) | inflected dalyvis (present, past, future, passive) | *tokie raminantys žodžiai* |
 | "after/when X happened" with a different subject | past padalyvis -us | *Gimus vaikui jo tėvai ... gali pretenduoti į išmokas.* |
 
-- Rule (p. 267): pusdalyvis = circumstance and main-action agent are THE SAME; padalyvis = they are not the same (or only partly). Mixing them up is named as a common error ("pasitaiko pusdalyvio ir padalyvio vartosenos klaidų").
+- Rule (p. 267): pusdalyvis = circumstance and main-action agent are THE SAME; padalyvis = they are not the same (or only partly). The book notes that errors in using the two occur in various texts ("pasitaiko pusdalyvio ir padalyvio vartosenos klaidų").
 - Pusdalyvis only in personal sentences; padalyvis also fits impersonal ones: *Prieš valgydamas nusiplauk rankas.* / *Prieš valgant reikia nusiplauti rankas.*
 - Pusdalyvis has no tense contrast to the main verb: it is simultaneous (p. 263). For anteriority the book uses the past dalyvis -ęs (p. 254).
-- Padalyvis tenses do not show relation to the moment of speaking (p. 267): esamasis = simultaneous with main action, būtasis kartinis = earlier.
+- Padalyvis tenses do not show relation to the moment of speaking (p. 267). Esamasis = simultaneous with the main action, būtasis kartinis = earlier [+].
 - The book gives no further decision rules (e.g. for a same-subject earlier action with a padalyvis); do not extrapolate.
 
 ## 2. Active participles (veikiamosios rūšies dalyviai) (pp. 251–260)
@@ -38,7 +38,7 @@ Built from the PRESENT stem (3rd person without ending), suffix by conjugation:
 
 | Conjugation | Suffix | m nom sg long / short | f nom sg |
 |---|---|---|---|
-| I and III | -(i)ant- | *skęstantis* / *skęstąs*; *matantis* / *matąs*; *einantis* / *einąs*; *šaukiantis* [+] / *šaukiąs* | *skęstanti*, *matanti*, *einanti*, *šaukianti* [+] |
+| I and III | -(i)ant- | *skęstantis* / *skęstąs*; *matantis* / *matąs*; *einantis* / *einąs*; *šaukiantis* / *šaukiąs* | *skęstanti*, *matanti*, *einanti*, *šaukianti* |
 | II (stem *myl-i*) | -int- | *mylintis* / *mylįs* | *mylinti* |
 
 - Short m nom: sg -(i)ąs (*matąs*, *šaukiąs*), -įs (*mylįs*); pl -(i)ą (*matą*, *šaukią*), -į (*mylį*). Added to the present stem: *skęst(a)+ąs*, *mat(o)+ąs*, *myl(i)+įs*.
@@ -62,15 +62,15 @@ Declension (table 61, verified on page image). Endings only differ by stem; exam
 - II conj. same pattern: *mylinčio, mylinčiam, mylintį, mylinčiu, mylinčiame; pl mylinčių, mylintiems, mylinčius, ...* Same for *einantis*.
 - Pattern: *-ant-* before i/į/ie/y (*-antis, -anti, -antį, -antiems, -antys*), *-anč-* elsewhere (*-ančio, -ančią, -ančius, -ančių, -ančiai, -ančioms*). Same for *-int-/-inč-*.
 - Homoforms: f gen sg = f nom pl (*-ančios*); m and f gen pl identical (*-ančių*).
-- Colloquial speech shortens endings: loc *einančiam* (m sg, = dat), *einančiuos*, f *einančioj*; dat pl f *matančiom* (= ins pl). Not written norm.
-- Substantivized (nouns): long and definite forms tend to become nouns: *tikintysis, tikinčioji*; *sergantysis* (= ligonis), *dirbančiųjų* (= darbuotojų), *budinčio* (= budėtojo). In standard language such nouns must NOT be used to name persons by permanent state (KPGF 2003) [see Norm notes]. Participle with a noun for a temporary activity is correct: *Budintis mokytojas atsakingas už drausmę. Budintysis mokinys po pamokų sutvarkys klasę. Dirbančio brolio nereikia trukdyti. Dirbančiųjų apdraustųjų darbuotojų skaičius didėja.*
-- Definite (įvardžiuotinė) forms exist: *matantysis, matančioji* (the book gives only these as examples).
+- Colloquial speech shortens endings: loc *einančiam* (m sg, = dat), *einančiuos*, f *einančioj*; dat pl f *matančiom* (= ins pl). The book describes this as a tendency of speech, especially informal (pp. 252–253).
+- Substantivized (nouns): both definite and simple (non-definite) forms tend to become nouns (p. 254): *tikintysis, tikinčioji*; *sergantysis* (= ligonis), *dirbančiųjų* (= darbuotojų), *budinčio* (= budėtojo). In standard language such nouns must NOT be used to name persons by permanent state (KPGF 2003) [see Norm notes]. Participle with a noun for a temporary activity is correct: *Budintis mokytojas atsakingas už drausmę. Budintysis mokinys po pamokų sutvarkys klasę. Dirbančio brolio nereikia trukdyti. Dirbančiųjų apdraustųjų darbuotojų skaičius didėja.*
+- Definite (įvardžiuotinė) forms exist: *matantysis, matančioji* (p. 250); *tikintysis, tikinčioji* (p. 254).
 - Participles can be graded (matomesnis, matomiausias) and may be reflexive (*matęsis*) (table 60, p. 250). Table 60 also shows rection: *Šita žemė matanti ir girdinti, ką jūs sakot.*
 
 ### 2.2 Past active (būtojo kartinio laiko) (pp. 254–256)
 Built from the SIMPLE PAST stem + -(i)us-. Meaning: earlier action; state resulting from it: *vėjas buvo sustiprėjęs iki 32 m/sek.*; earlier side action of the same subject: *Bičiulis įkūrė verslą, įdarbinęs tik kelis darbuotojus.*
 - m nom has ONLY the short form: sg -ęs, pl -ę (*ėjęs, sakęs, matęs*; pl *ėję, sakę, matę*). Long form *-usis* (*dirbusis*) is not attested in the corpus; book says only the short form is used in the standard language (fn. 76).
-- Variant -ius- (after soft consonant) occurs with verbs of mixed type *sakyti, sako, sakė* (variable suffix -y-ti): *sakiusio, sakiusi*; also *rašyti, rašo, rašė*, *laikyti*, *varčius*...
+- Variant -ius- (after soft consonant) occurs ONLY with verbs of the mixed type *sakyti, sako, sakė* (variable suffix -y-ti): *sakiusio, sakiusi* (p. 254).
 - f nom sg -usi / -ius-i: *ėjusi, sakiusi, mačiusi*.
 
 Declension (table 62, verified on image; example *ėj-*, *sak-*, *mat-*):
@@ -98,7 +98,7 @@ Stem: future stem (infinitive stem + -s-) + -(i)ant-; m nom short: sg -(i)ąs, p
 - Short m forms are used even MORE often than long ones: *Sakė eisiąs į policiją ...*; *Šešis kartus per savaitę eisiantis dienraštis*.
 - Use: mostly journalism and administrative texts (events expected in the future): *Rugsėjo pradžioje Baltarusijoje vyksiantys prezidento rinkimai ...*; *Konstitucijos pataisa, suteiksianti užsieniečiams teisę ...*; *jeigu kilsiąs pavojus Lietuvai, jie ateisią*. Much rarer in fiction etc.
 - Declension as present active (table 64): sg m *eisiantis/eisiąs; eisiančio; eisiančiam; eisiantį; eisiančiu*; pl *eisiantys/eisią; eisiančių; eisiantiems; eisiančius; eisiančiais*; f sg *eisianti; eisiančios; eisiančiai; eisiančią; eisiančia*; f pl *eisiančios; eisiančių; eisiančioms; eisiančias; eisiančiomis*. Same with *sakysiantis* etc.
-- Locative: m sg *eisiančiame* [+] (the table misprints *eisiančiuose* here), m pl *eisiančiuose*, f sg *eisiančioje*, f pl *eisiančiose*. Book: nom most used, loc rarest.
+- Locative: m sg *eisiančiame* [+] (the table misprints *eisiančiuose* here), m pl *eisiančiuose*, f sg *eisiančioje*, f pl *eisiančiose*. The table gives no locative forms (–) for *sakysiantis*. Book: nom most used, loc rarest.
 
 ## 3. Passive participles (neveikiamosios rūšies dalyviai) (pp. 260–263)
 Three tenses (present, past, future) plus the necessity participle. Form the passive compound verb forms (table 59, 9.5). Declined like adjectives with stem-final -a (*-as, -a*).
@@ -128,8 +128,8 @@ Declension (table 66, verified; example *keliamas, mylimas*):
 
 ### 3.2 Past passive (būtojo laiko) (p. 262)
 Infinitive stem + -t- + -as, -a: *pakeisti → pakeistas, pakeista, pakeista*. Mostly from PREFIXED TRANSITIVE verbs. Meaning: feature resulting from an earlier action: *Bankas moka klientui sutartyje nustatytas palūkanas.* Declined like the present passive.
-- In *Iškviesta greitoji juos nuvežė į ligoninę*, *iškviesta* is the past passive participle. *Greitoji* is a substantivized adjective meaning “ambulance” (p. 156).
-- Neuter: *pakeista* (= f form). The future passive participle (*-simas*: *dirbsimas*) is fading; only *būsimas* is common (p. 224).
+- In *Iškviesta greitoji juos nuvežė į ligoninę*, *iškviesta* is the past passive participle. *Greitoji* is a substantivized adjective used in free styles for *greitoji pagalba* “ambulance” (p. 156).
+- Neuter: *pakeista* (= f form). The future passive participle (*-simas*: *dirbsimas*) is fading and only *būsimas* is widely used, but the book finds it worth supporting for concision (p. 224).
 
 ### 3.3 Necessity participle (reikiamybės dalyvis) (pp. 262–263)
 Infinitive stem + -tin- + -as, -a (usually from transitive NON-prefixed verbs): *lankytina vieta, lankytinų objektų, saugotinas kultūros objektas*. Meaning: what should be done.
@@ -153,7 +153,7 @@ Table 67, verified: m sg *keldamas*, m pl *keldami*, f sg *keldama*, f pl *kelda
 | past active, prefixed | *pasirėmęs* | *pasirėmusi* | *pasirėmę* | *pasirėmusios* |
 | padalyvis | *remiantis* (present), *rėmusis* / *pasirėmus* (past) — uninflected | | | |
 
-  The pusdalyvis still agrees with the subject: *Vadovaudamasi įstatymu, taryba nusprendė…* (f sg, *taryba*); *Vadovaudamiesi įstatymu, nariai nusprendė…*. With no personal subject use the padalyvis: *Remiantis įstatymu, nuspręsta…*.
+  The pusdalyvis still agrees with the subject: *Vadovaudamasi įstatymu, taryba nusprendė…* [+] (f sg, *taryba*); *Vadovaudamiesi įstatymu, nariai nusprendė…* [+]. With no personal subject use the padalyvis: *Remiantis įstatymu, nuspręsta…* [+].
 - Not used in impersonal sentences; use padalyvis (section 1).
 
 ## 5. Padalyvis (9.8) (pp. 265–268)
@@ -166,9 +166,9 @@ Uninflected. Same stems and suffixes as the active dalyvis, but NO ending. Four 
 | freq. past | -davus | *keldavus, rašydavus* |
 | future | -siant | *kelsiant, rašysiant* |
 
-- Meaning: side action (or state) of ANOTHER agent or a self-occurring one; subject of the padalyvis clause is in the DATIVE: *Seseriai pagaliau grįžus iš užsienio, jis pajuto palengvėjimą.* *Pakilus namo vertei, ... jis gavo ir antrą paskolą.* *Gimus vaikui jo tėvai ... gali pretenduoti į išmokas.* *Pasibaigus lenkų–vokiečių karui, ... savivaldybė nutarė ...* *Jums pasirašius sutartį, ją dar turi pasirašyti mokesčių administratorius.*
+- Meaning: side action (or state) of ANOTHER agent or a self-occurring one; in these circumstantial phrases the subject of the padalyvis is in the DATIVE (p. 531): *Seseriai pagaliau grįžus iš užsienio, jis pajuto palengvėjimą.* *Pakilus namo vertei, ... jis gavo ir antrą paskolą.* *Gimus vaikui jo tėvai ... gali pretenduoti į išmokas.* *Pasibaigus lenkų–vokiečių karui, ... savivaldybė nutarė ...* *Jums pasirašius sutartį, ją dar turi pasirašyti mokesčių administratorius.* After a verb of saying the subject can be accusative: *pasakoja ją buvus visai miniatiūrinę* (p. 705).
 - Impersonal: *Prieš valgant reikia nusiplauti rankas.* Can stand for a clause: *pro langą pamačiau sningant* (= *pamačiau, kad sninga*).
-- Tenses show only relation to the main action, not to the moment of speech.
+- Tenses do not show relation to the moment of speaking (p. 267).
 - Reflexive: present -ant-is, past pa-si-...-us: *rašantis* (*Rašantis informaciją reikia neskubėti*), *pasirašius* (*Jums pasirašius sutartį ...*). In *Pasirašius sutartį su universitetu, ji susitiko su draugais*, the same woman signs and meets her friends. Here *pasirašius* is the shortened form of the feminine past active participle *pasirašiusi*[+] (p. 268).
   - Unprefixed reflexive padalyvis looks identical to the m nom sg present active dalyvis: *Jis yra rašantis, o ne kalbantis žmogus.*
   - Prefixed reflexive past forms are identical to the shortened f nom sg past active participle (cf. 2.2).
@@ -176,7 +176,7 @@ Uninflected. Same stems and suffixes as the active dalyvis, but NO ending. Four 
 
 ## 6. Norm notes
 - p. 252: Long forms (-antis) increasingly replace short forms (-ąs) in all functions; semantic difference levelling (description, not prohibition).
-- p. 254: Substantivized present active participles (*tikintysis, sergantysis, dirbantysis, budintis*) cannot be used in the standard language to name persons by permanent state (KPGF 2003: 45); forms with a noun for a temporary activity (*budintis mokytojas, dirbantis brolis*) are correct.
+- p. 254: Substantivized present active participles (*tikintysis, sergantysis, dirbantysis, budintis*) cannot be used in the standard language to name persons by permanent state (KPGF 2003: 45); forms with a noun for a temporary activity (*Budintis mokytojas atsakingas už drausmę. Dirbančio brolio nereikia trukdyti.*) are correct.
 - p. 254 fn. 76: only the short m nom of past active participle (-ęs) is standard; long *dirbusis* not attested.
 - p. 256: m pl short past participle (*suplyšę*) used for feminine = free styles only, dialectal shade; official style: f pl nom (*suplyšusios* [+]).
 - p. 256: shortened f nom sg past participle (*pasiruošus*) = free styles only; official discourse recommends full form (*pasiruošusi* [+]).
@@ -184,5 +184,5 @@ Uninflected. Same stems and suffixes as the active dalyvis, but NO ending. Four 
 - p. 259–260: future active participle mainly in journalism/administrative style; short forms more frequent than long.
 - p. 261: active and passive present participles compete for a feature of a thing that could also be agent (*tiriančiu / tiriamu žvilgsniu*); passive preferred.
 - p. 263: necessity participle mostly in journalism/scholarly text; rarer in speech.
-- p. 267: using pusdalyvis with a different subject, or padalyvis where the subject is the same, is a recurrent error; pusdalyvis not in impersonal sentences.
-- p. 253: colloquial shortening of endings (*einančiam* loc, *einančioj*, *matančiom*) is spoken-language only.
+- p. 267: errors in using pusdalyvis and padalyvis occur in various texts: pusdalyvis = same agent, padalyvis = a different (or only partly the same) agent; pusdalyvis not in impersonal sentences.
+- pp. 252–253: shortening of endings (*einančiam* loc, *einančioj*, *matančiom*) is a tendency of spoken, especially informal, language.

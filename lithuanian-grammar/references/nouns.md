@@ -22,24 +22,28 @@ Source: Balčiūnienė et al., Praktinė bendrinės lietuvių kalbos gramatika 2
   Objects and little-known animals: arbitrary (*ežeras, tikėjimas, kiškis* m; *upė, siela, voverė* f).
 - Pairs: different roots (*motina – tėvas; sesuo – brolis; kiaulė – paršas; gaidys – višta*) or same root, different ending
   (*vadas – vadė, mokslininkas – mokslininkė, Saulė – Saulius, varna – varnas; Jonaitis – Jonaitienė / Jonaitė / Jonaitytė*).
-- Predicate nouns and appositions agree in gender with the person: *Lietuva tapo visateise NATO nare. Rašytojas yra ... premijų laureatas.*
+- As predicate nouns or appositions, such paired nouns agree in gender with the noun they refer to: *Lietuva tapo visateise NATO nare. Rašytojas yra ... premijų laureatas.*
 - **Masculine is the unmarked (generic) gender**: masc. forms name professions, posts, ranks for people of either sex, and masc. plural covers mixed groups:
   *mokytojai* (2 women + 1 man); *Dėstytojų pareigybės yra šios: profesorius, docentas, lektorius*; *skelbia konkursą kuratoriaus pareigoms užimti*.
   The book calls the "discrimination" argument against this linguistically unfounded.
 - For a **specific person** use the gender of the person: *Partijos lyderė nusprendė...* (f), *Mokyklos vadovas nespėjo grįžti* (m).
-- If you do not want the generic masc.: name both (*Dvi mokytojos ir vienas mokytojas lydės mokinius*). In advertising/free style, doubling is justified
-  (*visų fakultetų studentės ir studentai*).
-- Sex unknown in advance: both nouns or a fem. ending in brackets: *pilietis, pilietė; gyventojas, -a; gyventojo (-os)*; *buhalterio (-ės) pareigoms*.
+- If you do not want the generic masc.: name both (*Dvi mokytojos ir vienas mokytojas lydės mokinius*). The book calls the feminine plural added in official
+  discourse excessive (*perteklinė*). In advertising and other free-style texts it is justified when it serves the communicative aim
+  (*visų LSMU fakultetų studentės ir studentai*) (p. 164).
+- Sex of the person not known in advance: both nouns side by side, or the feminine ending added: *pilietis, pilietė; gyventojas, -a; gyventojo (-os)* (p. 164).
+  A post named in the generic sense takes the masculine (*kuratoriaus pareigoms*, p. 164). In *buhalterio (-ės) pareigoms* the doubling has non-linguistic causes (p. 165).
 - **Common gender (bendroji giminė)**: one noun, either sex, gender shown by agreeing words: *tas / ta garbėtroška, strakalas, valkata, kvaiša, padauža, makalas; artima / artimas giminė*.
   Mostly pejorative; mostly o-stems in -a (*neklaužada, -os*), some ė-stems (*mėmė, -ės*), some (i)a-stems (*priekaras*). Rarely animals.
 - *žmogus* (human being): masculine; sg declines like *sūnus* (u-stem), pl *žmonės* like *bitė* (ė-stem) (p. 185).
 - Declension type does not fix gender (p. 187–188):
   - (i)a-, i/y-(i)a-, (i)u-stems (-as, -is, -ys, -us, -ius): almost all masculine (*vyras, kelias, peilis, žaltys, dangus, karalius*).
   - -a, -ia, -ė (II declension): mostly feminine (*mama, viešnia, gėlė, saulė*) but some masculine: *vaidila, -os; dėdė, -ės; tėtė; Krėvė, -ės*.
-  - -is, -ies (III): both: m *žvėris, dantis*; f *širdis, viltis* (gen pl may differ: m *dantų* / f *širdžių*; or coincide: m *žvėrių* / f *vilčių*).
+  - -is, -ies (III): both: m *žvėris, dantis*; f *širdis, viltis*. The dat sg differs: f *širdžiai, nakčiai* / m *dančiui, žvėriui* (table 14). The gen pl may differ too
+    (m *dantų* / f *širdžių*) or coincide (m *žvėrių* / f *vilčių*) (p. 188). P. 183 names the dat sg as the only difference.
   - Consonant stems (V): m *šuo, šuns; vanduo, vandens*; f *sesuo, sesers; duktė, dukters*.
   - *marti, pati* ('wife') are only feminine.
-- Informal/dialect diminutives of female names decline like masculine nouns in -as: *Ramuniukas* (= Ramunė), *Jūračiukas* (= Jūratė).
+- Informal/dialect diminutives of female names decline like masculine nouns in -as: *Ramuniukas* (= Ramunė), *Jūračiukas* (= Jūratė)
+  (p. 187, which prints “o kamieno” here, apparently for the a-stem).
 
 ### Loanwords (p. 165–168)
 - Declinable loanwords take Lithuanian endings and genders: *garsus filosofas, garsi filosofė; naujas kompiuteris, naujas automobilis*.
@@ -49,25 +53,25 @@ Source: Balčiūnienė et al., Praktinė bendrinės lietuvių kalbos gramatika 2
 | Ending | Gender | Examples |
 |---|---|---|
 | unstressed or stressed **-i, -o, -u** (not naming women) | masc. | *greitas taksi, lėtas bolero, naujas kazino, domino, kasko, veto, interviu, tiramisu, tabu, fengšui, tango, solo, meniu* |
-| stressed **-ė** (not naming men) | fem. | *ateljė, esė, fojė, dosjė, turnė, pensnė, filė, dražė, kupė*: *ši esė, nedidelė ateljė* |
+| stressed **-ė** (not naming men) | fem. | *ateljė, esė, fojė, dosjė, turnė, pensnė, filė, dražė, kupė*: *ši esė*, acc *nedidelę ateljė* |
 | -ė, -a naming men or generic profession/post | masc. | *krupjė* (*olandas, iškovojęs geriausio krupjė vardą*), *buržua* |
 | -i, -o, -u naming women | fem. | *ledi, fru*: *puikioji ledi, isteriška fru* |
 
   - Person-gender wins: *Jis – naujasis atašė, bet ji – naujoji atašė.*
-  - Exceptions: *hindi* and *žiuri* are treated as feminine in the standard dictionary because of their tie to *kalba*, *komisija* (*populiarioji hindi,
+  - Exceptions: *hindi* and *žiuri* are treated as feminine in the standard dictionary because of their tie to *kalba*, *komisija* (p. 504) (*populiarioji hindi,
     kompetentingoji žiuri*); other sources give *žiuri* as masculine by the general rule (*kompetentingas žiuri*). *božolė* is masc. (assoc. with *vynas*).
   - *aveniu*: masculine by the general rule; one normative source lists a traditional feminine (*penktoji aveniu*). The syntax chapter (p. 504) calls agreement with the
-    Lithuanian counterpart (*plati aveniu* as if *gatvė*) unsystematic and doubts it should be made a norm. Safest: follow the ending rule.
+    Lithuanian counterpart (*plati aveniu* as if *gatvė*) unsystematic, though such forms could be admitted as exceptions. Safest: follow the ending rule [+].
   - Nouns in stressed *-a* (*amplua, boa*): gender varies and the masculine is gaining ground — the standard dictionary and VLKK's consultation bank have
     *komiškas amplua, nauju amplua*; one textbook corrects these to the feminine (*nauja amplua, kailinė boa*) (p. 167–168 fn. 49).
 
 ## 2. Number (skaičius) (p. 168–174)
-- Singular (vienaskaita, vns.) and plural (daugiskaita, dgs.). Dual survives only in relics (*du litu; saldu kaip du medu*), not for use.
+- Singular (vienaskaita, vns.) and plural (daugiskaita, dgs.). Relic dual forms occur in fiction, folklore and dialects (*du litu; saldu kaip du medu*).
 - Most nouns have both numbers. Counting requires countability: ✗ *aš pajutau dvi meiles* (abstract uncountable); but *mintis* is countable: *viena mintis, dvi mintys*.
 
 ### Singular used for plural (generic: a unit as representative of a class)
 - Scientific/administrative terms: *prekių ženklas, paprastoji eglė*; verbal abstracts in -imas (-ymas), -umas: *akcijų pelningumas, elektrinės galingumas*;
-  generic in literary/journalistic texts: *šuo yra žmogaus draugas; vilkas; lietuvis* (plural also possible for species: *gandrai gyvena iki 20 metų*);
+  generic in literary/journalistic texts: *šuo yra laikomas geriausiu žmogaus draugu; vilkas; lietuvis* (plural also possible for species: *gyvena gandrai netrumpai, net iki 20 metų*);
   holidays: *Motinos / Tėvo diena*.
 
 ### Plural, not singular (p. 170)
@@ -97,7 +101,7 @@ Source: Balčiūnienė et al., Praktinė bendrinės lietuvių kalbos gramatika 2
   - For "one": both *vienerios varžybos, vieneri metai* and *vienos varžybos, vieni metai* are correct; **the *vieni, vienos* construction is preferred**.
 - Some number pairs are different words: *namas – namai* (home), *ledas – ledai* (ice cream), *ratas – ratai* (carriage/car), *metas – metai* (year);
   *dirbtuvė* (workshop) – *dirbtuvės* (courses, plural only in this sense).
-- Measure/quantity words allow uncountables: *daug sąnaudų, stiklinė miltų, kibiras vandens, kilogramas cukraus, litras pieno*.
+- Measure/quantity words allow uncountables: *daug sąnaudų, stiklinė miltų, kibiras vandens, kilogramas cukraus, litras pieno* (p. 171).
 
 ## 3. Case inventory (linksnis) (p. 174–177)
 
@@ -113,7 +117,7 @@ Source: Balčiūnienė et al., Praktinė bendrinės lietuvių kalbos gramatika 2
 | šauksmininkas (vocative) | Š. | – | addressing; not a sentence member |
 
 - **Illative (į kur?)** = "inner going locative": *mokyklon, darban, namo*. Usually not counted in the system (peripheral/dialectal), but occurs in administrative/scientific
-  language (*patrauktas baudžiamojon atsakomybėn; perduota ... žinion*), speech (*važiuoju ligoninėn*), literary texts; **singular only** in standard language.
+  language (*patrauktas baudžiamojon atsakomybėn; perduota ... žinion*), speech (*važiuoju ligoninėn*), literary texts; in the standard language **usually only the singular** (p. 176).
   Use for vividness/precision (*vardan, šonan, priekin, vidun*) and fixed phrases (*duoti skolon, atiduoti nuosavybėn, patraukti atsakomybėn, šauti galvon*).
   **In official writing and free word combinations use the preposition *į* + acc: *į universitetą*.**
 - Locative is common with inanimate nouns (*miške, miškuose*), rare with animate (*kiškyje*); vocative is the opposite (normally animate).
@@ -215,8 +219,10 @@ Five declensions (linksniuotės), 14 paradigms. Stem is seen in dat pl (*vyr-a-m
 - Gen pl rule: see section 7.
 
 ### Mixed i / (i)a stems (table 15, p. 184): *krikščionis*, *ligonis*
-Words in -(i)onis, -(i)uonis (*krikščionis, palikuonis, geluonis, ligonis*) are mixed: sg mostly like I declension (*brolis*), some i-stem forms, pl i-stem or I decl.
-Free styles accept both. Singular decl. + pl. i-stem is also proposed.
+Words in -(i)onis, -(i)uonis (*krikščionis, palikuonis, geluonis, ligonis*) are mixed: sg more often like I declension (*brolis*), with some i-stem forms; pl i-stem, with
+I-declension variants (*krikščionys / krikščioniai*). For *palikuonis* the standard dictionary gives gen sg *-ies*, so the book says it should decline as an i-stem;
+*geluonis* has both *-ies* and *-io* (p. 183). Opinions on the standard forms differ. For *krikščionis* the proposals are the older i-stem forms, or a I-declension singular
+with an i-stem plural. Free styles can use forms of both stems (pp. 183–184).
 | Case | krikščionis sg | ligonis sg | krikščionis pl | ligonis pl |
 |---|---|---|---|---|
 | V. | krikščionis | ligonis | krikščionys / krikščioniai | ligoniai / *ligonys |
@@ -262,8 +268,9 @@ Free styles accept both. Singular decl. + pl. i-stem is also proposed.
 | Įn. | piemenimis | šunimis | seserimis | dukterimis |
 | Vt. | – | *šunyse | *seseryse | *dukteryse |
 | Š. | piemenys | šunys [+] | seserys [+] | dukterys |
-- **In the standard language the older forms of gen sg and ins sg are recommended**: *sesers, dukters, šuns, piemens; seserimi, dukterimi, šuniu, piemeniu*. Variants in (i)a/i-stem (*šunio, šunies, seseries, dukteria*) occur in free styles but are marked rare.
-- Synonyms of other declensions: *sesė, sesės* (ė-stem) = *sesuo*; *dukra, dukros* (o-stem) = *duktė*.
+- **In the standard language the older (*archajiškesnės*) forms of gen sg and ins sg are recommended** (pp. 185–186): gen *sesers, dukters, šuns, piemens*; ins, those not
+  marked rare in table 17, *seserimi, dukterimi, šuniu, piemeniu*. Variants in (i)a/i-stem (*šunio, šunies, seseries, dukteria*) occur in free styles but are marked rare.
+- Synonyms of other declensions: *sesė, sesės* (ė-stem) = *sesuo*; *dukra, dukros* (o-stem) = *duktė* (p. 187).
 
 ### Mixed noun *mėnuo* (table 18, p. 186)
 | Case | sg | pl |
@@ -275,18 +282,18 @@ Free styles accept both. Singular decl. + pl. i-stem is also proposed.
 | Įn. | mėnesiu | mėnesiais |
 | Vt. | mėnesyje; į kur? *mėnesin | mėnesiuose |
 | Š. | *mėnesi | *mėnesiai |
-- Only nom sg is consonant-stem; everything else is (i)a / i. Synonyms: *mėnuo, mėnesis, -io* (both 'month') and *mėnulis* (celestial body only).
+- Only nom sg is consonant-stem; everything else is (i)a / i. Synonyms (p. 187): *mėnuo, mėnesio* ('moon' or 'month'), *mėnesis, mėnesio*, and *mėnulis* (the celestial body only).
 - The book's table prints *mėnesiais* in the dat pl row (apparent misprint; the (i)a-stem dat pl is *mėnesiams* [+]).
 
 ## 6. Vocative (šauksmininkas) (p. 175, 179–182)
-- Plural vocative = nominative plural in all types. The vocative is mainly for animate (people, animals); inanimates only in personification (*O vėjau, vėjau!*).
+- Plural vocative = nominative plural in all types. The vocative is mainly for animate (people, animals); inanimates usually only in personification (*O vėjau, vėjau!*).
 - Singular endings by type:
 
 | Type | Voc sg | Examples |
 |---|---|---|
 | a-stem common nouns in *-as* | commonly *-e*, with a zero ending in some diminutives | *vyre, broliuk* (pp. 140, 179) |
 | a-stem **proper names** (Petras, Kazlauskas) | **-ai** | *Petrai, Kazlauskai* |
-| (i)a-stem -ias/-is: *brolis* | **-i** (also *brolau*; short *brol*) | *broli* / *brolau* / *brol* |
+| i/(i)a-stem in -is: *brolis* | **-i** (also *brolau*; short *brol*) | *broli* / *brolau* / *brol* |
 | y-stem -ys | **-y** | *loky* |
 | nouns in -jas (-tojas, -ėjas) | **-jau** | *vairuotojau* (p. 175), *vėjau*; likewise *mokytojau, pardavėjau, kūrėjau* [+] |
 | nouns in -ias | varies in usage (p. 180–181); the usual forms are in -y [+] | *svety, kely* [+] |
@@ -302,14 +309,14 @@ Free styles accept both. Singular decl. + pl. i-stem is also proposed.
 - **Zero ending** (shortened vocative, informal speech and fiction; esp. diminutives, I-declension words for persons/animals): *brol, vyruk, berniuk, bernel, varliuk, Vytuk*;
   from II declension: *motin, sesut, mergyt, mamut, Danut*.
 - Book (p. 179): the voc ending of proper a-stem names is **not -e but -ai** (*Petrai, Kazlauskai*; common noun *vyre*).
-- I-declension animate voc may have zero ending (above); inanimate voc only in personification (*O vėjau, vėjau*): the book gives *vėjau* here, though table 12 shows no voc for *vėjas*.
+- I-declension animate voc may have zero ending (above); inanimate voc usually only in personification (*O vėjau, vėjau*): the book gives *vėjau* here, though table 12 shows no voc for *vėjas*.
 
 ## 7. Genitive plural -ų / -ių and alternations (p. 182–183, tables 12–17)
 - The book gives no long word lists; the rule is read from the tables and p. 183:
   - **-ių** after a soft consonant or affricate: *brolių, lokių, velnių, karalių, ponių, širdžių, bičių, marčių, žvėrių, avių*.
   - **-ų** after a hard consonant: *vyrų, mamų, sūnų, dantų, naktų, obelų, piemenų, šunų, seserų, dukterų*; after j: *vėjų, saujų*.
   - In i-stems (III decl.) -ų after a hard consonant marks an ex-consonant stem (*dantų, obelų*); -ių marks an old i-stem (*avių, širdžių*). *naktis* has *naktų* (hard t) although its dat is *nakčiai*.
-  - So pl gen can differ between genders of the same type: m *dantų* / f *širdžių*; or coincide: m *žvėrių* / f *vilčių*.
+  - So pl gen can differ between genders of the same type: m *dantų* / f *širdžių*; or coincide: m *žvėrių* / f *vilčių* (p. 188). The dat sg differs: f *širdžiai* / m *dančiui* (p. 183).
 - Third-declension nouns frequent in modern prose [+] (standard forms; the book prints no list): gen pl **-ų** — *dantų, naktų, moterų, žuvų, durų, ausų, žąsų, debesų, obelų, šaknų, pušų*; gen pl **-ių** — *akių, širdžių, šalių, dalių, sričių, minčių, vilčių, rūšių, pilių, avių, ugnių, nosių*.
 - Consonant alternations before the soft endings (-i-, -j-): **t → č, d → dž (nt → nč)**:
   - General pattern [+] (see also `stems-and-affixes.md`): t, d change before endings that begin with *i* + a back vowel (*-io, -iui, -iu, -iai, -ių, -iams, -ius, -iais, -iuose*) and stay before *-is, -į, -yje, -i, -ys, -y, -ė, -e*: *medis: medžio, medžiui, medį, medžiu, medyje; medžiai, medžių, medžiams, medžius, medžiais, medžiuose*; *žodis: žodžio, žodžiai, žodžių*; *žaltys: žalčio, žalčiui, žaltį, žalčiu; žalčiai, žalčių*; *svečias: svečio, svečiui, svečią, svečiu, svetyje; svečiai, svečių*; *katė: kačių*; *žvaigždė: žvaigždžių*.
@@ -323,8 +330,8 @@ Free styles accept both. Singular decl. + pl. i-stem is also proposed.
   **Official/public communication: use the full forms** (*brolyje; vėjyje / vėjuje*).
 
 ## 9. Norm notes
-- p. 164: masc. gender is the unmarked generic for professions, posts, ranks; use fem. for a specific woman; doubling (*studentės ir studentai*) fine in ads/free style.
-- p. 165: M+F doublets for generic posts (*buhalterio (-ės)*) are a non-linguistic phenomenon; for unknown sex use both nouns or bracketed fem. ending.
+- p. 164: masc. gender is the unmarked generic for professions, posts, ranks; use fem. for a specific woman; doubling (*studentės ir studentai*) is excessive in official discourse and justified in ads/free style when it serves the communicative aim.
+- p. 164–165: M+F doublets for generic posts (*buhalterio (-ės)*) have non-linguistic causes; for a person of unknown sex both nouns or the added fem. ending may be used.
 - p. 165–168: gender of indeclinables follows the person's sex, else the ending (-i, -o, -u masc.; stressed -ė fem.); usage is unsettled.
 - p. 167–168 n. 49: the standard dictionary and VLKK give masculine *amplua* (*komiškas amplua, nauju amplua*). A different textbook (LBKG 2014) recommends feminine agreement in *nauja amplua* and *kailinė boa*.
 - p. 169–170: ✗ numerals with uncountable abstracts (*dvi meiles*); plural recommended for professional-group holidays (*medicinos darbuotojų diena*).
