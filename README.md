@@ -13,7 +13,8 @@ examples from it; the book remains © its authors and VLKK.
 | `lithuanian-grammar/SKILL.md` | The skill: six quick checks, core rules, index of reference files |
 | `lithuanian-grammar/references/*.md` | 24 lookup files, one per topic, with book page numbers |
 | `install.sh` | Links or copies the skill into `~/.claude/skills`, `~/.pi/agent/skills`, and `$CODEX_HOME/skills` (default `~/.codex/skills`) |
-| `tools/` | Extraction and checking scripts, and the briefs used to distil and verify the references |
+| `tools/` | Extraction, checking and review scripts, and the briefs used to distil, verify and review the references |
+| `docs/` | [How the skill is made](docs/pipeline.md), the [review fix log](docs/review-fixes.md) and the [list of errors in the book](docs/pastabos-del-gramatikos-2024.docx) for its authors |
 | `source/`, `build/` | Not in the repository: the grammar PDF and the text extracted from it (see below) |
 
 ## Install
@@ -57,6 +58,7 @@ tools/extract.sh                                   # PDF -> build/book/*.txt
 python3 -I tools/check_forms.py   lithuanian-grammar/references/nouns.md   # unmatched forms and stress marks
 python3 -I tools/check_phrases.py lithuanian-grammar/references/nouns.md   # missing phrases and pages to inspect
 python3 -I tools/find_in_book.py "sakė jis"        # locate a phrase, even if letter-spaced in the book
+python3 -I tools/print_page.py 180                 # text of a book page
 tools/render_page.sh 180                           # page image, for checking tables
 ```
 
@@ -72,5 +74,6 @@ check cell boundaries, letter spacing, shortened quotations, and phonetic symbol
 the book’s private font encoding.
 
 Run `python3 -I -m unittest discover -s tests` for the offline regression suite. It exercises the
-installer in temporary home directories, source handling, page rendering and both reference checkers.
+installer in temporary home directories, source handling, page rendering, both reference checkers and
+the review tools. [How the skill is made](docs/pipeline.md) explains how to repeat a review.
 The [review fix log](docs/review-fixes.md) records each correction and its book pages.
