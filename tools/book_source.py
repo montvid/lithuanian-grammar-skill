@@ -93,6 +93,14 @@ def book_directory():
     return generation
 
 
+def book_file(name):
+    """Return one product of the current generation, or stop with a rebuild hint."""
+    path = book_directory() / name
+    if not path.is_file():
+        raise SystemExit(f"No {name} in the extracted book. {REBUILD}")
+    return path
+
+
 def publish(work):
     products = work / "products"
     source_digest = sha256(work / "source.pdf")

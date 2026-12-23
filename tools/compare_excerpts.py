@@ -1,0 +1,196 @@
+"""Compare every italic excerpt with the closest passage of the book.
+
+usage: compare_excerpts.py [--out DIR] <reference.md> [<reference.md> ...]
+
+Writes DIR/<name>.txt for each file (default DIR: build/fidelity/known), with
+one line for each excerpt that needs a look:
+
+  altered  the closest passage has other words or word forms
+  omitted  the passage has the same words with more words between them
+  absent   the book has no similar passage
+  badpage  two or more words are printed, but on none of the pages cited for them
+
+Excerpts marked [+] are skipped. The cited pages are those on the line and in
+the headings above it. A shortened quotation shows up as omitted.
+"""
+import argparse
+from collections import Counter, defaultdict
+from difflib import SequenceMatcher
+from pathlib import Path
+import re
+import sys
+import unicodedata
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from book_source import ROOT, book_file
+from book_text import REMOVE_JOIN, TOKEN, italic_spans, pages, phrase_words, reference_text
+from check_phrases import ENGLISH
+
+
+KINDS = ('altered', 'omitted', 'absent', 'badpage')
+CITATION = re.compile(r'\bpp?\.\s*(\d+(?:\s*[–-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–-]\s*\d+)?)*)')
+PAGE_RANGE = re.compile(r'(\d+)(?:\s*[–-]\s*(\d+))?')
+SEPARATOR = re.compile(r'/|;|…|\.\.\.|[()\[\]→=:≈<>⇨↔~]')
+RUNNING_HEAD = re.compile(r'(?:\d+\s*)?(?:I|II|III|IV)\.\s+(?:FONETIKA|MORFOLOGIJA|ŽODŽIŲ DARYBA|SINTAKSĖ)\.')
+# A dash with spaces can also separate two words, so each pattern is tried by itself.
+HYPHENATED = (re.compile(r'[^\W\d_]+(?:-\n?[^\W\d_]+)+'), re.compile(r'[^\W\d_]+(?:\s?[-–]\s?[^\W\d_]+)+'))
+
+
+class Book:
+    """The whole book as one sequence of words, with the printed page of each."""
+
+    def __init__(self, path):
+        self.words, self.page_of = [], []
+        self.places = defaultdict(list)
+        self.hyphenated = defaultdict(set)      # 'aeroklubas' printed as 'aero-klubas'
+        for number, _, text in pages(path):
+            lines = text.splitlines()
+            body = '\n'.join(line for i, line in enumerate(lines)
+                             if i > 2 or not RUNNING_HEAD.match(line.strip()))
+            for match in TOKEN.finditer(body):
+                word = REMOVE_JOIN.sub('', match[0]).lower()
+                self.places[word].append(len(self.words))
+                self.words.append(word)
+                self.page_of.append(number)
+            for pattern in HYPHENATED:
+                for match in pattern.finditer(text):
+                    self.hyphenated[re.sub(r'[-–\s]', '', match[0]).lower()].add(number)
+
+    def pages_with(self, words):
+        """Printed pages on which the words follow one another."""
+        if len(words) == 1:
+            found = {self.page_of[i] for i in self.places.get(words[0], ())}
+            return found | self.hyphenated.get(words[0], set())
+        rare = min(words, key=lambda word: len(self.places.get(word, ())))
+        offset, found = words.index(rare), set()
+        for i in self.places.get(rare, ()):
+            start, end = i - offset, i - offset + len(words)
+            if start >= 0 and self.words[start:end] == words:
+                found.update((self.page_of[start], self.page_of[end-1]))
+        return found
+
+    def closest(self, words):
+        """Return (number of shared words, start, end) of the most similar passage."""
+        counts = {word: len(self.places.get(word, ())) for word in words}
+        anchors = [word for word in sorted(counts, key=lambda word: (counts[word], word))
+                   if 0 < counts[word] <= 400][:4]
+        best, seen = None, set()
+        for anchor in anchors:
+            for i in self.places[anchor]:
+                low = max(0, i - 2*len(words) - 6)
+                if (anchor, low // 4) in seen:
+                    continue
+                seen.add((anchor, low // 4))
+                window = self.words[low:i + 2*len(words) + 8]
+                blocks = [block for block in SequenceMatcher(None, words, window, autojunk=False).get_matching_blocks()
+                          if block.size]
+                if not blocks:
+                    continue
+                first, last = blocks[0], blocks[-1]
+                rank = sum(block.size for block in blocks), first.b - last.b - last.size
+                if best is None or rank > best[0]:
+                    # Widen the passage to show what the book has at either edge.
+                    start = max(0, first.b - first.a)
+                    end = min(len(window), last.b + len(words) - last.a)
+                    best = rank, low + start, low + end
+        return best and (best[0][0], best[1], best[2])
+
+
+def cited_pages(text):
+    found = set()
+    for citation in CITATION.finditer(text):
+        for first, last in PAGE_RANGE.findall(citation[1]):
+            last = last or first
+            if int(last) < int(first):          # 575–8 means 575–578
+                last = first[:-len(last)] + last
+            found.update(range(int(first), min(int(last), int(first) + 80) + 1))
+    return found
+
+
+def page_list(numbers):
+    numbers = sorted(numbers)
+    return ', '.join(map(str, numbers[:12])) + (' …' if len(numbers) > 12 else '')
+
+
+def difference(book, words):
+    """Classify an excerpt that the book does not print word for word."""
+    if len(words) == 1:
+        return 'absent', 'the word is not in the book', ''
+    match = book.closest(words)
+    if match is None or match[0] < max(2, len(words) / 2):
+        return 'absent', 'no similar passage', ''
+    _, start, end = match
+    passage = book.words[start:end]
+    changes = [(kind, ' '.join(words[a:b]), ' '.join(passage[c:d]))
+               for kind, a, b, c, d in SequenceMatcher(None, words, passage, autojunk=False).get_opcodes()
+               if kind != 'equal']
+    page, shown = f'p. {book.page_of[start]}', ' '.join(passage)[:220]
+    if all(kind == 'insert' for kind, _, _ in changes):
+        return 'omitted', page, shown
+    changed = '; '.join(f'[{old}] → [{new}]' for kind, old, new in changes if kind != 'insert')
+    return 'altered', f'{page} {changed}', shown
+
+
+def excerpts(line):
+    """Yield (text, words) for the Lithuanian parts of each italic span."""
+    for _, end, span in italic_spans(line):
+        if re.match(r'[*_]{0,2}\s*\[\+\]', line[end:]):
+            continue
+        for piece in SEPARATOR.split(span):
+            words = phrase_words(piece)
+            if len(words) > 1 and sum(word in ENGLISH for word in words) * 2 < len(words):
+                yield piece.strip(), words
+
+
+def review(text, book):
+    """Return the number of excerpts and a row for each one that needs a look."""
+    count, rows = 0, []
+    section, heading = set(), set()
+    for n, line in enumerate(unicodedata.normalize('NFC', text).splitlines(), 1):
+        mark = re.match(r'(#+)\s', line)
+        if mark:
+            here = cited_pages(line)
+            if len(mark[1]) <= 2:
+                section = here
+            heading = here or section
+            continue
+        cited = cited_pages(line) | heading | section
+        for piece, words in excerpts(line):
+            count += 1
+            parts = [(piece, words)]
+            if ',' in piece and not book.pages_with(words):
+                parts = [(part.strip(), phrase_words(part)) for part in piece.split(',') if phrase_words(part)]
+            for part, part_words in parts:
+                printed = book.pages_with(part_words)
+                if not printed and '-' in part:
+                    printed = book.hyphenated.get(''.join(part_words), set())
+                if not printed:
+                    rows.append((n, part, *difference(book, part_words)))
+                elif len(part_words) > 1 and cited and not printed & cited:
+                    rows.append((n, part, 'badpage', f'cited {page_list(cited)}', f'printed on {page_list(printed)}'))
+    return count, rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument('references', nargs='+', type=Path)
+    parser.add_argument('--out', type=Path, default=ROOT / 'build' / 'fidelity' / 'known', metavar='DIR',
+                        help='folder for the lists (default: build/fidelity/known)')
+    args = parser.parse_args()
+    texts = [(path, reference_text(path)) for path in args.references]
+    book = Book(book_file('plain_raw.txt'))
+    args.out.mkdir(parents=True, exist_ok=True)
+    for path, text in texts:
+        total, rows = review(text, book)
+        counts = Counter(row[2] for row in rows)
+        (args.out / f'{path.stem}.txt').write_text(
+            ''.join(f'line {n} [{kind}] {part} | {detail} | {passage}\n' for n, part, kind, detail, passage in rows),
+            encoding='utf-8')
+        print(f'{path.name}: {total} excerpts, ' + ', '.join(f'{counts[kind]} {kind}' for kind in KINDS))
+
+
+if __name__ == '__main__':
+    try:
+        main()
+    except (OSError, ValueError) as error:
+        sys.exit(f'{Path(__file__).name}: {error}')
