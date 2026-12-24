@@ -36,28 +36,41 @@ def field(name, finding):
     return match[1] if match else ''
 
 
-def missing(quotation, *places):
-    """Return the parts of a quotation that stand in none of the places."""
-    return [part.strip()[:60] for part in BREAK.split(quotation)
-            if len(letters(part)) >= 12 and not any(letters(part) in place for place in places)]
+def missing(quotation, matches):
+    """Return the parts of a quotation that fail the location check."""
+    for part in BREAK.split(quotation):
+        needle = letters(part)
+        if len(needle) >= 12 and not matches(needle):
+            yield part.strip()[:60]
+
+
+def on_page(needle, page, book):
+    text = book.get(page, '')
+    if not text:
+        return False
+    # Each side of a page break is shorter than the quotation, so a match
+    # across a break must include characters from the cited page.
+    edge = len(needle) - 1
+    return (needle in text
+            or needle in book.get(page - 1, '')[-edge:] + text[:edge]
+            or needle in text[-edge:] + book.get(page + 1, '')[:edge])
 
 
 def problems(finding, lines, book):
     header = finding.splitlines()[0].split('·')[0]
-    near = []
+    ranges = []
     for first, last in re.findall(r'(\d+)(?:\s*[–-]\s*(\d+))?', header):
-        near.extend(lines[max(0, int(first) - 2):int(last or first) + 1])
-    here = letters('\n'.join(near))
-    for part in missing(field('SKILL:', finding), here):
+        start, stop = int(first), int(last or first)
+        if 1 <= start <= stop <= len(lines):
+            ranges.append(letters('\n'.join(lines[start-1:stop])))
+    for part in missing(field('SKILL:', finding), lambda s: any(s in text for text in ranges)):
         yield f'not on that line: {part}'
     page = None
     for match in PAGE_OR_QUOTATION.finditer(field('BOOK', finding)):
         if match[1]:
             page = int(match[1])
         elif page is not None:
-            # A sentence can start on the page before or run over to the next one.
-            before, on, after = (book.get(n, '') for n in (page - 1, page, page + 1))
-            for part in missing(match[2], before + on, on + after):
+            for part in missing(match[2], lambda s: on_page(s, page, book)):
                 yield f'not on p. {page}: {part}'
 
 

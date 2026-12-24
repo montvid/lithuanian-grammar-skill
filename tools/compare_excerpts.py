@@ -1,4 +1,4 @@
-"""Compare every italic excerpt with the closest passage of the book.
+"""Compare italic Lithuanian examples, including words and headings, with the book.
 
 usage: compare_excerpts.py [--out DIR] <reference.md> [<reference.md> ...]
 
@@ -9,9 +9,11 @@ one line for each excerpt that needs a look:
   omitted  the passage has the same words with more words between them
   absent   the book has no similar passage
   badpage  two or more words are printed, but on none of the pages cited for them
+  review   the raw words match, but the page layout does not confirm the phrase
 
-Excerpts marked [+] are skipped. The cited pages are those on the line and in
-the headings above it. A shortened quotation shows up as omitted.
+Skip [+] additions and likely English glosses. Prefer the citation attached
+to the example, then a line citation, then the nearest enclosing heading.
+A shortened quotation shows up as omitted.
 """
 import argparse
 from collections import Counter, defaultdict
@@ -23,11 +25,11 @@ import unicodedata
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from book_source import ROOT, book_file
-from book_text import REMOVE_JOIN, TOKEN, italic_spans, pages, phrase_words, reference_text
+from book_text import REMOVE_JOIN, TOKEN, italic_spans, pages, phrase_pages, phrase_words, reference_text
 from check_phrases import ENGLISH
 
 
-KINDS = ('altered', 'omitted', 'absent', 'badpage')
+KINDS = ('altered', 'omitted', 'absent', 'badpage', 'review')
 CITATION = re.compile(r'\bpp?\.\s*(\d+(?:\s*[–-]\s*\d+)?(?:\s*,\s*\d+(?:\s*[–-]\s*\d+)?)*)')
 PAGE_RANGE = re.compile(r'(\d+)(?:\s*[–-]\s*(\d+))?')
 SEPARATOR = re.compile(r'/|;|…|\.\.\.|[()\[\]→=:≈<>⇨↔~]')
@@ -41,6 +43,7 @@ class Book:
 
     def __init__(self, path):
         self.words, self.page_of = [], []
+        self.layout = {p.number: p for p in phrase_pages(path.parent)}
         self.places = defaultdict(list)
         self.hyphenated = defaultdict(set)      # 'aeroklubas' printed as 'aero-klubas'
         for number, _, text in pages(path):
@@ -56,18 +59,33 @@ class Book:
                 for match in pattern.finditer(text):
                     self.hyphenated[re.sub(r'[-–\s]', '', match[0]).lower()].add(number)
 
+    def confirmed(self, start, words):
+        """Check each page of a match without losing prose across a page break."""
+        first = self.page_of[start]
+        last = self.page_of[start + len(words) - 1]
+        if first == last:
+            parts = [(first, words)]
+        elif first is not None and last == first + 1:
+            split = self.page_of.index(last, start) - start
+            parts = [(first, words[:split]), (last, words[split:])]
+        else:
+            return False
+        return all(page in self.layout and self.layout[page].status(' ' + ' '.join(part) + ' ') == 'confirmed'
+                   for page, part in parts)
+
     def pages_with(self, words):
-        """Printed pages on which the words follow one another."""
+        """Return confirmed pages and pages needing visual inspection."""
         if len(words) == 1:
             found = {self.page_of[i] for i in self.places.get(words[0], ())}
-            return found | self.hyphenated.get(words[0], set())
+            return found | self.hyphenated.get(words[0], set()), set()
         rare = min(words, key=lambda word: len(self.places.get(word, ())))
-        offset, found = words.index(rare), set()
+        offset, found, review = words.index(rare), set(), set()
         for i in self.places.get(rare, ()):
             start, end = i - offset, i - offset + len(words)
             if start >= 0 and self.words[start:end] == words:
-                found.update((self.page_of[start], self.page_of[end-1]))
-        return found
+                matches = found if self.confirmed(start, words) else review
+                matches.update((self.page_of[start], self.page_of[end-1]))
+        return found, review - found
 
     def closest(self, words):
         """Return (number of shared words, start, end) of the most similar passage."""
@@ -132,42 +150,54 @@ def difference(book, words):
 
 
 def excerpts(line):
-    """Yield (text, words) for the Lithuanian parts of each italic span."""
+    """Keep the position of each span so its citation stays with the example."""
     for _, end, span in italic_spans(line):
         if re.match(r'[*_]{0,2}\s*\[\+\]', line[end:]):
             continue
         for piece in SEPARATOR.split(span):
             words = phrase_words(piece)
-            if len(words) > 1 and sum(word in ENGLISH for word in words) * 2 < len(words):
-                yield piece.strip(), words
+            if words and sum(word in ENGLISH for word in words) * 2 < len(words):
+                yield end, piece.strip(), words
+
+
+def compare_part(book, part, words, cited):
+    printed, uncertain = book.pages_with(words)
+    if not printed and not uncertain and ',' in part:
+        for item in part.split(','):
+            item_words = phrase_words(item)
+            if item_words:
+                yield from compare_part(book, item.strip(), item_words, cited)
+        return
+    if not printed and not uncertain and '-' in part:
+        printed = book.hyphenated.get(''.join(words), set())
+    if uncertain and (not printed or (uncertain & cited and not printed & cited)):
+        yield part, 'review', f'check layout on {page_list(uncertain)}', ''
+    elif not printed:
+        yield part, *difference(book, words)
+    elif len(words) > 1 and cited and not printed & cited:
+        yield part, 'badpage', f'cited {page_list(cited)}', f'printed on {page_list(printed)}'
 
 
 def review(text, book):
     """Return the number of excerpts and a row for each one that needs a look."""
     count, rows = 0, []
-    section, heading = set(), set()
+    headings = []
     for n, line in enumerate(unicodedata.normalize('NFC', text).splitlines(), 1):
         mark = re.match(r'(#+)\s', line)
+        here = cited_pages(line)
         if mark:
-            here = cited_pages(line)
-            if len(mark[1]) <= 2:
-                section = here
-            heading = here or section
-            continue
-        cited = cited_pages(line) | heading | section
-        for piece, words in excerpts(line):
+            depth = len(mark[1])
+            while headings and headings[-1][0] >= depth:
+                headings.pop()
+            if here:
+                headings.append((depth, here))
+        fallback = here or (headings[-1][1] if headings else set())
+        for end, piece, words in excerpts(line):
             count += 1
-            parts = [(piece, words)]
-            if ',' in piece and not book.pages_with(words):
-                parts = [(part.strip(), phrase_words(part)) for part in piece.split(',') if phrase_words(part)]
-            for part, part_words in parts:
-                printed = book.pages_with(part_words)
-                if not printed and '-' in part:
-                    printed = book.hyphenated.get(''.join(part_words), set())
-                if not printed:
-                    rows.append((n, part, *difference(book, part_words)))
-                elif len(part_words) > 1 and cited and not printed & cited:
-                    rows.append((n, part, 'badpage', f'cited {page_list(cited)}', f'printed on {page_list(printed)}'))
+            attached = CITATION.match(line[end:].lstrip(' \t*_,.()'))
+            cited = cited_pages(attached[0]) if attached else fallback
+            for result in compare_part(book, piece, words, cited):
+                rows.append((n, *result))
     return count, rows
 
 

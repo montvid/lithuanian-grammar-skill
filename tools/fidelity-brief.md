@@ -26,11 +26,12 @@ All paths below are relative to the repository root. The reference files are in 
 
 ## Already compared by a script
 
-`tools/compare_excerpts.py` has compared every italic example with the book. Its results are in
-build/fidelity/known/, one `.txt` file for each file of the skill (altered = other words than the book; omitted =
-shortened; absent = not in the book; badpage = printed on other pages than cited). Skim the list and do not report
-the same items, unless you can add something important, for example that an altered example now illustrates the
-wrong rule.
+`tools/compare_excerpts.py` scans italic examples, including individual words and headings. It skips likely
+English glosses and examples followed by `[+]`. Look in `build/fidelity/known/` for the corresponding `.txt`
+file. The labels `altered`, `omitted` and `absent` describe possible differences from the extracted text.
+`badpage` flags a phrase outside the cited pages. For `review`, open the page image and check whether
+the words form one phrase or belong to separate table cells. Report a confirmed difference that affects
+the rule or its example. A flag by itself is insufficient evidence.
 
 ## What to look for
 
@@ -80,6 +81,10 @@ Append each confirmed finding at once to build/fidelity/, in a file with the nam
 - low: a page number or a small imprecision.
 
 Run `python3 -I tools/check_findings.py build/fidelity/<file>` and correct each quotation that it does not find.
+The checker verifies the locations of longer quotations. Read the surrounding passage, the relevant table
+headings and footnotes before deciding what the words support. Check the detailed entry as well as the
+summary. Keep optional clarifications separate from corrections. If the skill faithfully reproduces an
+apparent inconsistency in the book, preserve the printed reading and record both passages in a source note.
 
 End the file with one line: `CHECKED: <sections checked> / NOT CHECKED: <sections or tables you could not check>`.
 
