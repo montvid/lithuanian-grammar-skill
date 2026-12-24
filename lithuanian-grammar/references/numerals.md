@@ -69,7 +69,7 @@ The book's statements — 1–9 agree with the noun, 10 and up govern the geniti
 | Last word of the numeral | Noun form | Examples [+] |
 |---|---|---|
 | *vienas, viena* (1, 21, 31, 101…) | singular, same case and gender as the numeral | *vienas euras, dvidešimt viena diena, be vieno euro* |
-| *du…devyni / dvi…devynios* (2–9, 22–29, 102…) | plural, same case and gender as the numeral | *du eurai, penkios dienos, su trimis draugais, dvidešimt dviejų metų* |
+| *du…devyni / dvi…devynios* (2–9, 22–29, 102…) | plural, same case and gender as the numeral | *du eurai* (p. 524), *penkios dienos, su trimis draugais* [+] |
 | *dešimt, vienuolika…devyniolika, dvidešimt…devyniasdešimt* | genitive plural | *dešimt eurų, dvylika dienų, trisdešimt mokinių* |
 | *šimtas, tūkstantis, milijonas, milijardas, nulis* | genitive plural | *šimtas eurų, du tūkstančiai žmonių, penki milijonai eurų* |
 | *pusantro* | genitive (p. 209) | *per pusantro mėnesio, pusantro kilogramo miltų* (pp. 208–209) |
@@ -84,6 +84,7 @@ The book's statements — 1–9 agree with the noun, 10 and up govern the geniti
 - Nom m/f: dveji/dvejos, treji/trejos, ketveri/ketverios, penkeri/penkerios, šešeri/šešerios, septyneri/septynerios, aštuoneri/aštuonerios, devyneri/devynerios.
 - *vieni, vienos* with plural-only nouns is the preferred (main) form; *vieneri, vienerios* (formed by analogy) is a secondary norm variant `*` — both are accepted; prefer *vieni, vienos*. Example: *Ketverios vestuvės ir vienerios laidotuvės*.
 - Compounds: *septyniasdešimt penkerių metų vyras; trisdešimt ketverios kelnės ir trisdešimt treji marškiniai* (numeral + plural-form last component agreeing with the noun).
+- For age 22, the final “two” takes the plural numeral form with *metai*. Compare *Sūnui jau dveji metai* (p. 620) with *dvidešimt dvejų metų* [+] (pp. 173, 205–206).
 
 ### Declension (29 lentelė, p. 206–207; verified)
 Masc (fem in brackets differs only by -ios/-os-type endings):

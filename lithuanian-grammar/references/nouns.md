@@ -219,7 +219,7 @@ Five declensions (linksniuotės), 14 paradigms. Stem is seen in dat pl (*vyr-a-m
 - Gen pl rule: see section 7.
 
 ### Mixed i / (i)a stems (table 15, p. 184): *krikščionis*, *ligonis*
-Words in -(i)onis, -(i)uonis (*krikščionis, palikuonis, geluonis, ligonis*) are mixed: sg more often like I declension (*brolis*), with some i-stem forms; pl i-stem, with
+Words in *-(i)onis, -(i)uonis* such as *krikščionis*, *palikuonis* and *geluonis* can mix stems. Singular forms more often follow declension I (*brolis*), with some i-stem forms. Plurals retain i-stem forms alongside
 I-declension variants (*krikščionys / krikščioniai*). For *palikuonis* the standard dictionary gives gen sg *-ies*, so the book says it should decline as an i-stem;
 *geluonis* has both *-ies* and *-io* (p. 183). Opinions on the standard forms differ. For *krikščionis* the proposals are the older i-stem forms, or a I-declension singular
 with an i-stem plural. Free styles can use forms of both stems (pp. 183–184).
@@ -232,7 +232,7 @@ with an i-stem plural. Free styles can use forms of both stems (pp. 183–184).
 | Įn. | krikščioniu / krikščionimi | ligoniu | krikščionimis | ligoniais |
 | Vt. | *krikščionyje | *ligonyje | *krikščionyse / krikščioniuose | *ligoniuose |
 | Š. | krikščioni / krikščionie | ligoni | krikščionys / krikščioniai | ligoniai / *ligonys |
-- *ligonis* is normally I declension; i-stem *ligonys, ligonims* still occur in journalism/fiction.
+- *ligonis* normally follows declension I in both numbers (*ligoniai* and *ligoniams*). The very rare i-stem forms *ligonys* and *ligonims* still occur in journalism and fiction (pp. 180, 183–184).
 
 ### IV declension (u / (i)u), paradigms 11–12 (table 16, p. 185)
 | Case | 11 sg *sūnus* | 12 sg *karalius* | 11 pl *sūnus* | 12 pl *karalius* |

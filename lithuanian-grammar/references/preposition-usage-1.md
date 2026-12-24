@@ -85,7 +85,7 @@ Main:
 Main:
 - 1 External, objective cause: *dėl blogo oro*, *dėl sugedusio automobilio*, *dėl mūsų pačių aplaidumo*, *dėl skubėjimo*, *dėl vairavimo neblaiviam* (žr. dar iš, 5; nuo, 5; per, 5)
 - 2 Cause with shades of purpose / destination / concession: *ramybės dėlei nutylėjau*, *atsargumo dėlei*, *dėl manęs*, *dėl savo vaiko*, *ne dėl atlyginimo*, *dėl ateities*, *varžėmės dėl pirmos vietos*, *dėl pasaulio čempiono vardo* (žr. dar už + acc, 1.1); concessive: *dėl kelių grybų … nesilanksto*, *dėl takelio*, *dėl kelių kilometrų*
-- 3 Object of mental action with "regarding" shade: *tariamasi dėl tiekimo*, *sukti sau galvos dėl tokių smulkmenų*, *pasikeista nuomonėmis dėl mokyklos statybos*, *džiaugiuosi dėl rankinio komandos*, *kreipsis į teismą dėl baudos panaikinimo* (plg. apie, 2)
+- 3 Object of mental action with a sense of “regarding”. The first group on p. 552 includes *tariamasi dėl tiekimo*, *sukti sau galvos dėl tokių smulkmenų*, *pasikeista nuomonėmis dėl mokyklos statybos* (plg. apie, 2). The next paragraph gives *džiaugiuosi dėl rankinio komandos* and *kreipsis į teismą dėl baudos panaikinimo* (p. 553).
 - 4 Syncretic state-content + cause: *įkyrūs dėl nuolatinio krankimo*, *žavios dėl nerangumo*, *patrauklus dėl savo išorės* (plg. įnagininkas, 14); *gėda visam kolektyvui dėl tokio jo komentaro* (plg. kilmininkas, 4)
 Not government-related:
 - 5 Topic-marking constructions: *O dėl gatvės pavadinimo, tai …*; *O dėl gražumo gražus.*

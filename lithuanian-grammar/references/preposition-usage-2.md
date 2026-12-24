@@ -94,7 +94,12 @@ Main:
 ## prie + gen (p. 573–575)
 Main:
 - **1 Place**
-  - 1.1 location/action near: *sėdėti prie židinio*, *prie pat prekybos centro*, *prie mamų* (plg. prep greta 1; šalia 1; netoli 1; žr. dar prep pagal 1.1; palei 1.1); *prie jos namo*, *prie staliuko*, *prie vyriškio*, *prie miškelio* (žr. dar prep ties 1.1); *prie stalo* (žr. dar prep už + gen 1.1)
+  - 1.1 Location or action near something (p. 573)
+    - *sėdėti prie židinio*, *prie pat prekybos centro*, *prie mamų* (plg. prep greta 1, šalia 1, netoli 1. Žr. dar prep pagal 1.1, palei 1.1)
+    - *prie jos namo* (žr. dar prep ties 1.1)
+    - *prie stalo* (žr. dar prep už + gen 1.1)
+    - *prie staliuko*
+    - *prie vyriškio*, *prie miškelio* (žr. dar prep ties 1.1)
   - 1.2 direction toward: *priėjo prie durų*, *artėjame prie miesto*, *prie krantinės*, *prie kaktos* (plg. prep artyn 1)
   - 1.3 place with belonging: *prie to karaliaus sodininku*, *prie tėvo dirbtuvėse* (žr. dar prep pas 1)
   - 1.4 place of activity connected with an object: *darbuotis prie šieno*, *prie gyvulių*, *prie knygų*

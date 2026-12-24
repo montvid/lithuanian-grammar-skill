@@ -102,7 +102,7 @@ A short Lithuanian e-mail, written in pi with and without the skill, showed the 
 
 The third round, the fidelity review, had four steps:
 
-1. A script compared all 6,722 Lithuanian excerpts with the book’s text.
+1. The script used then compared 6,722 multiword excerpts with the book’s text.
 2. Fourteen read-only agents read each section against its cited pages, following the [fidelity brief](../tools/fidelity-brief.md). They looked for wrong rules, forms, labels and pages, lost conditions, and additions without `[+]`.
 3. The main session read each high and medium finding on the page again.
 4. The fixes were made. Then both checkers and all tests ran again, and the whole diff was read.
@@ -122,15 +122,30 @@ The checks also turned up mistakes in the book itself. The references keep the b
 | Search | `python3 -I tools/find_in_book.py "sakė jis"` | Gives the line or the printed page. |
 | Page text | `python3 -I tools/print_page.py 522 524` | Read the passage and its footnotes. |
 | Page image | `tools/render_page.sh 180` | Compare tables cell by cell. |
-| Tests | `python3 -I -m unittest discover -s tests` | All pass. |
+| Tests | `python3 -I -m unittest discover -s tests` | All pass. The printed-page test skips without the extracted book. |
 
 The checkers report but do not decide. They also flag English words, endings and shortened quotations, so someone has to judge each list.
+
+### Check proofreading behavior
+
+The automated tests check the files. To check how an agent applies the skill, invoke it in a fresh conversation and ask it to proofread each item independently, preserve valid wording and explain any changes. Give it only the first column, then compare its response with the other columns.
+
+| Input | Expected result | Printed pages |
+|---|---|---|
+| *ieškoti pirštinių* | Keep the genitive. | 525, 683 |
+| *Nerašau knygą.* [+] | Correct to *Nerašau knygos.* | 228 |
+| *Namas, suręstas iš įmirkytų rąstų, atrodė patikimai.* | Keep both commas. | 686 |
+| *Ketinimus pailsėti vasarą Palangoje teko atidėti.* | Keep the sentence without commas. | 688 |
+| *dvidešimt dviejų metų* [+] (age 22) | Correct to *dvidešimt dvejų metų* [+]. | 173, 206, 620 |
+| *Knygoje pastabas galima žymėtis tik su pieštuku.* | Accept the construction with *su*. | 580, 590 |
+
+Record the agent, model, skill revision and any unexpected edits. A failure can come from the agent missing a reference or from an inaccurate rule. Check which happened before changing the skill.
 
 ## Change a rule
 
 1. Find the passage in the book and open its page image.
 2. Edit the reference. Edit `SKILL.md` too if it states the same rule.
-3. Run both checkers on each edited file, then the tests.
+3. Run both checkers on each edited file, then the tests. For a recurring error, add a case to [the skill tests](../tests/test_skill_content.py). Include a valid example that a proofreader should leave alone. Use the printed page for quotations and mark derived examples `[+]`.
 4. Add the correction and its printed page to the [fix log](review-fixes.md).
 5. Commit on a branch and merge it into `main`.
 
@@ -146,9 +161,19 @@ Run it again after many edits, for example. Its files go to `build/fidelity/`, w
    python3 -I tools/compare_excerpts.py lithuanian-grammar/SKILL.md lithuanian-grammar/references/*.md
    ```
 
+   The checker includes single words and headings. For phrases it prefers a citation immediately following the example, then a citation on the same line, then the closest enclosing heading with pages. Inspect `review` entries on the page image. Text extraction can merge adjacent columns.
+
 2. Give each agent one to three files and the [fidelity brief](../tools/fidelity-brief.md). It writes its findings to `build/fidelity/`.
-3. Run `python3 -I tools/check_findings.py build/fidelity/*.md`. It shows quotations that are not on the stated line or page. Then read each high and medium finding on its page.
-4. Put the accepted fixes in an edit list. Test it with `python3 -I tools/apply_edits.py --dry-run <list>`, then run it without `--dry-run`. If one edit does not fit, none is written.
+3. Run `python3 -I tools/check_findings.py build/fidelity/*.md`. Each checked passage must occur on the named line or range and each book quotation must overlap its cited page. Parts shorter than 12 letters need manual checking. Read the surrounding text and footnotes before accepting a correction.
+4. Put the accepted fixes in an edit list. Test it with `python3 -I tools/apply_edits.py --dry-run <list>`, then run it without `--dry-run`. Use the original line numbers. For deletion, include the entire expected line after the second separator, including its indentation. The old `DELETE =>` syntax is rejected.
+
+   ```text
+   @@ lithuanian-grammar/references/nouns.md
+   L57 | old phrase => new phrase
+   L60 | DELETE | complete line to remove
+   ```
+
+   The script validates every edit and stages the complete new files before replacing any target. It keeps a hard link to each original and rolls back earlier replacements on a later failure. If restoration fails, the error gives the saved original’s path. Each replacement is atomic. A forced stop or power loss can interrupt a multi-file batch, so inspect the diff after an interruption.
 5. Continue with step 3 of [Change a rule](#change-a-rule), and read the whole diff before the commit.
 
 ## Move to a new edition

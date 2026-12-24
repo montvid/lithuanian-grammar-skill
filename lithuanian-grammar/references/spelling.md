@@ -28,7 +28,7 @@ Answers: which letter to write (a/ą, e/ę/ė, i/y/į, u/ū/ų, i as softness ma
 
 ## Vowels meeting (hiatus) and j (pp. 48, 85–86, 94)
 - Two vowels in a row are normally both kept: *prisiirti, paašaroti, juodaakė, paobuoliauti, neateiti, prieaugis, storaodis*; across words: *po oda, su ūžesiu, nuo atidarymo, kada atvažiuosi*; loans: *zoologija, vakuumas, aerozolis, teatras, ideologija, neutrali, virtuozas, aleutas, eksploatuoti, poetas, aktualija, duodenitas*.
-- Contracted standard forms include *nėra* (< ne yra), *nesu* (< ne esu), *nesti* (< ne esti), *neiti, neina* (< ne eiti, ne eina), *amžinatilsį* (< amžiną atilsį), *pasilsėti, pasilsi, pasilsėjo* (< pasiilsėti...) (pp. 84, 86).
+- **Contraction** combines different sounds (*ne yra → nėra*). **Elision** drops one of two identical vowels (*ne esu → nesu*, *ne esti → nesti*, *ne eiti → neiti*, *amžiną atilsį → amžinatilsį*, p. 84). Other exceptions to keeping both vowels include *neina* and *pasilsėti, pasilsi, pasilsėjo* (p. 86).
 - A [j] pronounced (inserted) between i and another vowel in loans has no letter in the book's spellings: *dialogas, entuziazmas, sociumas, čempionas, biologas, dieta, klientas, naivus, eseistas, altruizmas, heroika*; at the stem-ending join of declinable words: *Maria, Matias* (pronounced with an inserted j; spelled without j between i and a).
 - Word-initial *ie-* (also after a prefix or reflexive particle) is pronounced with j but written without: *ietis, ieva, ieško, paieškos, suieškoti*. Only a few words keep written j: *jie, jiedu, jiedvi, jievaras, Jieznas, jiezniškis, Jiesia* (p. 94).
 - Forms such as *rytoj, tuoj, sudiev, kairėn, anądien* are written as shown. *Šiandie* is a shortened *šiandien* (p. 84). Shortened locatives such as *Vilniuj, erdvėj, medyj* belong to spoken language; the full forms are *Vilniuje, erdvėje, medyje* (p. 177). Before a pause, the final **j** in *rytoj, Vilniuj* and **v** in *sudiev* sound vowel-like (pp. 74–75, 94).
@@ -72,5 +72,5 @@ Pages 95–96 show spoken syllable boundaries in ordinary spelling (*lais-tau, o
 - pp. 42–43, 167: A final long [eː] in an indeclinable loan is written **ė**, as in *ateljė, esė*. Other indeclinable loans have different final vowels, as in *tango, taksi*.
 - p. 59–60: spelling follows morphology, not assimilated pronunciation (*lipdavo*).
 - pp. 86–87: Write both consonants where a prefix meets the root (*perrašymas*) or two compound parts meet (*puoddangtis*). Write one consonant in verb forms such as *vėsta* and in adapted loans such as *klasė*. Some transparent loans retain both, as in *siurrealizmas*.
-- pp. 84, 86: *nėra, nesu, neiti, neina, pasilsėti* are standard contracted forms.
+- Standard exceptions to keeping both vowels include *nėra*, *nesu*, *neiti*, *neina* and *pasilsėti* (pp. 84, 86).
 - p. 94: j before initial *ie-* not written (exceptions: *jie*, *jiedu*, *jiedvi*...).

@@ -421,3 +421,35 @@ All 61 tests passed. Both checkers ran on the core skill and all 24 references. 
 A script compared each finding, altered quotation and invented example with the corrected files. The word-level diff was then read in full. Two forms, *šaukiantis* and *šaukianti*, lost their `[+]` because p. 252 prints them. The other earlier additions keep the mark.
 
 Low-severity findings had one reader. The long tables of case and preposition meanings (pp. 522–590) were compared with the extracted text, and only a few of their pages were viewed as images.
+
+## Follow-up to the December 23 review
+
+The follow-up checked 17 content findings against the printed pages of the 2024 edition. Ten corrections follow directly from the text or table layout. The age example applies the book’s rule to a new number and carries `[+]`.
+
+| File | Printed pages | Correction |
+|---|---|---|
+| [Core skill](../lithuanian-grammar/SKILL.md) | 228–229, 525–526, 670, 683 | Limited the switch under direct negation to accusative objects. Kept the governed cases in *ieškoti pirštinių* and *rūpintis tėvais*. |
+| [Core skill](../lithuanian-grammar/SKILL.md) | 527, 529, 535–536, 679 | Distinguished subject and object infinitives under negation. The peripheral case is accusative for the former and genitive for the latter. |
+| [Core skill](../lithuanian-grammar/SKILL.md) | 178–180 | Specified the full vocative of *a*-stem proper names and included the short form *Vytuk*. |
+| [Nouns](../lithuanian-grammar/references/nouns.md) | 180, 183–184 | Separated *ligonis* from the general plural pattern. It normally follows declension I in both numbers. |
+| [Numerals](../lithuanian-grammar/references/numerals.md) | 173, 205–206, 620 | Moved the age example to plural numerals. For age 22, ✗ *dvidešimt dviejų metų* → ✓ *dvidešimt dvejų metų* [+]. Table 29 supplies *dvejų*. The printed compound example is age 75. |
+| [Spelling](../lithuanian-grammar/references/spelling.md) | 84, 86 | Distinguished contraction in *nėra* from elision in *nesu*, *nesti*, *neiti* and *amžinatilsį*. |
+| [Sentence parts](../lithuanian-grammar/references/sentence-parts.md) | 685–686, 688 | Restricted the punctuation rule to expanded agreeing attributes and added the unpunctuated infinitive example from p. 688. |
+| [Lists](../lithuanian-grammar/references/address-parentheticals-lists.md) | 654–655 | Restored the end of the committee example. A colon can introduce a list within a continuing sentence. Dashes mark a parenthetical presentation. |
+| [Text](../lithuanian-grammar/references/direct-speech-and-text.md) | 731, 748 | Described semicolons as a frequent choice for longer numbered items in running text. |
+| [Prepositions, part 1](../lithuanian-grammar/references/preposition-usage-1.md) | 552–553, 590 | Returned the *apie* 2 synonym marker to the end of the first *dėl* 3 paragraph. |
+| [Prepositions, part 2](../lithuanian-grammar/references/preposition-usage-2.md) | 573, 585, 590 | Matched the two *ties* 1.1 cross-references to their paragraphs. The *prie staliuko* paragraph stands alone. |
+
+### Findings reconsidered
+
+Four suggestions were optional clarifications. The numbered infinitive entries already distinguish the two constructions, the *ir* example follows the narrower usage on pp. 664 and 731, the ending for *palikuonis* matches DLKŽ on p. 183, and the historical account of dissimilation follows p. 83.
+
+Two apparent inconsistencies originate in the book. Footnote 57 on p. 191 mentions the absence of a noun, yet its examples contain nouns and p. 192 gives *medus – skanu*. Page 563 points from *pagal* 8 to instrumental 11, while instrumental 13 points back on p. 541. The skill retains the printed readings.
+
+### Review tools and tests
+
+- [Batch edits](../tools/apply_edits.py) stage complete files and roll back earlier replacements on failure. Deletions require the full expected line. The [pipeline guide](pipeline.md#repeat-the-fidelity-review) explains the new format and recovery limits.
+- [Quotation checks](../tools/check_findings.py) use the cited lines only. A quotation can cross a page break if it overlaps the named page.
+- [Excerpt comparison](../tools/compare_excerpts.py) flags uncertain table order for visual review, gives attached citations precedence over heading ranges, and checks standalone words and headings. Earlier excerpt counts reflect the narrower scan used at the time.
+
+All 86 tests passed with the book available. In a clean copy without the book, 85 passed and the printed-page check skipped. The [content tests](../tests/test_skill_content.py) protect 14 selected examples, including their punctuation. The form and phrase checkers ran on the core and all 24 references. Every reference had zero stress marks. The changed passages flagged for review matched the spellings on p. 86 and the wrapped table entry on p. 553.

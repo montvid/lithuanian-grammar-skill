@@ -27,7 +27,7 @@ If a check leaves you unsure, look the point up in the reference files listed at
 1. Draft the text the way a Lithuanian would say it. Do not carry English sentence structure over word by word.
 2. Run the checklist below over the draft before you show it.
 3. Whenever you hesitate over a form or a construction, open the matching reference file (table at the end) and copy the pattern. The files are lookup tables: read the one section you need, or search them all for a Lithuanian term or word, for example `grep -rn "šauksmininkas" references/`.
-4. When proofreading someone else's text, go sentence by sentence through the same checklist, change only what is wrong, and say what you changed and which rule it follows.
+4. When proofreading, check the intended meaning and register against the detailed entry before changing a form. A label such as “rare” or “peripheral” alone is insufficient grounds for a correction. Preserve valid variants and explain each change with the rule that supports it.
 
 The references use `✗` for a non-standard form, `✓` for its replacement and `[+]` for a supplied standard form or rule. Page citations refer to the printed book. For cases and prepositions, a **peripheral** meaning may be restricted to a fixed expression such as *priėjome prie išvadų*. Follow the usage or register label for that construction (pp. 575, 589). Examples in this file are printed in the book unless marked `[+]`; single inflected forms such as *rašysiu* or *skaičių* are built from its tables and may not be printed there.
 
@@ -63,7 +63,11 @@ Check in this order; it follows how often each thing goes wrong.
 | locative | vietininkas (Vt.) | kur? kame? |
 | vocative | šauksmininkas (Š.) | (address) |
 
-- **Direct object.** An affirmative verb takes the accusative (*skaityti knygą*, p. 495), a negated one the genitive (*Sūnus nepakels tos dėžės*, p. 526). The genitive is also usual with a dependent infinitive (*Gal nepamiršiu pratęsti žurnalo prenumeratos*, p. 527); the accusative there is peripheral (*Jau antra savaitė neprisirengiu parašyti laišką*, p. 536). A more distant negation allows an accusative object, as in *Nėra sunku bandyti pakeisti sutartį* (pp. 527, 535–536).
+- **Direct object.** Check the case the verb governs, as in *ieškoti pirštinių* and *rūpintis tėvais* (p. 683). Direct negation changes an accusative object to the genitive (*rašau knygą* → *nerašau knygos*, p. 228).
+- **Infinitives under negation.** With a negated auxiliary, check whose action the infinitive describes (p. 679).
+  - A **subject infinitive** describes the subject’s action. The genitive is usual (*Gal nepamiršiu pratęsti žurnalo prenumeratos*, p. 527). The accusative is peripheral (*Jau antra savaitė neprisirengiu parašyti laišką*, p. 536).
+  - An **object infinitive** describes the object’s action. Here the genitive is peripheral (*Niekas nepriminė parašyti prašymo*, p. 529).
+  - More distant negation allows the accusative (*Nėra sunku bandyti pakeisti sutartį*, p. 535).
 - **Absence**: genitive — *Mamos nėra namie* (p. 526).
 - **Indefinite amount, and after quantity words and measures**: genitive — *atsiriekė duonos, ateina svečių* (p. 526); *daug žmonių, litras pieno* (p. 502); *dalis lėšų* (p. 562).
 - **Verbs that take the genitive**: *laukti, ieškoti, norėti, reikėti, trūkti, bijoti, siekti, tikėtis, pasiilgti, atsisakyti, vengti, laikytis; klausti ko, prašyti ko, linkėti ko*.
@@ -76,7 +80,7 @@ Check in this order; it follows how often each thing goes wrong.
 - **Place**: where — locative (*Namuose visada jaučiuosi saugus*, p. 543); where to — *į* + accusative (*Einu į muziejų*, p. 282).
 - **Purpose, "for X"**: dative (*Vaistai sužeistiesiems*, *medžiagų namui statyti*, p. 533); with verbs of motion a genitive (*Nueik dalgio*, p. 527).
 - **Possessor or attribute.** A genitive usually precedes its noun (*poezijos įvairovė*, p. 686). Coordinated modifiers can take other positions (p. 687).
-- **Address.** Common *-as* patterns include *draugas → drauge*, *vairuotojas → vairuotojau* and the short diminutive *broliukas → broliuk*. Proper names in *-as* take *-ai*, not *-e* (*Petras → Petrai*). Compare first-declension *brolis → broli* with third-declension *širdis → širdie, žvėris → žvėrie*. Other patterns include *lokys → loky, sūnus → sūnau, bitė → bite, mama → mama* (pp. 140, 175, 179–182, 643). Personal names follow them [+]: *Algis → Algi, Stasys → Stasy, Eglė → Egle*.
+- **Address.** Common *-as* patterns include *draugas → drauge*, *vairuotojas → vairuotojau* and the short diminutive *broliukas → broliuk*. The full singular vocative of an *a*-stem proper name takes *-ai* (*Petras → Petrai*). A short form such as *Vytuk* is also possible (pp. 178–180). Compare first-declension *brolis → broli* with third-declension *širdis → širdie* and *žvėris → žvėrie*. Other patterns include *lokys → loky*, *sūnus → sūnau*, *bitė → bite* and *mama → mama* (pp. 140, 175, 179–182, 643). Personal names follow these patterns [+] (*Algis → Algi, Stasys → Stasy, Eglė → Egle* [+]).
 
 Full inventory of meanings per case: `references/case-usage.md` (it opens with a meaning → case index).
 

@@ -73,7 +73,9 @@ reports line numbers in `plain.txt` for matches it can locate there. Use the pag
 check cell boundaries, letter spacing, shortened quotations, and phonetic symbols that retain
 the book’s private font encoding.
 
-Run `python3 -I -m unittest discover -s tests` for the offline regression suite. It exercises the
-installer in temporary home directories, source handling, page rendering, both reference checkers and
-the review tools. [How the skill is made](docs/pipeline.md) explains how to repeat a review.
+Run `python3 -I -m unittest discover -s tests` for the regression suite. It exercises the installer
+in temporary home directories, source handling, page rendering, the review tools and examples in the
+shipped skill. After `tools/extract.sh`, the same command also checks selected examples against their
+exact printed pages. This one test skips when the book text is absent. No test downloads the book.
+[How the skill is made](docs/pipeline.md) explains how to repeat a review.
 The [review fix log](docs/review-fixes.md) records each correction and its book pages.

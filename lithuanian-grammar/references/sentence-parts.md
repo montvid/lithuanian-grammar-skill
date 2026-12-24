@@ -166,5 +166,5 @@ Comparison construction is not a separate syntactic relation; it fills a role. B
 ## Norm notes
 - p. 680: with many verbs a noun object cannot replace the objective infinitive: `*liepė grįžimą`, `*įsakė pasitraukimą`, `*paprašė padavimą` (marked with * in the book); a noun for a thing is fine (*paprašė dar duonos*, p. 679, understood as *paprašė (paduoti) duonos*).
 - p. 667: afterthought (priduriamai) parts may be set off by commas (*Svarbu, ir net įdomu, aiškintis*).
-- The book states few punctuation rules: expanded attributes after the noun (p. 685) and appositions with their own attributes after the noun (p. 689) are set off, and the dash for the omitted copula is described on p. 746. The other punctuation patterns above are inferred from the examples.
+- Set off expanded agreeing attributes after the noun (pp. 685–686). An expanded non-agreeing attribute can follow without commas, as in *Ketinimus pailsėti vasarą Palangoje teko atidėti* (p. 688). Set off appositions with their own attributes after the noun (p. 689). The dash for the omitted copula is described on p. 746. The other punctuation patterns above are inferred from the examples.
 - The examples here illustrate zero-copula dashes, apposition and subject-pronoun omission. For the case of a noun predicate, see p. 515.
