@@ -87,7 +87,7 @@ Pure copula: *būti* (no existence meaning). Nominal part: adjective-like word, 
 
 ## Object (papildinys) (pp. 683–685)
 Form: oblique cases (gen, dat, acc, ins), rarer prepositional constructions.
-- Direct object (tiesioginis): acc *kirpti plaukus, valyti stalą, sekti pasaką, matyti saulėlydį, jausti apmaudą*; gen *ieškoti pirštinių, laukti vasaros*; ins *džiaugtis vaikais, rūpintis tėvais*.
+- A direct object (tiesioginis) can take the accusative (*kirpti plaukus, valyti stalą, sekti pasaką, matyti saulėlydį, jausti apmaudą*), genitive (*ieškoti pirštinių, laukti vasaros*) or instrumental (*džiaugtis vaikais, rūpintis tėvais*) (p. 683).
 - Addressee (adresatinis): dat *pasakoti draugams, atiduoti sesei*.
 - Instrumental: ins *važiuoti dviračiu, rašyti pieštuku, žaisti šachmatais*.
 - With adverbial shade: *išeiti su vaikais* (company), *sudaryti iš detalių* (composition), *kovoti dėl turto, aukotis dėl artimųjų* (cause/purpose), *spirti į kamuolį* (object+place). Ins object with qualifiers approaches manner: *tvirtai sugniaužtais kumščiais*.
@@ -101,8 +101,10 @@ Form: oblique cases (gen, dat, acc, ins), rarer prepositional constructions.
 
 ### Agreeing attribute (derinamasis)
 Adjective, adjectival pronoun, numeral, participle, agreeing in gender/number/case with the noun.
-- A modifier can precede or follow its noun. Book: "after the head noun usually stand expanded attributes; they are set off from the noun by intonation, in writing by signs (ženklais)" (p. 685). Examples: *Mano močiutė buvo lietuvė, ištremta į Sibirą.* *Namas, suręstas iš įmirkytų rąstų, atrodė patikimai.* *Anksčiau nekėlęs jokio pasitikėjimo asmuo, adekvačiai sureagavęs į dramatiškus filmo įvykius, ūmai tampa artimas.* *Žaislinėms kolekcijoms idealiai tinkantis kareivėlis prisikabino ...* (group before noun, no commas). *Karabinieriai įsakė palikti jų saugomą teritoriją.* *Iš nuotraukos žvelgė labai nuoširdi individualybė.* *Gabūs matematikai moksleiviai paprastai pasirenka šį universitetą.*
-- In the examples the sign is a comma: a participial phrase AFTER the noun is set off by commas (*..., ištremta į Sibirą*; *Namas, suręstas iš ..., atrodė*; *asmuo, adekvačiai sureagavęs ..., ūmai tampa artimas*); before the noun, an ordinary attributive phrase takes no comma. A detached phrase giving a reason or a condition can precede its noun or pronoun, with a comma: *Alkani ir sušalę, vaikai nebeieškojo kelio ...*; *Išgąsdinti laisvės, mes dar nesuprantame ...* (p. 747).
+- **After the noun**, set off an expanded agreeing attribute by intonation in speech and punctuation in writing. The book uses a comma in *Mano močiutė buvo lietuvė, ištremta į Sibirą.* (p. 685)
+- When the sentence continues, commas enclose the participial phrase in *Namas, suręstas iš įmirkytų rąstų, atrodė patikimai.* (p. 686) The same pattern occurs in *Anksčiau nekėlęs jokio pasitikėjimo asmuo, adekvačiai sureagavęs į dramatiškus filmo įvykius, ūmai tampa artimas.* (p. 686)
+- **Before the noun**, an ordinary attributive phrase takes no comma. *Žaislinėms kolekcijoms idealiai tinkantis kareivėlis prisikabino ...* *Karabinieriai įsakė palikti jų saugomą teritoriją.* *Iš nuotraukos žvelgė labai nuoširdi individualybė.* *Gabūs matematikai moksleiviai paprastai pasirenka šį universitetą.* (p. 686)
+- A detached phrase giving a reason or condition can precede its noun or pronoun with a comma, as in *Alkani ir sušalę, vaikai nebeieškojo kelio ...* and *Išgąsdinti laisvės, mes dar nesuprantame ...* (p. 747).
 - Compound agreeing attributes: adjective of quantity + gen content: *Skausmo kupina širdimi*, *Ašarų pilnos akys*, *Uogų pilnais krepšeliais*.
 - NOT attributes (emphatic/in pairs): *Tai pats aukščiausias komandos narys; Praeis metai kiti* (p. 688).
 - Numeral and pronoun as agreeing attribute: *Knygų mugėje nusipirkome penkias knygas.* *Kitą kartą būkite apdairesni.*
@@ -113,7 +115,7 @@ Forms: gen, ins, prepositional phrases, rarer dat, infinitive, converb (*padalyv
 - **Other forms (prepositional, ins, etc.) usually AFTER the noun**: *Diena be lietaus; krūmą su išsirpusiom uogom; metų ratą su darbų rūpesčiais ir džiaugsmais; noras ištekėti; Kalbėjimas valgant; Pasitikėjimas draugais; Apgyvendinimas viešbutyje; Žygis į kalnus; Pokalbis apie keliones; Dvaras ant ežero kranto; Šarvuočiai iš Australijos; Takas papėdėje*.
 - Gen + prepositional on one noun are not coordinated: *Grikių košė su prieskoniais ...* (no comma between them).
 - Prepositional attribute BEFORE the noun or gen AFTER it (atypical position) is used as a coordinated series, usually with agreeing attributes: *įsuka žmogų į bekryptį, be tikslo, be pabaigos judėjimą*; *skepetėlę, žalią, plono šilko, margintą baltais žirneliais* (commas between coordinated attributes).
-- Deverbal nouns keep valency: *Pasitikėjimas draugais; Siekis suderinti šalių santykius; Nuotykis grįžtant iš kelionės Afrikoje; Ketinimus pailsėti vasarą Palangoje teko atidėti*.
+- Deverbal nouns can retain the verb's valency, as in *Pasitikėjimas draugais* (p. 687). An expanded non-agreeing attribute can follow without commas. Examples include *Siekis suderinti šalių santykius*, *Nuotykis grįžtant iš kelionės Afrikoje* and *Ketinimus pailsėti vasarą Palangoje teko atidėti.* (p. 688)
 - Compound non-agreeing (ins/*su* + obligatory agreeing part): *Moterys margomis skarelėmis; vyras plačia skrybėle; Mergytė raudonais batukais; Vyrus ilgais plaukais; gyvulys su didele galva ir ilgais ragais* — attribute stands after noun without commas.
 - Compound gen/other: *vidutinio ūgio žmogus; trijų aukštų namą; Senyvo amžiaus žmonėms; Kokių penkerių metų berniukas; Praėjusių metų derlius; Iš kraštotyros ekspedicijos Raudėnų apylinkėse įspūdžių ...*
 - Quoted names as attribute: *dainos „Augo sode klevelis“; automobilių servisą „Padangos tau“* — the generic noun carries the external case (*dainos*, *servisą*) and the quoted name keeps its citation form (p. 688). Compare the standalone title *suvaidino „Tris paršiukus“* (p. 685).

@@ -16,6 +16,7 @@ REFS = {p.stem: p.read_text(encoding="utf-8") for p in (SKILL / "references").gl
 EXAMPLES = (
     (228, CORE, "rašau knygą"),
     (228, CORE, "nerašau knygos"),
+    (228, CORE, "nestatau namo"),
     (683, CORE, "ieškoti pirštinių"),
     (683, CORE, "rūpintis tėvais"),
     (527, CORE, "Gal nepamiršiu pratęsti žurnalo prenumeratos"),
@@ -25,7 +26,18 @@ EXAMPLES = (
     (179, CORE, "Vytuk"),
     (676, CORE, "Aš pats moku"),
     (206, REFS["numerals"], "septyniasdešimt penkerių metų vyras"),
+    (228, REFS["verbs"], "nerašau knygos"),
+    (228, REFS["verbs"], "nekeliu rankos"),
+    (229, REFS["verbs"], "kovosime už savo teises"),
+    (230, REFS["verbs"], "Jis bėga maratoną"),
+    (525, REFS["case-usage"], "laukia lietaus"),
+    (526, REFS["case-usage"], "Jis neturi priešų"),
+    (535, REFS["case-usage"], "vasarą"),
+    (580, REFS["case-usage"], "su pieštuku"),
+    (593, REFS["government-special"], "ieškoti grybų, laukti autobuso"),
     (655, REFS["address-parentheticals-lists"], "du mero deleguoti nariai, bei pasiūlymo autoriai"),
+    (683, REFS["sentence-parts"], "ieškoti pirštinių, laukti vasaros"),
+    (685, REFS["sentence-parts"], "Mano močiutė buvo lietuvė, ištremta į Sibirą."),
     (686, REFS["sentence-parts"], "Namas, suręstas iš įmirkytų rąstų, atrodė patikimai"),
     (688, REFS["sentence-parts"], "Ketinimus pailsėti vasarą Palangoje teko atidėti"),
 )
@@ -37,10 +49,8 @@ class SkillContentTests(unittest.TestCase):
             with self.subTest(page=page, phrase=phrase):
                 self.assertIn(phrase, text, f"Missing or altered example from p. {page}: {phrase}")
 
-    def test_core_citations_are_attached_to_the_right_examples(self):
+    def test_citations_are_attached_to_the_right_examples(self):
         for page, text, phrase in EXAMPLES:
-            if text is not CORE:
-                continue
             with self.subTest(page=page, phrase=phrase):
                 # Read only up to the next page citation, even on a line with several.
                 rest = text.partition(phrase)[2].split("\n", 1)[0]
@@ -57,7 +67,18 @@ class SkillContentTests(unittest.TestCase):
         numbers = REFS["numerals"]
         self.assertNotIn("dvidešimt dviejų metų", numbers)
         self.assertIn("*dvidešimt dvejų metų* [+]", numbers.split("## 3. Plural numerals")[1])
-        self.assertIn("| dveji / dvejos | dvejų |", numbers)
+
+    def test_cardinal_and_plural_numerals_keep_distinct_genitives(self):
+        # Compare the genitive cells in Tables 28 and 29 (pp. 203, 206).
+        forms = []
+        for line in REFS["numerals"].splitlines():
+            if line.startswith(("| 2 |", "| 3 |")):
+                number, nominative, genitive = line.split("|")[1:4]
+                forms.append((int(number), nominative.strip(), genitive.strip()))
+        self.assertCountEqual(forms, [
+            (2, "du", "dviejų"), (2, "dvi", "dviejų"), (2, "dveji / dvejos", "dvejų"),
+            (3, "trys", "trijų"), (3, "trys", "trijų"), (3, "treji / trejos", "trejų"),
+        ])
 
     def test_summary_keeps_punctuation_qualifiers(self):
         notes = REFS["sentence-parts"].split("## Norm notes")[-1]
@@ -86,6 +107,15 @@ class SkillContentTests(unittest.TestCase):
         for name, text in REFS.items():
             with self.subTest(reference=name):
                 self.assertNotRegex(unicodedata.normalize("NFD", text), r"[\u0300\u0301\u0303]")
+
+    def test_inline_filenames_match_installed_files_exactly(self):
+        # Compare strings so the check also catches wrong case on macOS.
+        names = {f"{stem}.md" for stem in REFS}
+        allowed = {"SKILL.md"} | names | {f"references/{name}" for name in names}
+        for source, text in [("SKILL.md", CORE), *REFS.items()]:
+            for name in re.findall(r"`([^\s`]+\.md)`", text, re.IGNORECASE):
+                with self.subTest(source=source, filename=name):
+                    self.assertIn(name, allowed)
 
     @unittest.skipUnless((ROOT / "build/book/plain_raw.txt").is_file(), "requires tools/extract.sh")
     def test_examples_on_the_exact_printed_pages(self):

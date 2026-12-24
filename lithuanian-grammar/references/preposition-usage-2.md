@@ -150,7 +150,7 @@ Peripheral:
   - 2.1 generalised relation: *vargsta su senu automobiliu*, *bėdų su kompiuterine įranga*, *baigti su tuo rūkymu*, *kas čia pasidarė su tais žmonėmis*, *su mano tėvais viskas gerai*, *su sveikata blogai*, *kaip dabar bus su ta išvyka*, *susiję su asmens teisės pažeidimais*
   - 2.2 mutual interaction: *draugauti su krautuvininko sūnumi*, *bendrauja su partneriais*, *pasitarti su partneriais*, *pyktis su kaimynais*, *kautis su priešais*, *kovoti su liga*, *kariauti su aplinkinėmis šalimis* (žr. dar prep prieš 5)
   - 2.3 belonging: *stoviu su kirviu*, *su apdovanojimais*, *didžkukulių su spirgučiais*, *sūrio su medumi*
-  - 2.4 instrument: *su visuomeniniu transportu*, *su pieštuku*, *su mašinomis važiuoja*, *su šaukštu jūros neišsemsi*, *su šiltąja striuke*, *su naujais bateliais* (plg. ins 2)
+  - 2.4 Means or instrument (p. 580). *su visuomeniniu transportu*, *su pieštuku*, *su mašinomis važiuoja*, *su šaukštu jūros neišsemsi*, *su šiltąja striuke*, *su naujais bateliais* (plg. ins 2)
   - 2.5 comparison: *lygus su namu*, *vienmetis su mūsų sūnumi*, *aukštumo su durų stakta*, *ilgumo su mano ranka* (plg. prep sulig 1.1)
 - **3 Manner**: *su trenksmu griuvo*, *su daina*, *su džiaugsmu sutikau*, *su dideliu nerimu*, *su maišu ant pečių*, *su krepšiais rankose*, *su dviem arkliais*; *tik su įgaliojimu*, *tik su receptu*, *su kvietimais* (plg. prep pagal 3); *rašomi su skliaustais*, *su kabutėmis* (plg. loc 1.4; prep tarp 6)
 - **4 Time**: *su saule*, *su pirmaisiais gaidžiais*, *su tamsa*, *su saulės užtekėjimu*, *su kiekvienais metais* (plg. prep sulig 1.2)

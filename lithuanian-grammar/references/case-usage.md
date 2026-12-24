@@ -16,7 +16,7 @@ Answers: which case does a governing word take, and which meaning of a case lice
 - Norm notes
 
 ## Quick index of case meanings (pp. 522–546)
-A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the book's meaning number). Prepositional alternatives are in `preposition-usage-1.md` / `-2.md`.
+A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the book's meaning number). Prepositional alternatives are in `preposition-usage-1.md` and `preposition-usage-2.md`.
 
 | You want to express | Use | Entry |
 |---|---|---|
@@ -24,7 +24,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 | formerly accusative direct object of a negated verb | gen, as in *Jis neturi priešų* (p. 526) | gen 7.1 (infinitive with a negated governing verb: gen 7.4, 17 or acc 5, 11) |
 | "there is no X", X missing | gen: *mamos nėra namie* | gen 7.2 |
 | indefinite amount, "some X" | gen: *Atsiriekė duonos*, *Ateina svečių* | gen 6 |
-| object of seeking, waiting, wanting, fearing, lacking, needing, avoiding | gen: *laukia lietaus*, *bijo gyvačių*, *reikia naujų padangų* | gen 1 |
+| object of seeking, waiting, wanting, fearing, lacking, needing, avoiding | gen, as in *laukia lietaus*, *bijo gyvačių*, *reikia naujų padangų* (p. 525) | gen 1 |
 | what is asked for or wished | gen: *Prašysime banką paskolos*, *klausti kelio*, *Labos nakties!* | gen 2 |
 | after quantity words, measures, numerals from 10 | gen: *daug žmonių, litras pieno, dešimt eurų* | gen 5 |
 | possessor, material, attribute before a noun | gen: *tėvų namuose*, *Klaipėdos miestas* | gen 10 |
@@ -44,7 +44,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 | basis, "by decision / on the occasion of" | ins: *teismo nutarimu, jubiliejaus proga* | ins 11 |
 | place where | loc: *miške, namuose, lentynoje* | loc 1 |
 | field or sphere | loc: *Politikoje*, *pramogų organizavimo srityje* | loc 1.8 |
-| time: point or date, day, season | acc: *trečią valandą, šeštadienį, vasarą* | acc 6.1 |
+| point in time, date, day or season | acc, as in *trečią valandą*, *šeštadienį*, *vasarą* (p. 535) | acc 6.1 |
 | time: how long | acc: *visą naktį, kelias savaites* | acc 6.2 |
 | time: how often | *kas* + acc (*kas vakarą*) or nom (*kas metai*) | acc 6.3, nom 5 |
 | time: period of life, century, part of day | loc: *jaunystėje, devynioliktame amžiuje, ryte, vakare* | loc 2 |
@@ -62,7 +62,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 
 ## Government (valdymas) (p. 517–521)
 - Strong vs weak: government is a spectrum. Strongest: the accusative direct object (*kelti maišą, skaldyti akmenis*; also objects without much semantic requirement: *apibėgti namą, kirsti gatvę*).
-- Other objects in the direct-object slot, also strong: *džiaugtis **dovana**, mėgautis **laisve**, domėtis **architektūra**; ieškoti **telefono**, tikėtis **atlygio**, laukti **vakaro**; atstovauti **miestui**, gabus **menams***.
+- Other strongly governed objects can fill the direct-object slot, as in *džiaugtis **dovana**, mėgautis **laisve**, domėtis **architektūra***, *ieškoti **telefono**, tikėtis **atlygio**, laukti **vakaro*** and *atstovauti **miestui**, gabus **menams*** (p. 519).
 - Indirect-case dependents beside a direct object are equally strong: *duoti (knygą) **draugui**, klausti (praeivį) **kelio**, vežti (krovinį) **automobiliu***; instrumental of means with motion verbs: *važiuoti **dviračiu**, skristi **lėktuvu***.
 - Prepositional objects are still strong: *kovoti už laisvę, bylinėtis dėl palikimo, derėtis su banku*.
 - Existence verbs open a place slot: *stovėti **kieme** / po medžiu / tarp gėlių, žaisti **pievoje**, gyventi prie miško*; motion verbs open a direction slot: *eiti **gatve**, važiuoti per mišką, išvykti iš miesto, skristi į Londoną*.
@@ -110,7 +110,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 5. Quantity content with quantity words: *tūkstantį **eurų***; *trečdalis **pensijos***; *toną **druskos***; *litrą **pieno***; *daug **savanorių***; *truputį **sviesto***; *pilna **vandens***; *kupinas prisirpusių **žemuogių***; *turtingas **miškų***; *tų **pažadų** kiekvienas sotus*; also *Vasarą trumpa tos **nakties***; *platu **vietos***; *Skalsu **šnekos***.
 6. Part / indefinite quantity of subject or object (partitive): *Atsiriekė **duonos***; *Ateina **svečių***; *radosi plynų **kirtimų***; *Teks pirkti naujų **įrankių***; *Prisirinko **smalsuolių** pilnas kiemas*; *Prisikrovė **skanėstų*** (plg. 5); *Turėkime **vilties** išspręsti šią krizę*; *Buvo **pavojaus***; *Reikia kokio nors **amato** mokytis*; *mokytis ir **kalbų**, ir **matematikos***.
 7. Negation genitive (neiginio kilmininkas):
-   - 7.1 Object of negated transitive verb: *neturi **priešų***; *nepakels tos **dėžės***; *nemėgsta manų **košės***.
+   - 7.1 Direct negation changes an accusative object to the genitive, as in *neturi **priešų***, *nepakels tos **dėžės*** and *nemėgsta manų **košės*** (p. 526). See also the affirmative and negative pairs in `verbs.md` (p. 228).
    - 7.2 Subject of negated existence verbs: *Po audros **beržo** nebėra*; ***Mamos** nėra namie*; *bičių neliko*.
    - 7.3 Object of impersonal negated perception verbs: *Vakarais **dainų** nebegirdėti*; *Nė vieno **paukštelio** nematyti*; *Nė menkiausio **vėjelio** nejusti*.
    - 7.4 Object of a subject infinitive governed by a negated auxiliary: *Gal nepamiršiu pratęsti žurnalo **prenumeratos***; *Niekas neketino erzinti to **šuns***. (plg. acc 11)
@@ -170,7 +170,7 @@ A shortcut into the numbered lists below (nom, gen, dat, acc, ins, loc + the boo
 4. Object of belief: *Tikiu **Dievą** ir geruosius **angelus***. (žr. dar ins 1)
 5. Object with remote negated verb: *Nėra sunku bandyti pakeisti **sutartį***; *Neprireikė prašyti ... koreguoti kvartalo plano **projektą***. (plg. gen 17)
 6. Time:
-   - 6.1 Moment or span: *Posėdis prasidės **trečią valandą***; *kitą **dieną***; *šeštadienį ir sekmadienį*; *Mokslo metai baigiasi **birželį***; *Daug kas nori atostogauti **vasarą***; *akimirką* (plg. ins 9; loc 2; dat 7.1).
+   - 6.1 Moment or span (p. 535). *Posėdis prasidės **trečią valandą***, *kitą **dieną***, *šeštadienį ir sekmadienį*, *Mokslo metai baigiasi **birželį***, *Daug kas nori atostogauti **vasarą***, *akimirką* (plg. ins 9, loc 2, dat 7.1).
    - 6.2 Duration: *Visą **naktį** ieškojome*; *valandą kitą*; *Kelias **savaites***; *Visą **gyvenimą*** (plg. per 2.1).
    - 6.3 Frequency: *Kas **vakarą** ėjo*; *Kas kelintą **dieną***; *Kas **šimtą kilometrų*** (plg. nom 5; ins 9).
 7. Quantity: *sveria **toną***; *pasiimsiu **žiupsnelį***; *antrą **kartą***; *kelis **šaukštus***; *nuvažiavome **penkis kilometrus***.

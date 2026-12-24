@@ -7,14 +7,29 @@ description: "Rules and lookup tables for correct standard Lithuanian (lietuvių
 
 Reference for producing correct standard Lithuanian (bendrinė lietuvių kalba). The files in `references/` are distilled from *Praktinė bendrinės lietuvių kalbos gramatika* (Balčiūnienė, Drukteinis, Kazlauskaitė, Vaskelienė; Vilnius University Press, 2024; approved by the State Commission of the Lithuanian Language, VLKK). Section headings carry the book's page numbers.
 
-Fluent-sounding Lithuanian is easy to produce and easy to get subtly wrong: the meaning comes through, but an ending, a governed case or a numeral form is off, and a native reader sees it at once. Writing more slowly does not help. What helps is checking the few places where errors concentrate, and looking a form up instead of trusting the first guess.
+## Proofreading
+
+- **Edit in place.** Start with the user's exact text and replace only errors. Preserve valid wording, capitalisation, punctuation and line breaks. Keep a fragment as a fragment. Do not capitalise it or add a full stop just because it stands alone.
+- **Check the meaning and register** in the detailed entry before changing a form. Preserve valid variants. A label such as “rare” or “peripheral” alone is insufficient grounds for a correction.
+- **Keep the languages separate.** The proofread text stays in Lithuanian. Write the entire explanation in the language the user requested. If they ask for English, this includes the reason for leaving a sentence unchanged.
+
+## Finding and citing a rule
+
+Resolve `references/` beside this installed `SKILL.md`. Start in that directory even when the user's working directory is elsewhere.
+
+1. Search all reference files for a distinctive word copied from the text or its correction. For example, from the skill directory run `grep -inF -- 'šauksmininkas' references/*.md`. If nothing matches, try another word or the English topic from the index below.
+2. Read the matching entry. Check object cases and the punctuation of modifiers in `sentence-parts.md`. For a participle's tense, use `participles.md`.
+3. Copy the full filename exactly as it appears on disk, including case and hyphens. Reference filenames stay lower-case even at the start of a sentence, as in `numerals.md`.
+4. Take the printed page from the same entry. Prefer a citation attached to the matching example. If only a section range is available, cite the range. For a supplied example marked `[+]`, cite the underlying rule. If a lookup fails, retry from the skill directory before reporting that a source could not be verified.
 
 ## Six checks before you send Lithuanian text
 
 Run these on your draft one by one. They catch most mistakes, and each takes seconds.
 
 1. **Use the vocative in direct address** and set it off with commas, as in *Pone Petrauskai, pakartokite klausimą* (p. 546) or *Mielas drauge, likimo broli, rašau Tau jau trečią laišką* (p. 643). Choose the form by declension. Compare *brolis → broli* (and so *Algis → Algi* [+]) with *žvėris → žvėrie*. For titles, compare *direktorė → direktore* (p. 546) and *pranešėjas → pranešėjau* (p. 643; see also pp. 175, 179–182).
-2. **Every number fits its noun.** Gender: *penkis eurus* (p. 587) but *penkias knygas* (p. 685). Noun form: after 1, 21, 31… singular (*vienas euras*, p. 202; *aštuoniasdešimt vieno euro*, p. 205); after 2–9, 22–29… plural in the same case (*keturios knygos*, p. 501; *trims dienoms*, p. 532); after 10–20, 30, 40… 100, 1000 genitive plural (*keturiolika namų, dvidešimt klausytojų*, p. 501; *šimtas metrų*, p. 523).
+2. **Every number fits its noun.** Check gender, as in *penkis eurus* (p. 587) and *penkias knygas* (p. 685). In a compound, check the last word.
+   - Ordinary count nouns take the singular after 1, 21, 31… (*vienas euras*, p. 202, *aštuoniasdešimt vieno euro*, p. 205) and the plural in the same case after 2–9, 22–29… (*keturios knygos*, p. 501, *trims dienoms*, p. 532). After 10–20, 30, 40… 100, 1000 use the genitive plural (*keturiolika namų, dvidešimt klausytojų*, p. 501, *šimtas metrų*, p. 523).
+   - **Age in years.** *Metai* is plural-only (p. 173). A separate units word for 2–9 takes a plural numeral, as in *septyniasdešimt penkerių metų vyras* (p. 206). With *metų*, check the spelling of *dvejų* (no `i`) and *trejų* (Table 29, p. 206, `numerals.md`). Ordinary count nouns use *dviejų* and *trijų* in the genitive (Table 28, p. 203).
 3. **Check the case governed by each preposition.** Use *su* + instrumental, *į, per, pas, apie, prieš, pagal* + accusative, and *iš, be, nuo, iki, prie, ant, dėl, tarp* + genitive. In quantity expressions, *apie* and *per* can act as particles and leave the case to the rest of the sentence (pp. 549, 568, 594).
 4. **Check each verb’s government.** Direct negation turns an accusative object into a genitive (*Jis neturi priešų*, p. 526). Verbs such as *pritarti* keep their dative under negation (*tokiam sprendimui nepritarė*, p. 496). Use *laukti, ieškoti, norėti, reikėti* + genitive, *padėti, dėkoti* + dative, and *domėtis, džiaugtis* + instrumental. With *tikėti* and *trukdyti*, choose the case by meaning (see Cases below).
 5. **Check agreement with the noun.** An adjective, attributive participle or agreeing pronoun follows the noun’s gender, number and case (*tam geram vyrui*, p. 192). Possessives *mano, tavo, savo* keep their form. A relative takes its case from its own clause (*Namas, kurį ketino pirkti, pasirodo, jau parduotas*, p. 671).
@@ -26,8 +41,7 @@ If a check leaves you unsure, look the point up in the reference files listed at
 
 1. Draft the text the way a Lithuanian would say it. Do not carry English sentence structure over word by word.
 2. Run the checklist below over the draft before you show it.
-3. Whenever you hesitate over a form or a construction, open the matching reference file (table at the end) and copy the pattern. The files are lookup tables: read the one section you need, or search them all for a Lithuanian term or word, for example `grep -rn "šauksmininkas" references/`.
-4. When proofreading, check the intended meaning and register against the detailed entry before changing a form. A label such as “rare” or “peripheral” alone is insufficient grounds for a correction. Preserve valid variants and explain each change with the rule that supports it.
+3. Whenever you hesitate over a form or construction, use the index below and follow the pattern in the relevant entry.
 
 The references use `✗` for a non-standard form, `✓` for its replacement and `[+]` for a supplied standard form or rule. Page citations refer to the printed book. For cases and prepositions, a **peripheral** meaning may be restricted to a fixed expression such as *priėjome prie išvadų*. Follow the usage or register label for that construction (pp. 575, 589). Examples in this file are printed in the book unless marked `[+]`; single inflected forms such as *rašysiu* or *skaičių* are built from its tables and may not be printed there.
 
@@ -63,7 +77,7 @@ Check in this order; it follows how often each thing goes wrong.
 | locative | vietininkas (Vt.) | kur? kame? |
 | vocative | šauksmininkas (Š.) | (address) |
 
-- **Direct object.** Check the case the verb governs, as in *ieškoti pirštinių* and *rūpintis tėvais* (p. 683). Direct negation changes an accusative object to the genitive (*rašau knygą* → *nerašau knygos*, p. 228).
+- **Direct object.** Check the case the verb governs, as in *ieškoti pirštinių* and *rūpintis tėvais* (p. 683, `sentence-parts.md`). Direct negation changes an accusative object to the genitive (*rašau knygą* → *nerašau knygos*, p. 228, `verbs.md`).
 - **Infinitives under negation.** With a negated auxiliary, check whose action the infinitive describes (p. 679).
   - A **subject infinitive** describes the subject’s action. The genitive is usual (*Gal nepamiršiu pratęsti žurnalo prenumeratos*, p. 527). The accusative is peripheral (*Jau antra savaitė neprisirengiu parašyti laišką*, p. 536).
   - An **object infinitive** describes the object’s action. Here the genitive is peripheral (*Niekas nepriminė parašyti prašymo*, p. 529).
@@ -194,7 +208,7 @@ Details: `references/address-parentheticals-lists.md`, `references/sentence-type
 | Numerals, the noun after a numeral, dates | `references/numerals.md` |
 | Pronoun forms, *savo*, *tas pats*, *kuris* | `references/pronouns.md` |
 | Conjugation, reflexive verbs, moods, compound tenses, passive | `references/verbs.md` |
-| Participles, *-damas*, *-ant / -us* | `references/participles.md` |
+| Participle forms and tenses, *-damas*, *-ant / -us* | `references/participles.md` |
 | Stem alternations (t → č, d → dž), order of prefixes and *-si-* | `references/stems-and-affixes.md` |
 | Spelling of vowels, *i* as a softness mark, double consonants | `references/spelling.md` |
 | Which case expresses which meaning | `references/case-usage.md` |
@@ -203,7 +217,7 @@ Details: `references/address-parentheticals-lists.md`, `references/sentence-type
 | Government in tricky spots: verbal nouns, *vienas kitą*, sense-dependent verbs | `references/government-special.md` |
 | Agreement in special cases | `references/agreement.md` |
 | Sentence types, subjectless sentences, clause conjunctions | `references/sentence-types.md` |
-| Subject, predicate, attributes, adverbials, comparisons | `references/sentence-parts.md` |
+| Subject, predicate, object cases, commas with attributes and participial phrases, adverbials, comparisons | `references/sentence-parts.md` |
 | Address, parenthetical and modal words, clarifications, lists | `references/address-parentheticals-lists.md` |
 | Direct and indirect speech, quotations, cohesion | `references/direct-speech-and-text.md` |
 | Word order | `references/word-order.md` |
@@ -216,3 +230,14 @@ Details: `references/address-parentheticals-lists.md`, `references/sentence-type
 ## Limits
 
 The grammar describes the system of the standard language; it is not a dictionary and it says little about individual words, loan translations or style. Where it gives no rule, follow careful educated usage. Stress placement is outside this skill. Punctuation guidance here reflects the patterns in the book's examples, not the full official punctuation rules.
+
+## Final check when proofreading
+
+Compare your result with the user's original text word for word. Check the first letter and final punctuation separately. For a fragment such as ✗ *nestatau namą* [+] → ✓ *nestatau namo* (p. 228, `verbs.md`), only the noun ending changes. Keep the lower-case opening and leave off the full stop.
+
+If the user wants only corrected text, return it without commentary. Otherwise write the explanation in the requested language.
+
+- If anything changed, quote each edit as `original → correction` and give its reason. Copy the original from the user's text. In the fragment above the edit is *namą* → *namo* because direct negation requires the genitive.
+- Only report an unchanged result when the two texts match exactly. Explain the construction actually present, including any negation.
+- For case or agreement, explain which form goes **with** which word. Mention word order only when relevant. Before saying “before”, “after”, “precedes” or “follows”, read the exact phrase you are returning from left to right and check which word comes first.
+- Cite only what supports that explanation. Check each filename and page against the same entry. Drop unrelated claims and citations.

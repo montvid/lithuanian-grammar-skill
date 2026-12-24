@@ -32,7 +32,7 @@ Book's view: every case has a concrete core meaning and can become "grammatical"
 - Accusative: typical meanings run from direct effect (*traukti vežimą, lenkti medį, sudaužyti stiklinę*) to causing a state (*nuliūdinti draugus, skandinti laivą*) to bare "direct relation" (*apvažiuoti ežerą*).
 - Dative: core = addressee/beneficiary (*duoti (knygą) bendradarbiui, pasakoti draugui, rašyti (laišką) tėvams*); also gainer/loser (*Grėbliui sudėjo dantis; Sūnus padeda tėvui; Namas priklauso broliui; Mums trūksta laiko*), experiencer (*Jonui pagailo draugo; Seseriai patinka ši daina; Man šalta*). Sentence type decides: *Mergaitė liūdi* vs *Mergaitei liūdna*. Split-up effect construction: *Bitė įkando man į ranką*.
 - Instrumental: instrument (*tašyti kirviu baslį; skristi lėktuvu*), can also be manner (*Sauja pasisėmė riešutų ir susipylė į kišenę* — the book's sentence, ins *sauja*).
-- Genitive: part/whole, possession, objects (*ieškoti grybų, laukti autobuso*).
+- The genitive can express a part of a whole, possession or an object (*ieškoti grybų, laukti autobuso*, p. 593).
 - Passive conversion: this slice gives NO conversion rules for the passive (only the nominalisation conversion in §6). Do not attribute any to it.
 
 ## 2. Prepositions (prielinksniai) (p. 593–596)

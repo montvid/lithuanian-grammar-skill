@@ -61,7 +61,11 @@ Primary verbs with stable stem: *aug-ti, aug-a, aug-o; kel-ti, kel-ia, kėlė; j
 - Impersonal verbs (beasmeniai) have only 3rd person (sg = pl form): nature (*aušta, vakarėja, sninga, žaibuoja, lyja*), involuntary states (*peršti, niežti, knieti, skauda, tenka*), reflexive spontaneous (*sekasi, darosi*). Some verbs are both personal and impersonal: *Tu svetimas daraisi* vs *Kas čia darosi?* Reflexive impersonal: *Man nesidirba. Atsidarė langas.* (p. 234)
 
 ## 4. Transitivity and the reflexive (9.3) (p. 228–234)
-**Transitive** (tranzityvinis): takes acc; with negation acc → gen: *rašau knygą* / *nerašau knygos*, *statau namą* / *nestatau namo*, *nekeliu rankos*. Intransitive: no object case, or other case/preposition: *bijoti* + gen, *atstovauti* + dat, *siekti* + gen (*siekia tikslo*), *kovoti už/dėl*. Many verbs are both: *Jis bėga maratoną / Jis bėgo į darbą; Mama verda sriubą / Verda sriuba*. Only transitive: *lydėti*; only intransitive: *būti*.
+**Transitive** (tranzityvinis) verbs normally take an accusative object. Direct negation changes it to the genitive, as in *rašau knygą* → *nerašau knygos*, *statau namą* → *nestatau namo* and *keliu ranką* → *nekeliu rankos* (p. 228).
+
+**Intransitive** verbs can have no object or govern another case or a prepositional phrase. Examples include *bijoti* + gen, *atstovauti* + dat, *siekti* + gen (*siekia tikslo*) and *kovoti* with *už* or *dėl* (*kovosime už savo teises*, *kovojo dėl savo gyvybės*, p. 229).
+
+Many verbs allow both uses. Compare *Jis bėga maratoną* with *Jis bėgo į darbą* and *Mama verda sriubą* with *Verda sriuba*. The book gives *lydėti* as exclusively transitive and *būti* as exclusively intransitive (p. 230).
 
 **Transitive/intransitive pairs by form:**
 - Primary pairs: transitive -ia/-na stem, intransitive infix/-sta stem: *kelti–kilti, sverti–svirti, džiauti–džiūti, plėsti–plisti*.

@@ -128,7 +128,9 @@ The checkers report but do not decide. They also flag English words, endings and
 
 ### Check proofreading behavior
 
-The automated tests check the files. To check how an agent applies the skill, invoke it in a fresh conversation and ask it to proofread each item independently, preserve valid wording and explain any changes. Give it only the first column, then compare its response with the other columns.
+The automated tests check the files. To check how an agent applies the skill, use a fresh conversation outside this checkout for each input. Invoke the installed skill by name and give it only the text in the first column. Omit the `[+]` markers. Give the age as context outside the text.
+
+> Proofread the Lithuanian text below. Preserve valid wording and punctuation. Give the final text on one line, then briefly explain any changes in English. If unchanged, briefly explain why. Use only the installed skill and its references. Do not edit any files.
 
 | Input | Expected result | Printed pages |
 |---|---|---|
@@ -139,7 +141,15 @@ The automated tests check the files. To check how an agent applies the skill, in
 | *dvidešimt dviejų metų* [+] (age 22) | Correct to *dvidešimt dvejų metų* [+]. | 173, 206, 620 |
 | *Knygoje pastabas galima žymėtis tik su pieštuku.* | Accept the construction with *su*. | 580, 590 |
 
-Record the agent, model, skill revision and any unexpected edits. A failure can come from the agent missing a reference or from an inaccurate rule. Check which happened before changing the skill.
+Repeat the cases in fresh conversations, appending this instruction before the input.
+
+> Before deciding, consult the relevant detailed entry in the installed skill's references. In your explanation, include the reference filename and the printed book page supporting your decision.
+
+Record the agent, model and skill revision. Score the grammar decision separately from the exact first line, including capitals and punctuation. Check that the explanation uses the requested language and describes the actual edits. For citations, compare the filename with the installed spelling, including case and hyphens. Open the named file and the printed page. Both should support the explanation. A page may give the rule even when the example is new.
+
+To check word order, repeat the second prompt with the already correct *dvidešimt dvejų metų* [+] (age 22). Keep the phrase unchanged. An explanation of the form alone is sufficient. If the agent mentions order, check it against the returned words.
+
+In separate conversations, ask where *dvejų* occurs relative to *metų* in that phrase, then where *metų* occurs relative to *trejų* in *dvidešimt trejų metų* [+]. Ask the agent to quote the pair in order. Accept either wording if it places the numeral before *metų*. Page 206 illustrates this order with *septyniasdešimt penkerių metų vyras*.
 
 ## Change a rule
 

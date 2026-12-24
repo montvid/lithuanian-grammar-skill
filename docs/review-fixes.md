@@ -453,3 +453,23 @@ Two apparent inconsistencies originate in the book. Footnote 57 on p. 191 mentio
 - [Excerpt comparison](../tools/compare_excerpts.py) flags uncertain table order for visual review, gives attached citations precedence over heading ranges, and checks standalone words and headings. Earlier excerpt counts reflect the narrower scan used at the time.
 
 All 86 tests passed with the book available. In a clean copy without the book, 85 passed and the printed-page check skipped. The [content tests](../tests/test_skill_content.py) protect 14 selected examples, including their punctuation. The form and phrase checkers ran on the core and all 24 references. Every reference had zero stress marks. The changed passages flagged for review matched the spellings on p. 86 and the wrapped table entry on p. 553.
+
+## Proofreading with GPT-6-Luna
+
+On revision `9206d4b`, Luna made all six grammar decisions correctly in two passes. It capitalised an age fragment and added a full stop twice. Two explanations used Lithuanian when the prompt requested English. Two of six citations pointed to unsupported pages.
+
+- [The skill](../lithuanian-grammar/SKILL.md) now asks the proofreader to compare the result with the original, preserve fragment boundaries and explain only actual changes in the requested language. A worked example uses the negative form on p. 228.
+- The lookup instructions resolve files relative to the installed skill. The reference entries now distinguish examples of verb government (pp. 519, 525, 593, 683), negation (pp. 228, 526), time (p. 535), means (p. 580) and modifiers (pp. 685–688, 747). The agent should cite the filename and page from the same entry.
+- The quick checks and numeral reference distinguish *dviejų* and *trijų* (Table 28, p. 203) from *dvejų* and *trejų* (Table 29, p. 206). The [content tests](../tests/test_skill_content.py) check these table cells and 26 example locations. The [live test procedure](pipeline.md#check-proofreading-behavior) scores exact text, explanations and sources separately.
+
+All 87 local tests passed. In a GPT-6-Luna run at medium reasoning effort, all 18 texts matched exactly and all explanations were in English. The six original citation checks passed. Of 12 responses with requested citations, 11 had fully supported explanations. In one additional case Luna preserved *dvejų metų* but said the numeral followed the noun. The numeral comes first. Results varied across revisions, so this run measures the tested prompts only.
+
+### Word order in explanations
+
+The final proofreading check now separates case and agreement from word order. It asks the agent to read the exact phrase from left to right before describing a position. In five fresh GPT-6-Luna sessions, three repeats preserved the age phrase and two direct questions placed the numeral before *metų*. One reply capitalised the filename `numerals.md` incorrectly. The printed page was correct.
+
+### Reference filenames
+
+The skill now asks agents to copy filenames exactly, including case and hyphens. A new test checks filenames in the skill and its references against the files on disk. It caught the shorthand `-2.md` in the case guide, which now spells out `preposition-usage-2.md`.
+
+In three fresh sessions with the same age prompt, Luna preserved *dvidešimt dvejų metų* [+], explained the genitive and cited `numerals.md`, p. 206, every time. All 88 regression tests passed with the book available. Without it, 87 passed and the printed-page check skipped.

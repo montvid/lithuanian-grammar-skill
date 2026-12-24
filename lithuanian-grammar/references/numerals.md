@@ -83,11 +83,12 @@ The book's statements — 1–9 agree with the noun, 10 and up govern the geniti
 - Used in standard language **to count countable units named by plural-only nouns (daugiskaitiniai daiktavardžiai)**: *praėjus beveik dvejiems metams*. Uncountable plural-only nouns do not take them: ✗ *dvejais klijais* (p. 173). The pronouns *keli, abu* take their plural forms with the same nouns: *kelerias varžybas, abejus marškinius* (p. 216). Formed with *-eji, -ejos* (*dveji, treji*) or *-eri, -erios* (*ketveri…devyneri*).
 - Nom m/f: dveji/dvejos, treji/trejos, ketveri/ketverios, penkeri/penkerios, šešeri/šešerios, septyneri/septynerios, aštuoneri/aštuonerios, devyneri/devynerios.
 - *vieni, vienos* with plural-only nouns is the preferred (main) form; *vieneri, vienerios* (formed by analogy) is a secondary norm variant `*` — both are accepted; prefer *vieni, vienos*. Example: *Ketverios vestuvės ir vienerios laidotuvės*.
-- Compounds: *septyniasdešimt penkerių metų vyras; trisdešimt ketverios kelnės ir trisdešimt treji marškiniai* (numeral + plural-form last component agreeing with the noun).
-- For age 22, the final “two” takes the plural numeral form with *metai*. Compare *Sūnui jau dveji metai* (p. 620) with *dvidešimt dvejų metų* [+] (pp. 173, 205–206).
+- In compounds, the final plural numeral agrees with the noun, as in *septyniasdešimt penkerių metų vyras* and *trisdešimt ketverios kelnės ir trisdešimt treji marškiniai* (p. 206).
+- **Check the genitive spelling.** Ordinary *du, dvi* and *trys* give *dviejų* and *trijų* (Table 28, p. 203). The plural numerals *dveji* and *treji* give *dvejų* and *trejų* (Table 29, p. 206). Compare the letters after the first two consonants. Only *dviejų* has an `i` between `v` and `e`.
+- **Age in years.** *Metai* is plural-only (p. 173), as in *Sūnui jau dveji metai* (p. 620). With *metų*, a separate units word for 2–9 takes the plural numeral's genitive (pp. 205–206). In *dvidešimt dvejų metų* [+], the tens word *dvidešimt* stays fixed (p. 205). The units word is *dvejų* (p. 206). Numbers 11–19 are single words that govern the genitive (p. 205).
 
-### Declension (29 lentelė, p. 206–207; verified)
-Masc (fem in brackets differs only by -ios/-os-type endings):
+### Declension (29 lentelė, pp. 206–207)
+Table 29 gives the nominative and genitive on p. 206 and the other four cases on p. 207. Each pair below gives the masculine form first. The genitive is the same for both genders.
 
 | | nom m / f | gen (m=f) | dat m / f | acc m / f | ins m / f | loc m / f |
 |---|---|---|---|---|---|---|
